@@ -1,6 +1,9 @@
 const ROOT = '..';
 const cache = new Map();
 
+export const VIDEO_BASE_URL =
+    'https://pub-4c293fb76d4f4c7788265283e35b0357.r2.dev/football-ai-videos';
+
 
 export async function getJSON(path) {
 

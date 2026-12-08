@@ -20,7 +20,12 @@
 
     <script type="module">
 
-        import { getJSON, format, showError } from './assets/js/app.js?v=20261208-logo';
+        import {
+            getJSON,
+            format,
+            showError,
+            VIDEO_BASE_URL
+        } from './assets/js/app.js?v=20261208-logo';
         import { setupVideoGallery } from './assets/js/video-gallery.js?v=20261208-logo';
 
         const page = document.querySelector('#page-content');
@@ -315,7 +320,7 @@
 
             }));
 
-            setupVideoGallery(items, '../videos/web/advanced');
+            setupVideoGallery(items, `${VIDEO_BASE_URL}/web/advanced`);
 
         } catch (e) {
 

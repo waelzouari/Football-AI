@@ -20,7 +20,7 @@
 
     <script type="module">
 
-        import './assets/js/app.js?v=20261208-logo';
+        import { VIDEO_BASE_URL } from './assets/js/app.js?v=20261208-logo';
         import { setupVideoGallery } from './assets/js/video-gallery.js?v=20261208-logo';
 
         const raw = [
@@ -190,7 +190,7 @@
 
         `;
 
-        setupVideoGallery(items, '../videos/web');
+        setupVideoGallery(items, `${VIDEO_BASE_URL}/web`);
 
     </script>
 

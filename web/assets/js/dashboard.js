@@ -1,4 +1,9 @@
-import { getJSON, format, teamName } from './app.js?v=20261208-logo';
+import {
+    getJSON,
+    format,
+    teamName,
+    VIDEO_BASE_URL
+} from './app.js?v=20261208-logo';
 import { VideoSyncController } from './video-sync.js';
 
 const page = document.querySelector('#page-content');
@@ -213,7 +218,7 @@ try {
                             'Ball trajectory',
                             video(
                                 'trajectory-video',
-                                '../videos/web/advanced/ball_trajectory.mp4'
+                                `${VIDEO_BASE_URL}/web/advanced/ball_trajectory.mp4`
                             ),
                             'advanced-analytics.html?analysis=ball_trajectory'
                         )
@@ -225,7 +230,7 @@ try {
                             'Pass network',
                             video(
                                 'network-video',
-                                '../videos/web/advanced/pass_network.mp4'
+                                `${VIDEO_BASE_URL}/web/advanced/pass_network.mp4`
                             ),
                             'advanced-analytics.html?analysis=pass_network'
                         )
@@ -252,7 +257,7 @@ try {
                             'Team classification',
                             video(
                                 'main-video',
-                                '../videos/web/team_classification.mp4'
+                                `${VIDEO_BASE_URL}/web/team_classification.mp4`
                             ),
                             'computer-vision.html?analysis=team_classification',
                             'main-panel'
@@ -267,7 +272,7 @@ try {
                                 'Original match',
                                 video(
                                     'master-video',
-                                    '../videos/original/121364_0.mp4',
+                                    `${VIDEO_BASE_URL}/original/121364_0.mp4`,
                                     true
                                 ),
                                 'computer-vision.html'
@@ -280,7 +285,7 @@ try {
                                 'Radar view',
                                 video(
                                     'radar-video',
-                                    '../videos/web/radar.mp4'
+                                    `${VIDEO_BASE_URL}/web/radar.mp4`
                                 ),
                                 'computer-vision.html?analysis=radar'
                             )
@@ -292,7 +297,7 @@ try {
                                 'Pitch control',
                                 video(
                                     'control-video',
-                                    '../videos/web/pitch_control.mp4'
+                                    `${VIDEO_BASE_URL}/web/pitch_control.mp4`
                                 ),
                                 'computer-vision.html?analysis=pitch_control'
                             )
@@ -311,7 +316,7 @@ try {
                             'Pass alternatives',
                             video(
                                 'alternatives-video',
-                                '../videos/web/advanced/pass_alternatives.mp4'
+                                `${VIDEO_BASE_URL}/web/advanced/pass_alternatives.mp4`
                             ),
                             'advanced-analytics.html?analysis=pass_alternatives'
                         )
@@ -323,7 +328,7 @@ try {
                             'Speed and distance',
                             video(
                                 'movement-video',
-                                '../videos/web/advanced/speed_distance_all.mp4'
+                                `${VIDEO_BASE_URL}/web/advanced/speed_distance_all.mp4`
                             ),
                             'advanced-analytics.html?analysis=speed_distance_all'
                         )
