@@ -1,0 +1,352 @@
+[
+  {
+    "track_id": 1,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 107.068,
+    "average_speed_kmh": 13.55,
+    "maximum_speed_kmh": 42.22,
+    "interpolated_frames": 3,
+    "rejected_movements": 38
+  },
+  {
+    "track_id": 2,
+    "team_id": 0,
+    "role": "goalkeeper",
+    "distance_meters": 9.722,
+    "average_speed_kmh": 14.11,
+    "maximum_speed_kmh": 41.59,
+    "interpolated_frames": 0,
+    "rejected_movements": 1
+  },
+  {
+    "track_id": 3,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 3.318,
+    "average_speed_kmh": 12.44,
+    "maximum_speed_kmh": 17.57,
+    "interpolated_frames": 1,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 4,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 103.907,
+    "average_speed_kmh": 12.71,
+    "maximum_speed_kmh": 38.17,
+    "interpolated_frames": 15,
+    "rejected_movements": 9
+  },
+  {
+    "track_id": 5,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 66.799,
+    "average_speed_kmh": 10.21,
+    "maximum_speed_kmh": 42.61,
+    "interpolated_frames": 2,
+    "rejected_movements": 86
+  },
+  {
+    "track_id": 6,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 17.217,
+    "average_speed_kmh": 11.74,
+    "maximum_speed_kmh": 39.03,
+    "interpolated_frames": 0,
+    "rejected_movements": 3
+  },
+  {
+    "track_id": 7,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 81.324,
+    "average_speed_kmh": 10.88,
+    "maximum_speed_kmh": 43.01,
+    "interpolated_frames": 0,
+    "rejected_movements": 76
+  },
+  {
+    "track_id": 8,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 116.488,
+    "average_speed_kmh": 14.19,
+    "maximum_speed_kmh": 42.4,
+    "interpolated_frames": 0,
+    "rejected_movements": 8
+  },
+  {
+    "track_id": 9,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 38.56,
+    "average_speed_kmh": 17.71,
+    "maximum_speed_kmh": 42.58,
+    "interpolated_frames": 0,
+    "rejected_movements": 8
+  },
+  {
+    "track_id": 10,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 72.955,
+    "average_speed_kmh": 10.01,
+    "maximum_speed_kmh": 43.07,
+    "interpolated_frames": 0,
+    "rejected_movements": 93
+  },
+  {
+    "track_id": 11,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 125.76,
+    "average_speed_kmh": 15.48,
+    "maximum_speed_kmh": 43.15,
+    "interpolated_frames": 0,
+    "rejected_movements": 18
+  },
+  {
+    "track_id": 12,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 113.146,
+    "average_speed_kmh": 14.03,
+    "maximum_speed_kmh": 43.07,
+    "interpolated_frames": 4,
+    "rejected_movements": 15
+  },
+  {
+    "track_id": 13,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 0.438,
+    "average_speed_kmh": 39.38,
+    "maximum_speed_kmh": 39.38,
+    "interpolated_frames": 0,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 14,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 119.543,
+    "average_speed_kmh": 14.94,
+    "maximum_speed_kmh": 43.09,
+    "interpolated_frames": 1,
+    "rejected_movements": 23
+  },
+  {
+    "track_id": 15,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 64.128,
+    "average_speed_kmh": 16.98,
+    "maximum_speed_kmh": 35.25,
+    "interpolated_frames": 4,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 16,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 109.988,
+    "average_speed_kmh": 13.62,
+    "maximum_speed_kmh": 42.94,
+    "interpolated_frames": 5,
+    "rejected_movements": 7
+  },
+  {
+    "track_id": 17,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 103.31,
+    "average_speed_kmh": 12.41,
+    "maximum_speed_kmh": 38.22,
+    "interpolated_frames": 0,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 18,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 106.735,
+    "average_speed_kmh": 12.95,
+    "maximum_speed_kmh": 43.04,
+    "interpolated_frames": 0,
+    "rejected_movements": 7
+  },
+  {
+    "track_id": 19,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 78.312,
+    "average_speed_kmh": 11.69,
+    "maximum_speed_kmh": 42.76,
+    "interpolated_frames": 8,
+    "rejected_movements": 36
+  },
+  {
+    "track_id": 20,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 36.17,
+    "average_speed_kmh": 17.5,
+    "maximum_speed_kmh": 39.88,
+    "interpolated_frames": 0,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 21,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 72.716,
+    "average_speed_kmh": 10.1,
+    "maximum_speed_kmh": 42.11,
+    "interpolated_frames": 0,
+    "rejected_movements": 101
+  },
+  {
+    "track_id": 23,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 103.753,
+    "average_speed_kmh": 13.44,
+    "maximum_speed_kmh": 43.17,
+    "interpolated_frames": 0,
+    "rejected_movements": 54
+  },
+  {
+    "track_id": 24,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 55.089,
+    "average_speed_kmh": 8.73,
+    "maximum_speed_kmh": 43.0,
+    "interpolated_frames": 0,
+    "rejected_movements": 24
+  },
+  {
+    "track_id": 25,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 68.447,
+    "average_speed_kmh": 12.27,
+    "maximum_speed_kmh": 42.59,
+    "interpolated_frames": 1,
+    "rejected_movements": 32
+  },
+  {
+    "track_id": 26,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 78.8,
+    "average_speed_kmh": 12.94,
+    "maximum_speed_kmh": 42.04,
+    "interpolated_frames": 0,
+    "rejected_movements": 4
+  },
+  {
+    "track_id": 27,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 0.211,
+    "average_speed_kmh": 18.99,
+    "maximum_speed_kmh": 18.99,
+    "interpolated_frames": 0,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 28,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 42.903,
+    "average_speed_kmh": 11.84,
+    "maximum_speed_kmh": 27.47,
+    "interpolated_frames": 1,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 29,
+    "team_id": 0,
+    "role": "goalkeeper",
+    "distance_meters": 40.46,
+    "average_speed_kmh": 7.18,
+    "maximum_speed_kmh": 31.57,
+    "interpolated_frames": 0,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 30,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 0.345,
+    "average_speed_kmh": 31.01,
+    "maximum_speed_kmh": 31.01,
+    "interpolated_frames": 0,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 31,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 39.639,
+    "average_speed_kmh": 10.08,
+    "maximum_speed_kmh": 42.85,
+    "interpolated_frames": 0,
+    "rejected_movements": 4
+  },
+  {
+    "track_id": 32,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 23.733,
+    "average_speed_kmh": 12.49,
+    "maximum_speed_kmh": 32.73,
+    "interpolated_frames": 1,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 33,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 0.0,
+    "average_speed_kmh": null,
+    "maximum_speed_kmh": null,
+    "interpolated_frames": 0,
+    "rejected_movements": 0
+  },
+  {
+    "track_id": 34,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 0.0,
+    "average_speed_kmh": null,
+    "maximum_speed_kmh": null,
+    "interpolated_frames": 0,
+    "rejected_movements": 4
+  },
+  {
+    "track_id": 35,
+    "team_id": 0,
+    "role": "player",
+    "distance_meters": 10.178,
+    "average_speed_kmh": 26.17,
+    "maximum_speed_kmh": 43.07,
+    "interpolated_frames": 0,
+    "rejected_movements": 33
+  },
+  {
+    "track_id": 36,
+    "team_id": 1,
+    "role": "player",
+    "distance_meters": 13.563,
+    "average_speed_kmh": 27.13,
+    "maximum_speed_kmh": 42.76,
+    "interpolated_frames": 6,
+    "rejected_movements": 9
+  }
+]

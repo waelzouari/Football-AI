@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <link rel="icon" type="image/webp" href="assets/images/football-ai-icon.webp">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>About · Football AI</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+</head>
+
+<body>
+
+    <script type="module">
+
+        import './assets/js/app.js?v=20261208-logo';
+
+        document.querySelector('#page-content').innerHTML = `
+
+            <section class="hero">
+
+                <div>
+
+                    <div class="eyebrow">About the project</div>
+
+                    <h2>A transparent football analytics demonstrator.</h2>
+
+                    <p>
+                        Football-AI turns one short match clip into traceable computer
+                        vision and estimated tactical outputs while preserving the
+                        distinction between observation and inference.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <div class="grid equal-col">
+
+                <article class="card card-pad prose">
+
+                    <h3>Objectives</h3>
+
+                    <p>
+                        Detect and track on-field actors, classify two appearance-based
+                        teams, map observations to a football pitch, quantify movement
+                        and spatial control, and present generated evidence in a usable
+                        interface.
+                    </p>
+
+                    <h3>Architecture</h3>
+
+                    <p>
+                        A GPU Colab notebook performs offline processing.
+                        It exports JSON, videos and images.
+                        This static web layer reads those files through Fetch API
+                        and renders native video, tables and Chart.js charts.
+                    </p>
+
+                    <h3>Main features</h3>
+
+                    <p>
+                        Nine core computer vision renders, ten advanced renders,
+                        tracking-ID analytics, two-team comparison, possession coverage,
+                        passing estimates and missing-data-aware states.
+                    </p>
+
+                </article>
+
+                <article class="card card-pad prose">
+
+                    <h3>Technology</h3>
+
+                    <p>
+                        Roboflow inference, Supervision ByteTrack, SigLIP, UMAP,
+                        K-Means, OpenCV, homography, NumPy and a pure
+                        HTML/CSS/JavaScript frontend.
+                    </p>
+
+                    <h3>Methodology and limitations</h3>
+
+                    <p>
+                        Tracking IDs are anonymous.
+                        Team names are appearance labels.
+                        Movement comes from projected positions and smoothing.
+                        Possession, pass events, alternatives and goal assignments
+                        are estimated and unverified.
+                        Heatmaps are independently normalized.
+                    </p>
+
+                    <h3>Future improvements</h3>
+
+                    <p>
+                        Manual event validation, identity reconciliation,
+                        better ball recovery, calibrated pass models,
+                        H.264 web derivatives, restored heatmap assets
+                        and longer match evaluation.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <article class="card card-pad prose section">
+
+                <h3>Reproducibility</h3>
+
+                <p>
+                    The preserved notebook at
+                    <code>notebooks/football_ai_.ipynb</code>
+                    is the validated six-cell pipeline reference.
+                    Configure secrets through environment variables,
+                    place the original video and required models in their
+                    documented directories, and run the notebook in an
+                    appropriate GPU environment.
+                    The expensive pipeline is intentionally not run by
+                    the web application.
+                </p>
+
+                <p>Launch this interface from the project root:</p>
+
+                <pre><code>python3 -m http.server 8000 --bind 127.0.0.1</code></pre>
+
+                <p>
+                    Then open <code>http://localhost:8000/web/</code>.
+                    This development server exposes the project tree
+                    and must not be used as a public production server.
+                </p>
+
+            </article>
+
+        `;
+
+    </script>
+
+</body>
+
+</html>

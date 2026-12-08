@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <link rel="icon" type="image/webp" href="assets/images/football-ai-icon.webp">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>AI Pipeline · Football AI</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+</head>
+
+<body>
+
+    <script type="module">
+
+        import './assets/js/app.js?v=20261208-logo';
+
+        const steps = [
+
+            [
+                'video',
+                'Input video',
+                '121364_0.mp4 · 750 frames · 1920×1080 · 25 FPS.'
+            ],
+
+            [
+                'scan-line',
+                'Player and ball detection',
+                'Roboflow player model football-players-detection-3zvbc/11 at 0.30 confidence; class-aware outputs with 0.50 NMS.'
+            ],
+
+            [
+                'route',
+                'Multi-object tracking',
+                'Supervision ByteTrack links detections into anonymous tracking IDs.'
+            ],
+
+            [
+                'shapes',
+                'Team classification',
+                'google/siglip-base-patch16-224 embeddings → 3D UMAP → two-cluster K-Means.'
+            ],
+
+            [
+                'scan',
+                'Field keypoint detection',
+                'football-field-detection-f07vi/14 at 0.30 confidence; keypoints filtered above 0.50.'
+            ],
+
+            [
+                'move-3d',
+                'Homography',
+                'Detected image keypoints map to SoccerPitchConfiguration reference vertices.'
+            ],
+
+            [
+                'map-pin',
+                'Pitch projection',
+                'Players and ball are projected into the pitch coordinate system.'
+            ],
+
+            [
+                'chart-no-axes-combined',
+                'Basic analytics',
+                'Distance, possession, Voronoi spatial control, video renders and independently normalized heatmaps.'
+            ],
+
+            [
+                'activity',
+                'Advanced analytics',
+                'Short-gap interpolation, Gaussian smoothing, movement, estimated possession and heuristic passing.'
+            ],
+
+            [
+                'film',
+                'Rendering and export',
+                'Nine basic videos, ten advanced videos, JSON datasets and heatmap references.'
+            ],
+
+            [
+                'layout-dashboard',
+                'Web platform',
+                'This read-only interface loads existing assets; it never runs inference.'
+            ]
+
+        ];
+
+        document.querySelector('#page-content').innerHTML = `
+
+            <section class="hero">
+
+                <div>
+
+                    <div class="eyebrow">Reproducible workflow</div>
+
+                    <h2>From pixels to pitch intelligence.</h2>
+
+                    <p>
+                        The validated Google Colab notebook remains the source of truth.
+                        The website consumes only exported results.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <div class="grid two-col">
+
+                <section class="pipeline">
+
+                    ${steps.map(([i, t, d]) => `
+
+                        <article class="pipeline-step">
+
+                            <span class="icon">
+
+                                <i data-lucide="${i}"></i>
+
+                            </span>
+
+                            <div>
+
+                                <h3>${t}</h3>
+
+                                <p>${d}</p>
+
+                            </div>
+
+                        </article>
+
+                    `).join('')}
+
+                </section>
+
+                <aside class="stack">
+
+                    <article class="card card-pad prose">
+
+                        <h3>Six final notebook stages</h3>
+
+                        <p>
+                            <strong>Cell 1:</strong> GPU environment, models,
+                            saved classifier and pipeline configuration.
+                        </p>
+
+                        <p>
+                            <strong>Cell 2:</strong> Unified detection, tracking,
+                            team assignment, keypoints and projection.
+                        </p>
+
+                        <p>
+                            <strong>Cell 3:</strong> Nine core result videos.
+                        </p>
+
+                        <p>
+                            <strong>Cell 4:</strong> Statistics, JSON export
+                            and heatmap generation.
+                        </p>
+
+                        <p>
+                            <strong>Cell 5:</strong> Advanced analytics engine.
+                        </p>
+
+                        <p>
+                            <strong>Cell 6:</strong> Ten advanced video renders.
+                        </p>
+
+                    </article>
+
+                    <article class="card card-pad prose">
+
+                        <h3>Known limitations</h3>
+
+                        <ul>
+
+                            <li>Missing ball detections and interpolated positions</li>
+
+                            <li>Possible tracking-ID switches</li>
+
+                            <li>Keypoint and homography inaccuracies</li>
+
+                            <li>Movement metrics estimated from projected positions</li>
+
+                            <li>Unknown possession on uncovered frames</li>
+
+                            <li>Unverified possession, goal and passing heuristics</li>
+
+                        </ul>
+
+                    </article>
+
+                    <div class="notice">
+
+                        Model IDs, thresholds and coordinate conventions shown here
+                        were extracted from the preserved notebook.
+                        No inference is triggered by this page.
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        `;
+
+        window.lucide?.createIcons();
+
+    </script>
+
+</body>
+
+</html>

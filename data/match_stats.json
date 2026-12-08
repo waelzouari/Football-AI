@@ -1,0 +1,33 @@
+{
+  "project": "Football-AI",
+  "video_name": "121364_0.mp4",
+  "duration_seconds": 30.0,
+  "fps": 25.0,
+  "total_frames": 750,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "total_tracked_player_ids": 35,
+  "total_teams": 2,
+  "valid_homographies": 750,
+  "homography_success_percentage": 100.0,
+  "valid_ball_positions": 483,
+  "ball_tracking_percentage": 64.4,
+  "ball_positions_inside_pitch": 483,
+  "missing_ball_frames": 267,
+  "known_possession_frames": 221,
+  "unknown_possession_frames": 529,
+  "unknown_possession_percentage": 70.53,
+  "spatial_control_valid_frames": 750,
+  "total_distance_meters": 2167.282,
+  "generated_videos": 9,
+  "generated_heatmaps": 38,
+  "analytics_method": {
+    "distance": "Consecutive projected positions",
+    "possession": "Nearest player within 1.5 meters",
+    "spatial_control": "Nearest-player Voronoi approximation",
+    "maximum_accepted_speed_mps": 12.0,
+    "heatmap_normalization": "Independent per image"
+  }
+}

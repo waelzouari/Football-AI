@@ -1,0 +1,7862 @@
+[
+  {
+    "frame_index": 0,
+    "timestamp": 0.0,
+    "position": [
+      6893.063,
+      460.789
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 1,
+    "timestamp": 0.04,
+    "position": [
+      6893.063,
+      460.789
+    ],
+    "source": "observed",
+    "speed_kmh": 0.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 2,
+    "timestamp": 0.08,
+    "position": [
+      6726.346,
+      727.785
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 3,
+    "timestamp": 0.12,
+    "position": [
+      6690.362,
+      904.691
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 4,
+    "timestamp": 0.16,
+    "position": [
+      6690.79,
+      1058.648
+    ],
+    "source": "observed",
+    "speed_kmh": 138.56,
+    "break_before": false
+  },
+  {
+    "frame_index": 5,
+    "timestamp": 0.2,
+    "position": [
+      6642.602,
+      1267.196
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 6,
+    "timestamp": 0.24,
+    "position": [
+      6602.457,
+      1481.221
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 7,
+    "timestamp": 0.28,
+    "position": [
+      6659.108,
+      1596.378
+    ],
+    "source": "observed",
+    "speed_kmh": 115.5,
+    "break_before": false
+  },
+  {
+    "frame_index": 8,
+    "timestamp": 0.32,
+    "position": [
+      6707.363,
+      1724.875
+    ],
+    "source": "observed",
+    "speed_kmh": 123.53,
+    "break_before": false
+  },
+  {
+    "frame_index": 9,
+    "timestamp": 0.36,
+    "position": [
+      6756.785,
+      1853.399
+    ],
+    "source": "interpolated",
+    "speed_kmh": 123.93,
+    "break_before": false
+  },
+  {
+    "frame_index": 10,
+    "timestamp": 0.4,
+    "position": [
+      6806.207,
+      1981.922
+    ],
+    "source": "observed",
+    "speed_kmh": 123.93,
+    "break_before": false
+  },
+  {
+    "frame_index": 11,
+    "timestamp": 0.44,
+    "position": [
+      6877.922,
+      2117.798
+    ],
+    "source": "observed",
+    "speed_kmh": 138.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 12,
+    "timestamp": 0.48,
+    "position": [
+      6924.847,
+      2207.839
+    ],
+    "source": "observed",
+    "speed_kmh": 91.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 13,
+    "timestamp": 0.52,
+    "position": [
+      6973.431,
+      2323.55
+    ],
+    "source": "observed",
+    "speed_kmh": 112.95,
+    "break_before": false
+  },
+  {
+    "frame_index": 14,
+    "timestamp": 0.56,
+    "position": [
+      7010.121,
+      2455.907
+    ],
+    "source": "observed",
+    "speed_kmh": 123.61,
+    "break_before": false
+  },
+  {
+    "frame_index": 15,
+    "timestamp": 0.6,
+    "position": [
+      7031.149,
+      2651.822
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 16,
+    "timestamp": 0.64,
+    "position": [
+      7064.984,
+      2790.891
+    ],
+    "source": "observed",
+    "speed_kmh": 128.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 17,
+    "timestamp": 0.68,
+    "position": [
+      7093.049,
+      2940.83
+    ],
+    "source": "observed",
+    "speed_kmh": 137.29,
+    "break_before": false
+  },
+  {
+    "frame_index": 18,
+    "timestamp": 0.72,
+    "position": [
+      7073.502,
+      2994.107
+    ],
+    "source": "interpolated",
+    "speed_kmh": 51.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 19,
+    "timestamp": 0.76,
+    "position": [
+      7053.954,
+      3047.384
+    ],
+    "source": "interpolated",
+    "speed_kmh": 51.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 20,
+    "timestamp": 0.8,
+    "position": [
+      7034.406,
+      3100.662
+    ],
+    "source": "observed",
+    "speed_kmh": 51.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 21,
+    "timestamp": 0.84,
+    "position": [
+      6965.452,
+      3009.422
+    ],
+    "source": "observed",
+    "speed_kmh": 102.93,
+    "break_before": false
+  },
+  {
+    "frame_index": 22,
+    "timestamp": 0.88,
+    "position": [
+      6895.451,
+      2924.431
+    ],
+    "source": "observed",
+    "speed_kmh": 99.1,
+    "break_before": false
+  },
+  {
+    "frame_index": 23,
+    "timestamp": 0.92,
+    "position": [
+      6831.377,
+      2887.353
+    ],
+    "source": "observed",
+    "speed_kmh": 66.63,
+    "break_before": false
+  },
+  {
+    "frame_index": 24,
+    "timestamp": 0.96,
+    "position": [
+      6743.192,
+      2806.302
+    ],
+    "source": "observed",
+    "speed_kmh": 107.8,
+    "break_before": false
+  },
+  {
+    "frame_index": 25,
+    "timestamp": 1.0,
+    "position": [
+      6731.7,
+      2752.266
+    ],
+    "source": "interpolated",
+    "speed_kmh": 49.72,
+    "break_before": false
+  },
+  {
+    "frame_index": 26,
+    "timestamp": 1.04,
+    "position": [
+      6720.208,
+      2698.229
+    ],
+    "source": "interpolated",
+    "speed_kmh": 49.72,
+    "break_before": false
+  },
+  {
+    "frame_index": 27,
+    "timestamp": 1.08,
+    "position": [
+      6708.715,
+      2644.193
+    ],
+    "source": "observed",
+    "speed_kmh": 49.72,
+    "break_before": false
+  },
+  {
+    "frame_index": 28,
+    "timestamp": 1.12,
+    "position": [
+      6663.645,
+      2656.48
+    ],
+    "source": "observed",
+    "speed_kmh": 42.04,
+    "break_before": false
+  },
+  {
+    "frame_index": 29,
+    "timestamp": 1.16,
+    "position": [
+      6599.372,
+      2652.537
+    ],
+    "source": "observed",
+    "speed_kmh": 57.95,
+    "break_before": false
+  },
+  {
+    "frame_index": 30,
+    "timestamp": 1.2,
+    "position": [
+      6542.08,
+      2604.022
+    ],
+    "source": "observed",
+    "speed_kmh": 67.57,
+    "break_before": false
+  },
+  {
+    "frame_index": 31,
+    "timestamp": 1.24,
+    "position": [
+      6475.865,
+      2627.264
+    ],
+    "source": "observed",
+    "speed_kmh": 63.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 32,
+    "timestamp": 1.28,
+    "position": [
+      6406.368,
+      2649.852
+    ],
+    "source": "observed",
+    "speed_kmh": 65.77,
+    "break_before": false
+  },
+  {
+    "frame_index": 33,
+    "timestamp": 1.32,
+    "position": [
+      6362.444,
+      2625.652
+    ],
+    "source": "observed",
+    "speed_kmh": 45.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 34,
+    "timestamp": 1.36,
+    "position": [
+      6310.261,
+      2658.186
+    ],
+    "source": "interpolated",
+    "speed_kmh": 55.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 35,
+    "timestamp": 1.4,
+    "position": [
+      6258.079,
+      2690.72
+    ],
+    "source": "interpolated",
+    "speed_kmh": 55.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 36,
+    "timestamp": 1.44,
+    "position": [
+      6205.896,
+      2723.255
+    ],
+    "source": "observed",
+    "speed_kmh": 55.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 37,
+    "timestamp": 1.48,
+    "position": [
+      6154.263,
+      2760.137
+    ],
+    "source": "observed",
+    "speed_kmh": 57.11,
+    "break_before": false
+  },
+  {
+    "frame_index": 38,
+    "timestamp": 1.52,
+    "position": [
+      6090.591,
+      2782.767
+    ],
+    "source": "observed",
+    "speed_kmh": 60.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 39,
+    "timestamp": 1.56,
+    "position": [
+      6044.51,
+      2832.431
+    ],
+    "source": "observed",
+    "speed_kmh": 60.97,
+    "break_before": false
+  },
+  {
+    "frame_index": 40,
+    "timestamp": 1.6,
+    "position": [
+      5990.895,
+      2910.012
+    ],
+    "source": "observed",
+    "speed_kmh": 84.87,
+    "break_before": false
+  },
+  {
+    "frame_index": 41,
+    "timestamp": 1.64,
+    "position": [
+      5939.715,
+      2944.256
+    ],
+    "source": "observed",
+    "speed_kmh": 55.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 42,
+    "timestamp": 1.68,
+    "position": [
+      5891.483,
+      3018.806
+    ],
+    "source": "interpolated",
+    "speed_kmh": 79.91,
+    "break_before": false
+  },
+  {
+    "frame_index": 43,
+    "timestamp": 1.72,
+    "position": [
+      5843.251,
+      3093.356
+    ],
+    "source": "interpolated",
+    "speed_kmh": 79.91,
+    "break_before": false
+  },
+  {
+    "frame_index": 44,
+    "timestamp": 1.76,
+    "position": [
+      5795.02,
+      3167.906
+    ],
+    "source": "observed",
+    "speed_kmh": 79.91,
+    "break_before": false
+  },
+  {
+    "frame_index": 45,
+    "timestamp": 1.8,
+    "position": [
+      5743.237,
+      3221.065
+    ],
+    "source": "interpolated",
+    "speed_kmh": 66.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 46,
+    "timestamp": 1.84,
+    "position": [
+      5691.455,
+      3274.225
+    ],
+    "source": "interpolated",
+    "speed_kmh": 66.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 47,
+    "timestamp": 1.88,
+    "position": [
+      5639.673,
+      3327.384
+    ],
+    "source": "interpolated",
+    "speed_kmh": 66.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 48,
+    "timestamp": 1.92,
+    "position": [
+      5587.89,
+      3380.543
+    ],
+    "source": "interpolated",
+    "speed_kmh": 66.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 49,
+    "timestamp": 1.96,
+    "position": [
+      5536.108,
+      3433.703
+    ],
+    "source": "interpolated",
+    "speed_kmh": 66.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 50,
+    "timestamp": 2.0,
+    "position": [
+      5484.326,
+      3486.862
+    ],
+    "source": "observed",
+    "speed_kmh": 66.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 51,
+    "timestamp": 2.04,
+    "position": [
+      5438.76,
+      3506.812
+    ],
+    "source": "observed",
+    "speed_kmh": 44.77,
+    "break_before": false
+  },
+  {
+    "frame_index": 52,
+    "timestamp": 2.08,
+    "position": [
+      5380.215,
+      3485.448
+    ],
+    "source": "observed",
+    "speed_kmh": 56.09,
+    "break_before": false
+  },
+  {
+    "frame_index": 53,
+    "timestamp": 2.12,
+    "position": [
+      5325.168,
+      3474.525
+    ],
+    "source": "observed",
+    "speed_kmh": 50.51,
+    "break_before": false
+  },
+  {
+    "frame_index": 54,
+    "timestamp": 2.16,
+    "position": [
+      5275.042,
+      3479.218
+    ],
+    "source": "observed",
+    "speed_kmh": 45.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 55,
+    "timestamp": 2.2,
+    "position": [
+      5247.449,
+      3483.139
+    ],
+    "source": "observed",
+    "speed_kmh": 25.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 56,
+    "timestamp": 2.24,
+    "position": [
+      5202.862,
+      3486.32
+    ],
+    "source": "observed",
+    "speed_kmh": 40.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 57,
+    "timestamp": 2.28,
+    "position": [
+      5160.52,
+      3491.282
+    ],
+    "source": "observed",
+    "speed_kmh": 38.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 58,
+    "timestamp": 2.32,
+    "position": [
+      5112.915,
+      3508.474
+    ],
+    "source": "observed",
+    "speed_kmh": 45.55,
+    "break_before": false
+  },
+  {
+    "frame_index": 59,
+    "timestamp": 2.36,
+    "position": [
+      5065.349,
+      3535.934
+    ],
+    "source": "observed",
+    "speed_kmh": 49.43,
+    "break_before": false
+  },
+  {
+    "frame_index": 60,
+    "timestamp": 2.4,
+    "position": [
+      5014.527,
+      3571.392
+    ],
+    "source": "interpolated",
+    "speed_kmh": 55.77,
+    "break_before": false
+  },
+  {
+    "frame_index": 61,
+    "timestamp": 2.44,
+    "position": [
+      4963.706,
+      3606.85
+    ],
+    "source": "observed",
+    "speed_kmh": 55.77,
+    "break_before": false
+  },
+  {
+    "frame_index": 62,
+    "timestamp": 2.48,
+    "position": [
+      4929.125,
+      3582.893
+    ],
+    "source": "observed",
+    "speed_kmh": 37.86,
+    "break_before": false
+  },
+  {
+    "frame_index": 63,
+    "timestamp": 2.52,
+    "position": [
+      4889.624,
+      3573.184
+    ],
+    "source": "observed",
+    "speed_kmh": 36.61,
+    "break_before": false
+  },
+  {
+    "frame_index": 64,
+    "timestamp": 2.56,
+    "position": [
+      4883.479,
+      3594.717
+    ],
+    "source": "observed",
+    "speed_kmh": 20.15,
+    "break_before": false
+  },
+  {
+    "frame_index": 65,
+    "timestamp": 2.6,
+    "position": [
+      4865.14,
+      3602.407
+    ],
+    "source": "observed",
+    "speed_kmh": 17.9,
+    "break_before": false
+  },
+  {
+    "frame_index": 66,
+    "timestamp": 2.64,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 67,
+    "timestamp": 2.68,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 68,
+    "timestamp": 2.72,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 69,
+    "timestamp": 2.76,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 70,
+    "timestamp": 2.8,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 71,
+    "timestamp": 2.84,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 72,
+    "timestamp": 2.88,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 73,
+    "timestamp": 2.92,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 74,
+    "timestamp": 2.96,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 75,
+    "timestamp": 3.0,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 76,
+    "timestamp": 3.04,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 77,
+    "timestamp": 3.08,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 78,
+    "timestamp": 3.12,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 79,
+    "timestamp": 3.16,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 80,
+    "timestamp": 3.2,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 81,
+    "timestamp": 3.24,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 82,
+    "timestamp": 3.28,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 83,
+    "timestamp": 3.32,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 84,
+    "timestamp": 3.36,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 85,
+    "timestamp": 3.4,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 86,
+    "timestamp": 3.44,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 87,
+    "timestamp": 3.48,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 88,
+    "timestamp": 3.52,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 89,
+    "timestamp": 3.56,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 90,
+    "timestamp": 3.6,
+    "position": [
+      4323.889,
+      1800.495
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 91,
+    "timestamp": 3.64,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 92,
+    "timestamp": 3.68,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 93,
+    "timestamp": 3.72,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 94,
+    "timestamp": 3.76,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 95,
+    "timestamp": 3.8,
+    "position": [
+      4911.432,
+      4026.431
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 96,
+    "timestamp": 3.84,
+    "position": [
+      4907.24,
+      4054.672
+    ],
+    "source": "observed",
+    "speed_kmh": 25.7,
+    "break_before": false
+  },
+  {
+    "frame_index": 97,
+    "timestamp": 3.88,
+    "position": [
+      4899.425,
+      4062.857
+    ],
+    "source": "observed",
+    "speed_kmh": 10.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 98,
+    "timestamp": 3.92,
+    "position": [
+      4891.461,
+      4079.67
+    ],
+    "source": "observed",
+    "speed_kmh": 16.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 99,
+    "timestamp": 3.96,
+    "position": [
+      4894.19,
+      4098.358
+    ],
+    "source": "observed",
+    "speed_kmh": 17.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 100,
+    "timestamp": 4.0,
+    "position": [
+      4900.709,
+      4123.964
+    ],
+    "source": "observed",
+    "speed_kmh": 23.78,
+    "break_before": false
+  },
+  {
+    "frame_index": 101,
+    "timestamp": 4.04,
+    "position": [
+      4909.588,
+      4242.228
+    ],
+    "source": "observed",
+    "speed_kmh": 106.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 102,
+    "timestamp": 4.08,
+    "position": [
+      4905.52,
+      4264.474
+    ],
+    "source": "observed",
+    "speed_kmh": 20.35,
+    "break_before": false
+  },
+  {
+    "frame_index": 103,
+    "timestamp": 4.12,
+    "position": [
+      4902.313,
+      4282.219
+    ],
+    "source": "observed",
+    "speed_kmh": 16.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 104,
+    "timestamp": 4.16,
+    "position": [
+      4896.611,
+      4290.276
+    ],
+    "source": "observed",
+    "speed_kmh": 8.88,
+    "break_before": false
+  },
+  {
+    "frame_index": 105,
+    "timestamp": 4.2,
+    "position": [
+      4891.709,
+      4310.067
+    ],
+    "source": "observed",
+    "speed_kmh": 18.35,
+    "break_before": false
+  },
+  {
+    "frame_index": 106,
+    "timestamp": 4.24,
+    "position": [
+      4880.902,
+      4364.178
+    ],
+    "source": "interpolated",
+    "speed_kmh": 49.66,
+    "break_before": false
+  },
+  {
+    "frame_index": 107,
+    "timestamp": 4.28,
+    "position": [
+      4870.095,
+      4418.288
+    ],
+    "source": "observed",
+    "speed_kmh": 49.66,
+    "break_before": false
+  },
+  {
+    "frame_index": 108,
+    "timestamp": 4.32,
+    "position": [
+      4904.471,
+      4297.907
+    ],
+    "source": "observed",
+    "speed_kmh": 112.67,
+    "break_before": false
+  },
+  {
+    "frame_index": 109,
+    "timestamp": 4.36,
+    "position": [
+      4914.501,
+      4279.455
+    ],
+    "source": "observed",
+    "speed_kmh": 18.9,
+    "break_before": false
+  },
+  {
+    "frame_index": 110,
+    "timestamp": 4.4,
+    "position": [
+      4904.925,
+      4291.044
+    ],
+    "source": "observed",
+    "speed_kmh": 13.53,
+    "break_before": false
+  },
+  {
+    "frame_index": 111,
+    "timestamp": 4.44,
+    "position": [
+      4902.834,
+      4307.737
+    ],
+    "source": "interpolated",
+    "speed_kmh": 15.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 112,
+    "timestamp": 4.48,
+    "position": [
+      4900.743,
+      4324.431
+    ],
+    "source": "interpolated",
+    "speed_kmh": 15.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 113,
+    "timestamp": 4.52,
+    "position": [
+      4898.652,
+      4341.124
+    ],
+    "source": "interpolated",
+    "speed_kmh": 15.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 114,
+    "timestamp": 4.56,
+    "position": [
+      4896.561,
+      4357.817
+    ],
+    "source": "observed",
+    "speed_kmh": 15.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 115,
+    "timestamp": 4.6,
+    "position": [
+      4901.076,
+      4383.962
+    ],
+    "source": "observed",
+    "speed_kmh": 23.88,
+    "break_before": false
+  },
+  {
+    "frame_index": 116,
+    "timestamp": 4.64,
+    "position": [
+      4900.404,
+      4411.759
+    ],
+    "source": "interpolated",
+    "speed_kmh": 25.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 117,
+    "timestamp": 4.68,
+    "position": [
+      4899.732,
+      4439.555
+    ],
+    "source": "observed",
+    "speed_kmh": 25.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 118,
+    "timestamp": 4.72,
+    "position": [
+      4904.818,
+      4457.248
+    ],
+    "source": "observed",
+    "speed_kmh": 16.57,
+    "break_before": false
+  },
+  {
+    "frame_index": 119,
+    "timestamp": 4.76,
+    "position": [
+      4942.238,
+      4518.001
+    ],
+    "source": "observed",
+    "speed_kmh": 64.22,
+    "break_before": false
+  },
+  {
+    "frame_index": 120,
+    "timestamp": 4.8,
+    "position": [
+      4901.655,
+      4485.412
+    ],
+    "source": "observed",
+    "speed_kmh": 46.84,
+    "break_before": false
+  },
+  {
+    "frame_index": 121,
+    "timestamp": 4.84,
+    "position": [
+      4903.096,
+      4501.248
+    ],
+    "source": "observed",
+    "speed_kmh": 14.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 122,
+    "timestamp": 4.88,
+    "position": [
+      4912.511,
+      4530.396
+    ],
+    "source": "observed",
+    "speed_kmh": 27.57,
+    "break_before": false
+  },
+  {
+    "frame_index": 123,
+    "timestamp": 4.92,
+    "position": [
+      4907.901,
+      4544.241
+    ],
+    "source": "interpolated",
+    "speed_kmh": 13.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 124,
+    "timestamp": 4.96,
+    "position": [
+      4903.291,
+      4558.085
+    ],
+    "source": "interpolated",
+    "speed_kmh": 13.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 125,
+    "timestamp": 5.0,
+    "position": [
+      4898.681,
+      4571.93
+    ],
+    "source": "interpolated",
+    "speed_kmh": 13.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 126,
+    "timestamp": 5.04,
+    "position": [
+      4894.071,
+      4585.775
+    ],
+    "source": "observed",
+    "speed_kmh": 13.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 127,
+    "timestamp": 5.08,
+    "position": [
+      4885.332,
+      4602.552
+    ],
+    "source": "observed",
+    "speed_kmh": 17.03,
+    "break_before": false
+  },
+  {
+    "frame_index": 128,
+    "timestamp": 5.12,
+    "position": [
+      4906.367,
+      4626.259
+    ],
+    "source": "interpolated",
+    "speed_kmh": 28.52,
+    "break_before": false
+  },
+  {
+    "frame_index": 129,
+    "timestamp": 5.16,
+    "position": [
+      4927.403,
+      4649.966
+    ],
+    "source": "observed",
+    "speed_kmh": 28.52,
+    "break_before": false
+  },
+  {
+    "frame_index": 130,
+    "timestamp": 5.2,
+    "position": [
+      4933.391,
+      4711.966
+    ],
+    "source": "observed",
+    "speed_kmh": 56.06,
+    "break_before": false
+  },
+  {
+    "frame_index": 131,
+    "timestamp": 5.24,
+    "position": [
+      4973.719,
+      4743.598
+    ],
+    "source": "observed",
+    "speed_kmh": 46.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 132,
+    "timestamp": 5.28,
+    "position": [
+      5000.262,
+      4767.631
+    ],
+    "source": "observed",
+    "speed_kmh": 32.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 133,
+    "timestamp": 5.32,
+    "position": [
+      5032.047,
+      4812.938
+    ],
+    "source": "observed",
+    "speed_kmh": 49.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 134,
+    "timestamp": 5.36,
+    "position": [
+      5048.166,
+      4840.015
+    ],
+    "source": "observed",
+    "speed_kmh": 28.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 135,
+    "timestamp": 5.4,
+    "position": [
+      5077.684,
+      4866.084
+    ],
+    "source": "observed",
+    "speed_kmh": 35.44,
+    "break_before": false
+  },
+  {
+    "frame_index": 136,
+    "timestamp": 5.44,
+    "position": [
+      5099.495,
+      4893.251
+    ],
+    "source": "observed",
+    "speed_kmh": 31.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 137,
+    "timestamp": 5.48,
+    "position": [
+      5121.319,
+      4935.322
+    ],
+    "source": "observed",
+    "speed_kmh": 42.65,
+    "break_before": false
+  },
+  {
+    "frame_index": 138,
+    "timestamp": 5.52,
+    "position": [
+      5142.618,
+      4985.017
+    ],
+    "source": "observed",
+    "speed_kmh": 48.66,
+    "break_before": false
+  },
+  {
+    "frame_index": 139,
+    "timestamp": 5.56,
+    "position": [
+      5166.106,
+      5025.454
+    ],
+    "source": "observed",
+    "speed_kmh": 42.09,
+    "break_before": false
+  },
+  {
+    "frame_index": 140,
+    "timestamp": 5.6,
+    "position": [
+      5185.227,
+      5047.587
+    ],
+    "source": "observed",
+    "speed_kmh": 26.32,
+    "break_before": false
+  },
+  {
+    "frame_index": 141,
+    "timestamp": 5.64,
+    "position": [
+      5203.227,
+      5081.577
+    ],
+    "source": "observed",
+    "speed_kmh": 34.62,
+    "break_before": false
+  },
+  {
+    "frame_index": 142,
+    "timestamp": 5.68,
+    "position": [
+      5218.039,
+      5124.136
+    ],
+    "source": "observed",
+    "speed_kmh": 40.56,
+    "break_before": false
+  },
+  {
+    "frame_index": 143,
+    "timestamp": 5.72,
+    "position": [
+      5233.765,
+      5161.443
+    ],
+    "source": "observed",
+    "speed_kmh": 36.44,
+    "break_before": false
+  },
+  {
+    "frame_index": 144,
+    "timestamp": 5.76,
+    "position": [
+      5255.655,
+      5187.942
+    ],
+    "source": "observed",
+    "speed_kmh": 30.93,
+    "break_before": false
+  },
+  {
+    "frame_index": 145,
+    "timestamp": 5.8,
+    "position": [
+      5277.931,
+      5218.66
+    ],
+    "source": "observed",
+    "speed_kmh": 34.15,
+    "break_before": false
+  },
+  {
+    "frame_index": 146,
+    "timestamp": 5.84,
+    "position": [
+      5296.353,
+      5249.363
+    ],
+    "source": "observed",
+    "speed_kmh": 32.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 147,
+    "timestamp": 5.88,
+    "position": [
+      5312.157,
+      5267.918
+    ],
+    "source": "observed",
+    "speed_kmh": 21.94,
+    "break_before": false
+  },
+  {
+    "frame_index": 148,
+    "timestamp": 5.92,
+    "position": [
+      5321.571,
+      5286.891
+    ],
+    "source": "observed",
+    "speed_kmh": 19.06,
+    "break_before": false
+  },
+  {
+    "frame_index": 149,
+    "timestamp": 5.96,
+    "position": [
+      5336.511,
+      5312.342
+    ],
+    "source": "observed",
+    "speed_kmh": 26.56,
+    "break_before": false
+  },
+  {
+    "frame_index": 150,
+    "timestamp": 6.0,
+    "position": [
+      5346.295,
+      5337.388
+    ],
+    "source": "observed",
+    "speed_kmh": 24.2,
+    "break_before": false
+  },
+  {
+    "frame_index": 151,
+    "timestamp": 6.04,
+    "position": [
+      5359.014,
+      5364.234
+    ],
+    "source": "observed",
+    "speed_kmh": 26.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 152,
+    "timestamp": 6.08,
+    "position": [
+      5371.151,
+      5394.264
+    ],
+    "source": "observed",
+    "speed_kmh": 29.15,
+    "break_before": false
+  },
+  {
+    "frame_index": 153,
+    "timestamp": 6.12,
+    "position": [
+      5382.3,
+      5418.677
+    ],
+    "source": "observed",
+    "speed_kmh": 24.15,
+    "break_before": false
+  },
+  {
+    "frame_index": 154,
+    "timestamp": 6.16,
+    "position": [
+      5396.937,
+      5443.766
+    ],
+    "source": "observed",
+    "speed_kmh": 26.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 155,
+    "timestamp": 6.2,
+    "position": [
+      5405.516,
+      5467.937
+    ],
+    "source": "observed",
+    "speed_kmh": 23.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 156,
+    "timestamp": 6.24,
+    "position": [
+      5414.101,
+      5482.624
+    ],
+    "source": "observed",
+    "speed_kmh": 15.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 157,
+    "timestamp": 6.28,
+    "position": [
+      5406.783,
+      5491.235
+    ],
+    "source": "observed",
+    "speed_kmh": 10.17,
+    "break_before": false
+  },
+  {
+    "frame_index": 158,
+    "timestamp": 6.32,
+    "position": [
+      5398.053,
+      5508.459
+    ],
+    "source": "observed",
+    "speed_kmh": 17.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 159,
+    "timestamp": 6.36,
+    "position": [
+      5386.679,
+      5506.575
+    ],
+    "source": "observed",
+    "speed_kmh": 10.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 160,
+    "timestamp": 6.4,
+    "position": [
+      5378.101,
+      5514.464
+    ],
+    "source": "observed",
+    "speed_kmh": 10.49,
+    "break_before": false
+  },
+  {
+    "frame_index": 161,
+    "timestamp": 6.44,
+    "position": [
+      5367.716,
+      5522.201
+    ],
+    "source": "observed",
+    "speed_kmh": 11.65,
+    "break_before": false
+  },
+  {
+    "frame_index": 162,
+    "timestamp": 6.48,
+    "position": [
+      5362.56,
+      5517.458
+    ],
+    "source": "observed",
+    "speed_kmh": 6.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 163,
+    "timestamp": 6.52,
+    "position": [
+      5361.465,
+      5514.066
+    ],
+    "source": "observed",
+    "speed_kmh": 3.21,
+    "break_before": false
+  },
+  {
+    "frame_index": 164,
+    "timestamp": 6.56,
+    "position": [
+      5359.19,
+      5520.472
+    ],
+    "source": "observed",
+    "speed_kmh": 6.12,
+    "break_before": false
+  },
+  {
+    "frame_index": 165,
+    "timestamp": 6.6,
+    "position": [
+      5355.57,
+      5522.058
+    ],
+    "source": "observed",
+    "speed_kmh": 3.56,
+    "break_before": false
+  },
+  {
+    "frame_index": 166,
+    "timestamp": 6.64,
+    "position": [
+      5348.342,
+      5541.26
+    ],
+    "source": "observed",
+    "speed_kmh": 18.47,
+    "break_before": false
+  },
+  {
+    "frame_index": 167,
+    "timestamp": 6.68,
+    "position": [
+      5347.209,
+      5504.833
+    ],
+    "source": "observed",
+    "speed_kmh": 32.8,
+    "break_before": false
+  },
+  {
+    "frame_index": 168,
+    "timestamp": 6.72,
+    "position": [
+      5338.955,
+      5503.753
+    ],
+    "source": "observed",
+    "speed_kmh": 7.49,
+    "break_before": false
+  },
+  {
+    "frame_index": 169,
+    "timestamp": 6.76,
+    "position": [
+      5328.132,
+      5503.088
+    ],
+    "source": "observed",
+    "speed_kmh": 9.76,
+    "break_before": false
+  },
+  {
+    "frame_index": 170,
+    "timestamp": 6.8,
+    "position": [
+      5319.62,
+      5500.023
+    ],
+    "source": "observed",
+    "speed_kmh": 8.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 171,
+    "timestamp": 6.84,
+    "position": [
+      5310.627,
+      5508.896
+    ],
+    "source": "observed",
+    "speed_kmh": 11.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 172,
+    "timestamp": 6.88,
+    "position": [
+      5296.354,
+      5558.456
+    ],
+    "source": "observed",
+    "speed_kmh": 46.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 173,
+    "timestamp": 6.92,
+    "position": [
+      5286.33,
+      5568.472
+    ],
+    "source": "observed",
+    "speed_kmh": 12.75,
+    "break_before": false
+  },
+  {
+    "frame_index": 174,
+    "timestamp": 6.96,
+    "position": [
+      5281.023,
+      5573.117
+    ],
+    "source": "observed",
+    "speed_kmh": 6.35,
+    "break_before": false
+  },
+  {
+    "frame_index": 175,
+    "timestamp": 7.0,
+    "position": [
+      5281.239,
+      5586.137
+    ],
+    "source": "observed",
+    "speed_kmh": 11.72,
+    "break_before": false
+  },
+  {
+    "frame_index": 176,
+    "timestamp": 7.04,
+    "position": [
+      5281.841,
+      5560.917
+    ],
+    "source": "observed",
+    "speed_kmh": 22.7,
+    "break_before": false
+  },
+  {
+    "frame_index": 177,
+    "timestamp": 7.08,
+    "position": [
+      5279.009,
+      5579.885
+    ],
+    "source": "observed",
+    "speed_kmh": 17.26,
+    "break_before": false
+  },
+  {
+    "frame_index": 178,
+    "timestamp": 7.12,
+    "position": [
+      5274.023,
+      5597.022
+    ],
+    "source": "observed",
+    "speed_kmh": 16.06,
+    "break_before": false
+  },
+  {
+    "frame_index": 179,
+    "timestamp": 7.16,
+    "position": [
+      5268.994,
+      5600.438
+    ],
+    "source": "observed",
+    "speed_kmh": 5.47,
+    "break_before": false
+  },
+  {
+    "frame_index": 180,
+    "timestamp": 7.2,
+    "position": [
+      5265.058,
+      5614.434
+    ],
+    "source": "observed",
+    "speed_kmh": 13.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 181,
+    "timestamp": 7.24,
+    "position": [
+      5262.44,
+      5620.287
+    ],
+    "source": "observed",
+    "speed_kmh": 5.77,
+    "break_before": false
+  },
+  {
+    "frame_index": 182,
+    "timestamp": 7.28,
+    "position": [
+      5257.468,
+      5621.23
+    ],
+    "source": "observed",
+    "speed_kmh": 4.55,
+    "break_before": false
+  },
+  {
+    "frame_index": 183,
+    "timestamp": 7.32,
+    "position": [
+      5258.488,
+      5626.838
+    ],
+    "source": "observed",
+    "speed_kmh": 5.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 184,
+    "timestamp": 7.36,
+    "position": [
+      5253.449,
+      5634.375
+    ],
+    "source": "observed",
+    "speed_kmh": 8.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 185,
+    "timestamp": 7.4,
+    "position": [
+      5228.82,
+      5617.749
+    ],
+    "source": "interpolated",
+    "speed_kmh": 26.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 186,
+    "timestamp": 7.44,
+    "position": [
+      5204.19,
+      5601.124
+    ],
+    "source": "interpolated",
+    "speed_kmh": 26.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 187,
+    "timestamp": 7.48,
+    "position": [
+      5179.561,
+      5584.499
+    ],
+    "source": "observed",
+    "speed_kmh": 26.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 188,
+    "timestamp": 7.52,
+    "position": [
+      5122.525,
+      5605.268
+    ],
+    "source": "observed",
+    "speed_kmh": 54.63,
+    "break_before": false
+  },
+  {
+    "frame_index": 189,
+    "timestamp": 7.56,
+    "position": [
+      5076.091,
+      5595.017
+    ],
+    "source": "observed",
+    "speed_kmh": 42.8,
+    "break_before": false
+  },
+  {
+    "frame_index": 190,
+    "timestamp": 7.6,
+    "position": [
+      5032.067,
+      5583.855
+    ],
+    "source": "observed",
+    "speed_kmh": 40.87,
+    "break_before": false
+  },
+  {
+    "frame_index": 191,
+    "timestamp": 7.64,
+    "position": [
+      4986.513,
+      5579.489
+    ],
+    "source": "observed",
+    "speed_kmh": 41.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 192,
+    "timestamp": 7.68,
+    "position": [
+      4948.041,
+      5558.124
+    ],
+    "source": "interpolated",
+    "speed_kmh": 39.61,
+    "break_before": false
+  },
+  {
+    "frame_index": 193,
+    "timestamp": 7.72,
+    "position": [
+      4909.57,
+      5536.759
+    ],
+    "source": "observed",
+    "speed_kmh": 39.61,
+    "break_before": false
+  },
+  {
+    "frame_index": 194,
+    "timestamp": 7.76,
+    "position": [
+      4861.739,
+      5515.105
+    ],
+    "source": "observed",
+    "speed_kmh": 47.25,
+    "break_before": false
+  },
+  {
+    "frame_index": 195,
+    "timestamp": 7.8,
+    "position": [
+      4825.099,
+      5456.763
+    ],
+    "source": "observed",
+    "speed_kmh": 62.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 196,
+    "timestamp": 7.84,
+    "position": [
+      4782.952,
+      5434.826
+    ],
+    "source": "observed",
+    "speed_kmh": 42.76,
+    "break_before": false
+  },
+  {
+    "frame_index": 197,
+    "timestamp": 7.88,
+    "position": [
+      4746.116,
+      5396.313
+    ],
+    "source": "observed",
+    "speed_kmh": 47.96,
+    "break_before": false
+  },
+  {
+    "frame_index": 198,
+    "timestamp": 7.92,
+    "position": [
+      4714.088,
+      5359.679
+    ],
+    "source": "observed",
+    "speed_kmh": 43.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 199,
+    "timestamp": 7.96,
+    "position": [
+      4670.62,
+      5316.059
+    ],
+    "source": "observed",
+    "speed_kmh": 55.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 200,
+    "timestamp": 8.0,
+    "position": [
+      4618.619,
+      5296.812
+    ],
+    "source": "observed",
+    "speed_kmh": 49.9,
+    "break_before": false
+  },
+  {
+    "frame_index": 201,
+    "timestamp": 8.04,
+    "position": [
+      4582.862,
+      5264.287
+    ],
+    "source": "observed",
+    "speed_kmh": 43.5,
+    "break_before": false
+  },
+  {
+    "frame_index": 202,
+    "timestamp": 8.08,
+    "position": [
+      4536.993,
+      5236.481
+    ],
+    "source": "observed",
+    "speed_kmh": 48.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 203,
+    "timestamp": 8.12,
+    "position": [
+      4497.113,
+      5201.898
+    ],
+    "source": "observed",
+    "speed_kmh": 47.51,
+    "break_before": false
+  },
+  {
+    "frame_index": 204,
+    "timestamp": 8.16,
+    "position": [
+      4472.909,
+      5183.688
+    ],
+    "source": "observed",
+    "speed_kmh": 27.26,
+    "break_before": false
+  },
+  {
+    "frame_index": 205,
+    "timestamp": 8.2,
+    "position": [
+      4443.675,
+      5153.403
+    ],
+    "source": "observed",
+    "speed_kmh": 37.88,
+    "break_before": false
+  },
+  {
+    "frame_index": 206,
+    "timestamp": 8.24,
+    "position": [
+      4418.288,
+      5130.216
+    ],
+    "source": "observed",
+    "speed_kmh": 30.94,
+    "break_before": false
+  },
+  {
+    "frame_index": 207,
+    "timestamp": 8.28,
+    "position": [
+      4390.509,
+      5108.269
+    ],
+    "source": "observed",
+    "speed_kmh": 31.86,
+    "break_before": false
+  },
+  {
+    "frame_index": 208,
+    "timestamp": 8.32,
+    "position": [
+      4355.578,
+      5087.833
+    ],
+    "source": "observed",
+    "speed_kmh": 36.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 209,
+    "timestamp": 8.36,
+    "position": [
+      4324.583,
+      5065.405
+    ],
+    "source": "observed",
+    "speed_kmh": 34.43,
+    "break_before": false
+  },
+  {
+    "frame_index": 210,
+    "timestamp": 8.4,
+    "position": [
+      4298.679,
+      5049.894
+    ],
+    "source": "observed",
+    "speed_kmh": 27.17,
+    "break_before": false
+  },
+  {
+    "frame_index": 211,
+    "timestamp": 8.44,
+    "position": [
+      4266.392,
+      5025.647
+    ],
+    "source": "observed",
+    "speed_kmh": 36.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 212,
+    "timestamp": 8.48,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 213,
+    "timestamp": 8.52,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 214,
+    "timestamp": 8.56,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 215,
+    "timestamp": 8.6,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 216,
+    "timestamp": 8.64,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 217,
+    "timestamp": 8.68,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 218,
+    "timestamp": 8.72,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 219,
+    "timestamp": 8.76,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 220,
+    "timestamp": 8.8,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 221,
+    "timestamp": 8.84,
+    "position": [
+      3976.483,
+      4952.29
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 222,
+    "timestamp": 8.88,
+    "position": [
+      3894.315,
+      4990.126
+    ],
+    "source": "observed",
+    "speed_kmh": 81.41,
+    "break_before": false
+  },
+  {
+    "frame_index": 223,
+    "timestamp": 8.92,
+    "position": [
+      3845.995,
+      4979.969
+    ],
+    "source": "observed",
+    "speed_kmh": 44.44,
+    "break_before": false
+  },
+  {
+    "frame_index": 224,
+    "timestamp": 8.96,
+    "position": [
+      3813.29,
+      4971.973
+    ],
+    "source": "observed",
+    "speed_kmh": 30.3,
+    "break_before": false
+  },
+  {
+    "frame_index": 225,
+    "timestamp": 9.0,
+    "position": [
+      3763.526,
+      4972.694
+    ],
+    "source": "observed",
+    "speed_kmh": 44.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 226,
+    "timestamp": 9.04,
+    "position": [
+      3784.322,
+      4950.522
+    ],
+    "source": "observed",
+    "speed_kmh": 27.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 227,
+    "timestamp": 9.08,
+    "position": [
+      3804.264,
+      4936.642
+    ],
+    "source": "observed",
+    "speed_kmh": 21.87,
+    "break_before": false
+  },
+  {
+    "frame_index": 228,
+    "timestamp": 9.12,
+    "position": [
+      3793.229,
+      4928.399
+    ],
+    "source": "observed",
+    "speed_kmh": 12.4,
+    "break_before": false
+  },
+  {
+    "frame_index": 229,
+    "timestamp": 9.16,
+    "position": [
+      3778.164,
+      4913.854
+    ],
+    "source": "observed",
+    "speed_kmh": 18.85,
+    "break_before": false
+  },
+  {
+    "frame_index": 230,
+    "timestamp": 9.2,
+    "position": [
+      3765.491,
+      4893.479
+    ],
+    "source": "observed",
+    "speed_kmh": 21.59,
+    "break_before": false
+  },
+  {
+    "frame_index": 231,
+    "timestamp": 9.24,
+    "position": [
+      3716.73,
+      4887.102
+    ],
+    "source": "observed",
+    "speed_kmh": 44.26,
+    "break_before": false
+  },
+  {
+    "frame_index": 232,
+    "timestamp": 9.28,
+    "position": [
+      3657.388,
+      4865.596
+    ],
+    "source": "observed",
+    "speed_kmh": 56.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 233,
+    "timestamp": 9.32,
+    "position": [
+      3642.554,
+      4861.443
+    ],
+    "source": "observed",
+    "speed_kmh": 13.86,
+    "break_before": false
+  },
+  {
+    "frame_index": 234,
+    "timestamp": 9.36,
+    "position": [
+      3676.517,
+      4861.668
+    ],
+    "source": "observed",
+    "speed_kmh": 30.57,
+    "break_before": false
+  },
+  {
+    "frame_index": 235,
+    "timestamp": 9.4,
+    "position": [
+      3663.568,
+      4845.49
+    ],
+    "source": "observed",
+    "speed_kmh": 18.65,
+    "break_before": false
+  },
+  {
+    "frame_index": 236,
+    "timestamp": 9.44,
+    "position": [
+      3654.833,
+      4838.93
+    ],
+    "source": "observed",
+    "speed_kmh": 9.83,
+    "break_before": false
+  },
+  {
+    "frame_index": 237,
+    "timestamp": 9.48,
+    "position": [
+      3660.358,
+      4827.822
+    ],
+    "source": "interpolated",
+    "speed_kmh": 11.17,
+    "break_before": false
+  },
+  {
+    "frame_index": 238,
+    "timestamp": 9.52,
+    "position": [
+      3665.884,
+      4816.714
+    ],
+    "source": "observed",
+    "speed_kmh": 11.17,
+    "break_before": false
+  },
+  {
+    "frame_index": 239,
+    "timestamp": 9.56,
+    "position": [
+      3655.87,
+      4804.806
+    ],
+    "source": "observed",
+    "speed_kmh": 14.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 240,
+    "timestamp": 9.6,
+    "position": [
+      3684.056,
+      4803.235
+    ],
+    "source": "observed",
+    "speed_kmh": 25.41,
+    "break_before": false
+  },
+  {
+    "frame_index": 241,
+    "timestamp": 9.64,
+    "position": [
+      3669.994,
+      4789.517
+    ],
+    "source": "observed",
+    "speed_kmh": 17.68,
+    "break_before": false
+  },
+  {
+    "frame_index": 242,
+    "timestamp": 9.68,
+    "position": [
+      3665.704,
+      4781.975
+    ],
+    "source": "observed",
+    "speed_kmh": 7.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 243,
+    "timestamp": 9.72,
+    "position": [
+      3649.658,
+      4761.829
+    ],
+    "source": "observed",
+    "speed_kmh": 23.18,
+    "break_before": false
+  },
+  {
+    "frame_index": 244,
+    "timestamp": 9.76,
+    "position": [
+      3604.058,
+      4753.246
+    ],
+    "source": "interpolated",
+    "speed_kmh": 41.76,
+    "break_before": false
+  },
+  {
+    "frame_index": 245,
+    "timestamp": 9.8,
+    "position": [
+      3558.458,
+      4744.664
+    ],
+    "source": "observed",
+    "speed_kmh": 41.76,
+    "break_before": false
+  },
+  {
+    "frame_index": 246,
+    "timestamp": 9.84,
+    "position": [
+      3581.827,
+      4742.955
+    ],
+    "source": "observed",
+    "speed_kmh": 21.09,
+    "break_before": false
+  },
+  {
+    "frame_index": 247,
+    "timestamp": 9.88,
+    "position": [
+      3587.172,
+      4713.348
+    ],
+    "source": "observed",
+    "speed_kmh": 27.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 248,
+    "timestamp": 9.92,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 249,
+    "timestamp": 9.96,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 250,
+    "timestamp": 10.0,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 251,
+    "timestamp": 10.04,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 252,
+    "timestamp": 10.08,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 253,
+    "timestamp": 10.12,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 254,
+    "timestamp": 10.16,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 255,
+    "timestamp": 10.2,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 256,
+    "timestamp": 10.24,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 257,
+    "timestamp": 10.28,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 258,
+    "timestamp": 10.32,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 259,
+    "timestamp": 10.36,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 260,
+    "timestamp": 10.4,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 261,
+    "timestamp": 10.44,
+    "position": [
+      3747.93,
+      4597.683
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 262,
+    "timestamp": 10.48,
+    "position": [
+      3748.757,
+      4579.625
+    ],
+    "source": "interpolated",
+    "speed_kmh": 16.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 263,
+    "timestamp": 10.52,
+    "position": [
+      3749.584,
+      4561.566
+    ],
+    "source": "interpolated",
+    "speed_kmh": 16.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 264,
+    "timestamp": 10.56,
+    "position": [
+      3750.411,
+      4543.507
+    ],
+    "source": "observed",
+    "speed_kmh": 16.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 265,
+    "timestamp": 10.6,
+    "position": [
+      3750.182,
+      4545.241
+    ],
+    "source": "observed",
+    "speed_kmh": 1.57,
+    "break_before": false
+  },
+  {
+    "frame_index": 266,
+    "timestamp": 10.64,
+    "position": [
+      3767.194,
+      4538.835
+    ],
+    "source": "observed",
+    "speed_kmh": 16.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 267,
+    "timestamp": 10.68,
+    "position": [
+      3772.357,
+      4515.427
+    ],
+    "source": "observed",
+    "speed_kmh": 21.57,
+    "break_before": false
+  },
+  {
+    "frame_index": 268,
+    "timestamp": 10.72,
+    "position": [
+      3787.634,
+      4488.919
+    ],
+    "source": "observed",
+    "speed_kmh": 27.54,
+    "break_before": false
+  },
+  {
+    "frame_index": 269,
+    "timestamp": 10.76,
+    "position": [
+      3765.315,
+      4483.548
+    ],
+    "source": "observed",
+    "speed_kmh": 20.66,
+    "break_before": false
+  },
+  {
+    "frame_index": 270,
+    "timestamp": 10.8,
+    "position": [
+      3793.027,
+      4452.218
+    ],
+    "source": "observed",
+    "speed_kmh": 37.64,
+    "break_before": false
+  },
+  {
+    "frame_index": 271,
+    "timestamp": 10.84,
+    "position": [
+      3809.955,
+      4454.508
+    ],
+    "source": "observed",
+    "speed_kmh": 15.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 272,
+    "timestamp": 10.88,
+    "position": [
+      3844.297,
+      4448.087
+    ],
+    "source": "observed",
+    "speed_kmh": 31.44,
+    "break_before": false
+  },
+  {
+    "frame_index": 273,
+    "timestamp": 10.92,
+    "position": [
+      3868.195,
+      4432.998
+    ],
+    "source": "observed",
+    "speed_kmh": 25.44,
+    "break_before": false
+  },
+  {
+    "frame_index": 274,
+    "timestamp": 10.96,
+    "position": [
+      3881.649,
+      4433.738
+    ],
+    "source": "observed",
+    "speed_kmh": 12.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 275,
+    "timestamp": 11.0,
+    "position": [
+      3893.545,
+      4442.966
+    ],
+    "source": "observed",
+    "speed_kmh": 13.55,
+    "break_before": false
+  },
+  {
+    "frame_index": 276,
+    "timestamp": 11.04,
+    "position": [
+      3914.426,
+      4416.808
+    ],
+    "source": "observed",
+    "speed_kmh": 30.12,
+    "break_before": false
+  },
+  {
+    "frame_index": 277,
+    "timestamp": 11.08,
+    "position": [
+      3924.527,
+      4424.747
+    ],
+    "source": "observed",
+    "speed_kmh": 11.56,
+    "break_before": false
+  },
+  {
+    "frame_index": 278,
+    "timestamp": 11.12,
+    "position": [
+      3947.853,
+      4417.328
+    ],
+    "source": "observed",
+    "speed_kmh": 22.03,
+    "break_before": false
+  },
+  {
+    "frame_index": 279,
+    "timestamp": 11.16,
+    "position": [
+      4023.747,
+      4389.001
+    ],
+    "source": "observed",
+    "speed_kmh": 72.91,
+    "break_before": false
+  },
+  {
+    "frame_index": 280,
+    "timestamp": 11.2,
+    "position": [
+      4068.693,
+      4385.228
+    ],
+    "source": "observed",
+    "speed_kmh": 40.59,
+    "break_before": false
+  },
+  {
+    "frame_index": 281,
+    "timestamp": 11.24,
+    "position": [
+      4099.927,
+      4365.466
+    ],
+    "source": "observed",
+    "speed_kmh": 33.26,
+    "break_before": false
+  },
+  {
+    "frame_index": 282,
+    "timestamp": 11.28,
+    "position": [
+      4129.647,
+      4345.124
+    ],
+    "source": "observed",
+    "speed_kmh": 32.41,
+    "break_before": false
+  },
+  {
+    "frame_index": 283,
+    "timestamp": 11.32,
+    "position": [
+      4145.611,
+      4318.261
+    ],
+    "source": "observed",
+    "speed_kmh": 28.12,
+    "break_before": false
+  },
+  {
+    "frame_index": 284,
+    "timestamp": 11.36,
+    "position": [
+      4154.153,
+      4311.836
+    ],
+    "source": "observed",
+    "speed_kmh": 9.62,
+    "break_before": false
+  },
+  {
+    "frame_index": 285,
+    "timestamp": 11.4,
+    "position": [
+      4173.842,
+      4279.532
+    ],
+    "source": "observed",
+    "speed_kmh": 34.05,
+    "break_before": false
+  },
+  {
+    "frame_index": 286,
+    "timestamp": 11.44,
+    "position": [
+      4219.444,
+      4255.907
+    ],
+    "source": "observed",
+    "speed_kmh": 46.22,
+    "break_before": false
+  },
+  {
+    "frame_index": 287,
+    "timestamp": 11.48,
+    "position": [
+      4274.119,
+      4189.806
+    ],
+    "source": "observed",
+    "speed_kmh": 77.2,
+    "break_before": false
+  },
+  {
+    "frame_index": 288,
+    "timestamp": 11.52,
+    "position": [
+      4315.467,
+      4170.518
+    ],
+    "source": "observed",
+    "speed_kmh": 41.06,
+    "break_before": false
+  },
+  {
+    "frame_index": 289,
+    "timestamp": 11.56,
+    "position": [
+      4381.3,
+      4153.377
+    ],
+    "source": "interpolated",
+    "speed_kmh": 61.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 290,
+    "timestamp": 11.6,
+    "position": [
+      4447.134,
+      4136.236
+    ],
+    "source": "interpolated",
+    "speed_kmh": 61.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 291,
+    "timestamp": 11.64,
+    "position": [
+      4512.967,
+      4119.096
+    ],
+    "source": "observed",
+    "speed_kmh": 61.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 292,
+    "timestamp": 11.68,
+    "position": [
+      4537.624,
+      4094.989
+    ],
+    "source": "observed",
+    "speed_kmh": 31.03,
+    "break_before": false
+  },
+  {
+    "frame_index": 293,
+    "timestamp": 11.72,
+    "position": [
+      4585.375,
+      4077.477
+    ],
+    "source": "observed",
+    "speed_kmh": 45.78,
+    "break_before": false
+  },
+  {
+    "frame_index": 294,
+    "timestamp": 11.76,
+    "position": [
+      4604.09,
+      4052.131
+    ],
+    "source": "observed",
+    "speed_kmh": 28.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 295,
+    "timestamp": 11.8,
+    "position": [
+      4612.819,
+      4028.697
+    ],
+    "source": "observed",
+    "speed_kmh": 22.51,
+    "break_before": false
+  },
+  {
+    "frame_index": 296,
+    "timestamp": 11.84,
+    "position": [
+      4641.805,
+      4010.989
+    ],
+    "source": "observed",
+    "speed_kmh": 30.57,
+    "break_before": false
+  },
+  {
+    "frame_index": 297,
+    "timestamp": 11.88,
+    "position": [
+      4671.686,
+      3998.556
+    ],
+    "source": "observed",
+    "speed_kmh": 29.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 298,
+    "timestamp": 11.92,
+    "position": [
+      4706.34,
+      3990.737
+    ],
+    "source": "observed",
+    "speed_kmh": 31.97,
+    "break_before": false
+  },
+  {
+    "frame_index": 299,
+    "timestamp": 11.96,
+    "position": [
+      4734.782,
+      3967.834
+    ],
+    "source": "observed",
+    "speed_kmh": 32.87,
+    "break_before": false
+  },
+  {
+    "frame_index": 300,
+    "timestamp": 12.0,
+    "position": [
+      4764.481,
+      3955.079
+    ],
+    "source": "observed",
+    "speed_kmh": 29.09,
+    "break_before": false
+  },
+  {
+    "frame_index": 301,
+    "timestamp": 12.04,
+    "position": [
+      4770.488,
+      3943.61
+    ],
+    "source": "observed",
+    "speed_kmh": 11.65,
+    "break_before": false
+  },
+  {
+    "frame_index": 302,
+    "timestamp": 12.08,
+    "position": [
+      4797.426,
+      3932.837
+    ],
+    "source": "observed",
+    "speed_kmh": 26.11,
+    "break_before": false
+  },
+  {
+    "frame_index": 303,
+    "timestamp": 12.12,
+    "position": [
+      4803.065,
+      3928.394
+    ],
+    "source": "interpolated",
+    "speed_kmh": 6.46,
+    "break_before": false
+  },
+  {
+    "frame_index": 304,
+    "timestamp": 12.16,
+    "position": [
+      4808.704,
+      3923.951
+    ],
+    "source": "observed",
+    "speed_kmh": 6.46,
+    "break_before": false
+  },
+  {
+    "frame_index": 305,
+    "timestamp": 12.2,
+    "position": [
+      4815.844,
+      3924.526
+    ],
+    "source": "interpolated",
+    "speed_kmh": 6.45,
+    "break_before": false
+  },
+  {
+    "frame_index": 306,
+    "timestamp": 12.24,
+    "position": [
+      4822.984,
+      3925.101
+    ],
+    "source": "interpolated",
+    "speed_kmh": 6.45,
+    "break_before": false
+  },
+  {
+    "frame_index": 307,
+    "timestamp": 12.28,
+    "position": [
+      4830.124,
+      3925.676
+    ],
+    "source": "observed",
+    "speed_kmh": 6.45,
+    "break_before": false
+  },
+  {
+    "frame_index": 308,
+    "timestamp": 12.32,
+    "position": [
+      4831.0,
+      3919.597
+    ],
+    "source": "observed",
+    "speed_kmh": 5.53,
+    "break_before": false
+  },
+  {
+    "frame_index": 309,
+    "timestamp": 12.36,
+    "position": [
+      4864.977,
+      3940.578
+    ],
+    "source": "observed",
+    "speed_kmh": 35.94,
+    "break_before": false
+  },
+  {
+    "frame_index": 310,
+    "timestamp": 12.4,
+    "position": [
+      4833.491,
+      3940.791
+    ],
+    "source": "observed",
+    "speed_kmh": 28.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 311,
+    "timestamp": 12.44,
+    "position": [
+      4845.34,
+      3948.741
+    ],
+    "source": "observed",
+    "speed_kmh": 12.84,
+    "break_before": false
+  },
+  {
+    "frame_index": 312,
+    "timestamp": 12.48,
+    "position": [
+      4866.746,
+      3941.648
+    ],
+    "source": "interpolated",
+    "speed_kmh": 20.3,
+    "break_before": false
+  },
+  {
+    "frame_index": 313,
+    "timestamp": 12.52,
+    "position": [
+      4888.153,
+      3934.556
+    ],
+    "source": "interpolated",
+    "speed_kmh": 20.3,
+    "break_before": false
+  },
+  {
+    "frame_index": 314,
+    "timestamp": 12.56,
+    "position": [
+      4909.559,
+      3927.463
+    ],
+    "source": "interpolated",
+    "speed_kmh": 20.3,
+    "break_before": false
+  },
+  {
+    "frame_index": 315,
+    "timestamp": 12.6,
+    "position": [
+      4930.965,
+      3920.371
+    ],
+    "source": "observed",
+    "speed_kmh": 20.3,
+    "break_before": false
+  },
+  {
+    "frame_index": 316,
+    "timestamp": 12.64,
+    "position": [
+      5001.887,
+      3886.942
+    ],
+    "source": "observed",
+    "speed_kmh": 70.56,
+    "break_before": false
+  },
+  {
+    "frame_index": 317,
+    "timestamp": 12.68,
+    "position": [
+      5070.35,
+      3845.962
+    ],
+    "source": "interpolated",
+    "speed_kmh": 71.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 318,
+    "timestamp": 12.72,
+    "position": [
+      5138.814,
+      3804.981
+    ],
+    "source": "observed",
+    "speed_kmh": 71.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 319,
+    "timestamp": 12.76,
+    "position": [
+      5207.214,
+      3766.729
+    ],
+    "source": "observed",
+    "speed_kmh": 70.53,
+    "break_before": false
+  },
+  {
+    "frame_index": 320,
+    "timestamp": 12.8,
+    "position": [
+      5307.38,
+      3747.068
+    ],
+    "source": "observed",
+    "speed_kmh": 91.87,
+    "break_before": false
+  },
+  {
+    "frame_index": 321,
+    "timestamp": 12.84,
+    "position": [
+      5354.82,
+      3724.011
+    ],
+    "source": "observed",
+    "speed_kmh": 47.47,
+    "break_before": false
+  },
+  {
+    "frame_index": 322,
+    "timestamp": 12.88,
+    "position": [
+      5397.677,
+      3691.56
+    ],
+    "source": "observed",
+    "speed_kmh": 48.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 323,
+    "timestamp": 12.92,
+    "position": [
+      5450.919,
+      3650.456
+    ],
+    "source": "observed",
+    "speed_kmh": 60.54,
+    "break_before": false
+  },
+  {
+    "frame_index": 324,
+    "timestamp": 12.96,
+    "position": [
+      5520.241,
+      3615.384
+    ],
+    "source": "observed",
+    "speed_kmh": 69.92,
+    "break_before": false
+  },
+  {
+    "frame_index": 325,
+    "timestamp": 13.0,
+    "position": [
+      5578.374,
+      3575.671
+    ],
+    "source": "observed",
+    "speed_kmh": 63.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 326,
+    "timestamp": 13.04,
+    "position": [
+      5647.066,
+      3535.361
+    ],
+    "source": "observed",
+    "speed_kmh": 71.68,
+    "break_before": false
+  },
+  {
+    "frame_index": 327,
+    "timestamp": 13.08,
+    "position": [
+      5723.51,
+      3497.799
+    ],
+    "source": "observed",
+    "speed_kmh": 76.66,
+    "break_before": false
+  },
+  {
+    "frame_index": 328,
+    "timestamp": 13.12,
+    "position": [
+      5770.829,
+      3488.562
+    ],
+    "source": "observed",
+    "speed_kmh": 43.39,
+    "break_before": false
+  },
+  {
+    "frame_index": 329,
+    "timestamp": 13.16,
+    "position": [
+      5809.231,
+      3457.919
+    ],
+    "source": "observed",
+    "speed_kmh": 44.22,
+    "break_before": false
+  },
+  {
+    "frame_index": 330,
+    "timestamp": 13.2,
+    "position": [
+      5876.612,
+      3412.427
+    ],
+    "source": "observed",
+    "speed_kmh": 73.17,
+    "break_before": false
+  },
+  {
+    "frame_index": 331,
+    "timestamp": 13.24,
+    "position": [
+      5952.453,
+      3375.632
+    ],
+    "source": "observed",
+    "speed_kmh": 75.87,
+    "break_before": false
+  },
+  {
+    "frame_index": 332,
+    "timestamp": 13.28,
+    "position": [
+      5971.503,
+      3365.455
+    ],
+    "source": "observed",
+    "speed_kmh": 19.44,
+    "break_before": false
+  },
+  {
+    "frame_index": 333,
+    "timestamp": 13.32,
+    "position": [
+      6009.048,
+      3326.82
+    ],
+    "source": "observed",
+    "speed_kmh": 48.49,
+    "break_before": false
+  },
+  {
+    "frame_index": 334,
+    "timestamp": 13.36,
+    "position": [
+      6044.098,
+      3304.94
+    ],
+    "source": "interpolated",
+    "speed_kmh": 37.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 335,
+    "timestamp": 13.4,
+    "position": [
+      6079.147,
+      3283.06
+    ],
+    "source": "observed",
+    "speed_kmh": 37.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 336,
+    "timestamp": 13.44,
+    "position": [
+      6096.099,
+      3252.87
+    ],
+    "source": "observed",
+    "speed_kmh": 31.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 337,
+    "timestamp": 13.48,
+    "position": [
+      6137.897,
+      3217.479
+    ],
+    "source": "observed",
+    "speed_kmh": 49.29,
+    "break_before": false
+  },
+  {
+    "frame_index": 338,
+    "timestamp": 13.52,
+    "position": [
+      6177.071,
+      3174.812
+    ],
+    "source": "observed",
+    "speed_kmh": 52.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 339,
+    "timestamp": 13.56,
+    "position": [
+      6214.258,
+      3155.465
+    ],
+    "source": "observed",
+    "speed_kmh": 37.73,
+    "break_before": false
+  },
+  {
+    "frame_index": 340,
+    "timestamp": 13.6,
+    "position": [
+      6250.778,
+      3143.476
+    ],
+    "source": "observed",
+    "speed_kmh": 34.59,
+    "break_before": false
+  },
+  {
+    "frame_index": 341,
+    "timestamp": 13.64,
+    "position": [
+      6273.842,
+      3147.471
+    ],
+    "source": "observed",
+    "speed_kmh": 21.07,
+    "break_before": false
+  },
+  {
+    "frame_index": 342,
+    "timestamp": 13.68,
+    "position": [
+      6270.299,
+      3112.076
+    ],
+    "source": "observed",
+    "speed_kmh": 32.01,
+    "break_before": false
+  },
+  {
+    "frame_index": 343,
+    "timestamp": 13.72,
+    "position": [
+      6290.642,
+      3112.772
+    ],
+    "source": "observed",
+    "speed_kmh": 18.32,
+    "break_before": false
+  },
+  {
+    "frame_index": 344,
+    "timestamp": 13.76,
+    "position": [
+      6288.728,
+      3101.961
+    ],
+    "source": "observed",
+    "speed_kmh": 9.88,
+    "break_before": false
+  },
+  {
+    "frame_index": 345,
+    "timestamp": 13.8,
+    "position": [
+      6281.552,
+      3085.1
+    ],
+    "source": "observed",
+    "speed_kmh": 16.49,
+    "break_before": false
+  },
+  {
+    "frame_index": 346,
+    "timestamp": 13.84,
+    "position": [
+      6314.485,
+      3066.337
+    ],
+    "source": "observed",
+    "speed_kmh": 34.11,
+    "break_before": false
+  },
+  {
+    "frame_index": 347,
+    "timestamp": 13.88,
+    "position": [
+      6313.051,
+      3048.409
+    ],
+    "source": "observed",
+    "speed_kmh": 16.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 348,
+    "timestamp": 13.92,
+    "position": [
+      6295.516,
+      3038.314
+    ],
+    "source": "interpolated",
+    "speed_kmh": 18.21,
+    "break_before": false
+  },
+  {
+    "frame_index": 349,
+    "timestamp": 13.96,
+    "position": [
+      6277.98,
+      3028.219
+    ],
+    "source": "interpolated",
+    "speed_kmh": 18.21,
+    "break_before": false
+  },
+  {
+    "frame_index": 350,
+    "timestamp": 14.0,
+    "position": [
+      6260.445,
+      3018.123
+    ],
+    "source": "interpolated",
+    "speed_kmh": 18.21,
+    "break_before": false
+  },
+  {
+    "frame_index": 351,
+    "timestamp": 14.04,
+    "position": [
+      6242.91,
+      3008.028
+    ],
+    "source": "interpolated",
+    "speed_kmh": 18.21,
+    "break_before": false
+  },
+  {
+    "frame_index": 352,
+    "timestamp": 14.08,
+    "position": [
+      6225.375,
+      2997.932
+    ],
+    "source": "observed",
+    "speed_kmh": 18.21,
+    "break_before": false
+  },
+  {
+    "frame_index": 353,
+    "timestamp": 14.12,
+    "position": [
+      6228.237,
+      2974.811
+    ],
+    "source": "interpolated",
+    "speed_kmh": 20.97,
+    "break_before": false
+  },
+  {
+    "frame_index": 354,
+    "timestamp": 14.16,
+    "position": [
+      6231.099,
+      2951.689
+    ],
+    "source": "observed",
+    "speed_kmh": 20.97,
+    "break_before": false
+  },
+  {
+    "frame_index": 355,
+    "timestamp": 14.2,
+    "position": [
+      6235.675,
+      2934.925
+    ],
+    "source": "observed",
+    "speed_kmh": 15.64,
+    "break_before": false
+  },
+  {
+    "frame_index": 356,
+    "timestamp": 14.24,
+    "position": [
+      6235.742,
+      2920.195
+    ],
+    "source": "observed",
+    "speed_kmh": 13.26,
+    "break_before": false
+  },
+  {
+    "frame_index": 357,
+    "timestamp": 14.28,
+    "position": [
+      6230.951,
+      2917.721
+    ],
+    "source": "observed",
+    "speed_kmh": 4.85,
+    "break_before": false
+  },
+  {
+    "frame_index": 358,
+    "timestamp": 14.32,
+    "position": [
+      6228.644,
+      2901.675
+    ],
+    "source": "observed",
+    "speed_kmh": 14.59,
+    "break_before": false
+  },
+  {
+    "frame_index": 359,
+    "timestamp": 14.36,
+    "position": [
+      6229.613,
+      2897.945
+    ],
+    "source": "observed",
+    "speed_kmh": 3.47,
+    "break_before": false
+  },
+  {
+    "frame_index": 360,
+    "timestamp": 14.4,
+    "position": [
+      6230.498,
+      2882.261
+    ],
+    "source": "observed",
+    "speed_kmh": 14.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 361,
+    "timestamp": 14.44,
+    "position": [
+      6232.649,
+      2879.161
+    ],
+    "source": "observed",
+    "speed_kmh": 3.4,
+    "break_before": false
+  },
+  {
+    "frame_index": 362,
+    "timestamp": 14.48,
+    "position": [
+      6232.652,
+      2851.906
+    ],
+    "source": "observed",
+    "speed_kmh": 24.53,
+    "break_before": false
+  },
+  {
+    "frame_index": 363,
+    "timestamp": 14.52,
+    "position": [
+      6229.994,
+      2849.997
+    ],
+    "source": "observed",
+    "speed_kmh": 2.95,
+    "break_before": false
+  },
+  {
+    "frame_index": 364,
+    "timestamp": 14.56,
+    "position": [
+      6226.699,
+      2834.834
+    ],
+    "source": "observed",
+    "speed_kmh": 13.96,
+    "break_before": false
+  },
+  {
+    "frame_index": 365,
+    "timestamp": 14.6,
+    "position": [
+      6228.882,
+      2816.772
+    ],
+    "source": "observed",
+    "speed_kmh": 16.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 366,
+    "timestamp": 14.64,
+    "position": [
+      6222.306,
+      2791.233
+    ],
+    "source": "interpolated",
+    "speed_kmh": 23.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 367,
+    "timestamp": 14.68,
+    "position": [
+      6215.729,
+      2765.693
+    ],
+    "source": "interpolated",
+    "speed_kmh": 23.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 368,
+    "timestamp": 14.72,
+    "position": [
+      6209.153,
+      2740.154
+    ],
+    "source": "interpolated",
+    "speed_kmh": 23.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 369,
+    "timestamp": 14.76,
+    "position": [
+      6202.577,
+      2714.615
+    ],
+    "source": "interpolated",
+    "speed_kmh": 23.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 370,
+    "timestamp": 14.8,
+    "position": [
+      6196.001,
+      2689.076
+    ],
+    "source": "interpolated",
+    "speed_kmh": 23.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 371,
+    "timestamp": 14.84,
+    "position": [
+      6189.424,
+      2663.537
+    ],
+    "source": "interpolated",
+    "speed_kmh": 23.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 372,
+    "timestamp": 14.88,
+    "position": [
+      6182.848,
+      2637.998
+    ],
+    "source": "interpolated",
+    "speed_kmh": 23.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 373,
+    "timestamp": 14.92,
+    "position": [
+      6176.272,
+      2612.458
+    ],
+    "source": "observed",
+    "speed_kmh": 23.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 374,
+    "timestamp": 14.96,
+    "position": [
+      6142.976,
+      2542.122
+    ],
+    "source": "observed",
+    "speed_kmh": 70.04,
+    "break_before": false
+  },
+  {
+    "frame_index": 375,
+    "timestamp": 15.0,
+    "position": [
+      6105.286,
+      2458.13
+    ],
+    "source": "observed",
+    "speed_kmh": 82.85,
+    "break_before": false
+  },
+  {
+    "frame_index": 376,
+    "timestamp": 15.04,
+    "position": [
+      6061.192,
+      2373.058
+    ],
+    "source": "interpolated",
+    "speed_kmh": 86.24,
+    "break_before": false
+  },
+  {
+    "frame_index": 377,
+    "timestamp": 15.08,
+    "position": [
+      6017.098,
+      2287.986
+    ],
+    "source": "observed",
+    "speed_kmh": 86.24,
+    "break_before": false
+  },
+  {
+    "frame_index": 378,
+    "timestamp": 15.12,
+    "position": [
+      6082.613,
+      2216.779
+    ],
+    "source": "observed",
+    "speed_kmh": 87.09,
+    "break_before": false
+  },
+  {
+    "frame_index": 379,
+    "timestamp": 15.16,
+    "position": [
+      6218.862,
+      2123.377
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 380,
+    "timestamp": 15.2,
+    "position": [
+      6517.646,
+      1914.726
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 381,
+    "timestamp": 15.24,
+    "position": [
+      6550.857,
+      1806.096
+    ],
+    "source": "interpolated",
+    "speed_kmh": 102.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 382,
+    "timestamp": 15.28,
+    "position": [
+      6584.067,
+      1697.467
+    ],
+    "source": "interpolated",
+    "speed_kmh": 102.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 383,
+    "timestamp": 15.32,
+    "position": [
+      6617.277,
+      1588.837
+    ],
+    "source": "interpolated",
+    "speed_kmh": 102.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 384,
+    "timestamp": 15.36,
+    "position": [
+      6650.487,
+      1480.207
+    ],
+    "source": "observed",
+    "speed_kmh": 102.23,
+    "break_before": false
+  },
+  {
+    "frame_index": 385,
+    "timestamp": 15.4,
+    "position": [
+      6607.556,
+      1452.643
+    ],
+    "source": "observed",
+    "speed_kmh": 45.92,
+    "break_before": false
+  },
+  {
+    "frame_index": 386,
+    "timestamp": 15.44,
+    "position": [
+      6566.639,
+      1424.612
+    ],
+    "source": "observed",
+    "speed_kmh": 44.64,
+    "break_before": false
+  },
+  {
+    "frame_index": 387,
+    "timestamp": 15.48,
+    "position": [
+      6463.857,
+      1355.162
+    ],
+    "source": "interpolated",
+    "speed_kmh": 111.64,
+    "break_before": false
+  },
+  {
+    "frame_index": 388,
+    "timestamp": 15.52,
+    "position": [
+      6361.075,
+      1285.712
+    ],
+    "source": "observed",
+    "speed_kmh": 111.64,
+    "break_before": false
+  },
+  {
+    "frame_index": 389,
+    "timestamp": 15.56,
+    "position": [
+      6329.024,
+      1207.125
+    ],
+    "source": "interpolated",
+    "speed_kmh": 76.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 390,
+    "timestamp": 15.6,
+    "position": [
+      6296.972,
+      1128.538
+    ],
+    "source": "observed",
+    "speed_kmh": 76.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 391,
+    "timestamp": 15.64,
+    "position": [
+      6243.405,
+      1084.354
+    ],
+    "source": "observed",
+    "speed_kmh": 62.49,
+    "break_before": false
+  },
+  {
+    "frame_index": 392,
+    "timestamp": 15.68,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 393,
+    "timestamp": 15.72,
+    "position": [
+      7054.636,
+      566.91
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 394,
+    "timestamp": 15.76,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 395,
+    "timestamp": 15.8,
+    "position": [
+      6310.762,
+      792.729
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 396,
+    "timestamp": 15.84,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 397,
+    "timestamp": 15.88,
+    "position": [
+      5480.233,
+      1053.514
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 398,
+    "timestamp": 15.92,
+    "position": [
+      5287.227,
+      1099.074
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 399,
+    "timestamp": 15.96,
+    "position": [
+      5157.718,
+      1091.671
+    ],
+    "source": "observed",
+    "speed_kmh": 116.75,
+    "break_before": false
+  },
+  {
+    "frame_index": 400,
+    "timestamp": 16.0,
+    "position": [
+      5126.044,
+      1063.099
+    ],
+    "source": "observed",
+    "speed_kmh": 38.39,
+    "break_before": false
+  },
+  {
+    "frame_index": 401,
+    "timestamp": 16.04,
+    "position": [
+      5093.591,
+      1034.646
+    ],
+    "source": "observed",
+    "speed_kmh": 38.84,
+    "break_before": false
+  },
+  {
+    "frame_index": 402,
+    "timestamp": 16.08,
+    "position": [
+      5067.955,
+      1022.475
+    ],
+    "source": "observed",
+    "speed_kmh": 25.54,
+    "break_before": false
+  },
+  {
+    "frame_index": 403,
+    "timestamp": 16.12,
+    "position": [
+      5036.566,
+      992.071
+    ],
+    "source": "observed",
+    "speed_kmh": 39.33,
+    "break_before": false
+  },
+  {
+    "frame_index": 404,
+    "timestamp": 16.16,
+    "position": [
+      5004.841,
+      944.562
+    ],
+    "source": "observed",
+    "speed_kmh": 51.41,
+    "break_before": false
+  },
+  {
+    "frame_index": 405,
+    "timestamp": 16.2,
+    "position": [
+      4977.667,
+      894.097
+    ],
+    "source": "observed",
+    "speed_kmh": 51.58,
+    "break_before": false
+  },
+  {
+    "frame_index": 406,
+    "timestamp": 16.24,
+    "position": [
+      4946.963,
+      848.717
+    ],
+    "source": "observed",
+    "speed_kmh": 49.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 407,
+    "timestamp": 16.28,
+    "position": [
+      4913.8,
+      826.444
+    ],
+    "source": "observed",
+    "speed_kmh": 35.95,
+    "break_before": false
+  },
+  {
+    "frame_index": 408,
+    "timestamp": 16.32,
+    "position": [
+      4889.953,
+      800.212
+    ],
+    "source": "observed",
+    "speed_kmh": 31.91,
+    "break_before": false
+  },
+  {
+    "frame_index": 409,
+    "timestamp": 16.36,
+    "position": [
+      4958.114,
+      768.248
+    ],
+    "source": "observed",
+    "speed_kmh": 67.76,
+    "break_before": false
+  },
+  {
+    "frame_index": 410,
+    "timestamp": 16.4,
+    "position": [
+      4932.888,
+      780.239
+    ],
+    "source": "observed",
+    "speed_kmh": 25.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 411,
+    "timestamp": 16.44,
+    "position": [
+      4903.677,
+      712.087
+    ],
+    "source": "observed",
+    "speed_kmh": 66.73,
+    "break_before": false
+  },
+  {
+    "frame_index": 412,
+    "timestamp": 16.48,
+    "position": [
+      4881.826,
+      674.423
+    ],
+    "source": "interpolated",
+    "speed_kmh": 39.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 413,
+    "timestamp": 16.52,
+    "position": [
+      4859.976,
+      636.759
+    ],
+    "source": "observed",
+    "speed_kmh": 39.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 414,
+    "timestamp": 16.56,
+    "position": [
+      4751.049,
+      653.553
+    ],
+    "source": "observed",
+    "speed_kmh": 99.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 415,
+    "timestamp": 16.6,
+    "position": [
+      4732.543,
+      644.975
+    ],
+    "source": "observed",
+    "speed_kmh": 18.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 416,
+    "timestamp": 16.64,
+    "position": [
+      4735.919,
+      616.325
+    ],
+    "source": "interpolated",
+    "speed_kmh": 25.96,
+    "break_before": false
+  },
+  {
+    "frame_index": 417,
+    "timestamp": 16.68,
+    "position": [
+      4739.295,
+      587.676
+    ],
+    "source": "interpolated",
+    "speed_kmh": 25.96,
+    "break_before": false
+  },
+  {
+    "frame_index": 418,
+    "timestamp": 16.72,
+    "position": [
+      4742.67,
+      559.027
+    ],
+    "source": "interpolated",
+    "speed_kmh": 25.96,
+    "break_before": false
+  },
+  {
+    "frame_index": 419,
+    "timestamp": 16.76,
+    "position": [
+      4746.046,
+      530.377
+    ],
+    "source": "interpolated",
+    "speed_kmh": 25.96,
+    "break_before": false
+  },
+  {
+    "frame_index": 420,
+    "timestamp": 16.8,
+    "position": [
+      4749.422,
+      501.728
+    ],
+    "source": "interpolated",
+    "speed_kmh": 25.96,
+    "break_before": false
+  },
+  {
+    "frame_index": 421,
+    "timestamp": 16.84,
+    "position": [
+      4752.797,
+      473.078
+    ],
+    "source": "observed",
+    "speed_kmh": 25.96,
+    "break_before": false
+  },
+  {
+    "frame_index": 422,
+    "timestamp": 16.88,
+    "position": [
+      4643.349,
+      515.615
+    ],
+    "source": "observed",
+    "speed_kmh": 105.68,
+    "break_before": false
+  },
+  {
+    "frame_index": 423,
+    "timestamp": 16.92,
+    "position": [
+      4626.169,
+      494.334
+    ],
+    "source": "interpolated",
+    "speed_kmh": 24.62,
+    "break_before": false
+  },
+  {
+    "frame_index": 424,
+    "timestamp": 16.96,
+    "position": [
+      4608.989,
+      473.053
+    ],
+    "source": "observed",
+    "speed_kmh": 24.62,
+    "break_before": false
+  },
+  {
+    "frame_index": 425,
+    "timestamp": 17.0,
+    "position": [
+      4599.774,
+      480.668
+    ],
+    "source": "observed",
+    "speed_kmh": 10.76,
+    "break_before": false
+  },
+  {
+    "frame_index": 426,
+    "timestamp": 17.04,
+    "position": [
+      4588.407,
+      504.93
+    ],
+    "source": "observed",
+    "speed_kmh": 24.11,
+    "break_before": false
+  },
+  {
+    "frame_index": 427,
+    "timestamp": 17.08,
+    "position": [
+      4578.269,
+      530.939
+    ],
+    "source": "observed",
+    "speed_kmh": 25.12,
+    "break_before": false
+  },
+  {
+    "frame_index": 428,
+    "timestamp": 17.12,
+    "position": [
+      4556.786,
+      499.808
+    ],
+    "source": "observed",
+    "speed_kmh": 34.04,
+    "break_before": false
+  },
+  {
+    "frame_index": 429,
+    "timestamp": 17.16,
+    "position": [
+      4544.555,
+      491.846
+    ],
+    "source": "observed",
+    "speed_kmh": 13.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 430,
+    "timestamp": 17.2,
+    "position": [
+      4529.655,
+      480.487
+    ],
+    "source": "observed",
+    "speed_kmh": 16.86,
+    "break_before": false
+  },
+  {
+    "frame_index": 431,
+    "timestamp": 17.24,
+    "position": [
+      4515.996,
+      491.109
+    ],
+    "source": "observed",
+    "speed_kmh": 15.57,
+    "break_before": false
+  },
+  {
+    "frame_index": 432,
+    "timestamp": 17.28,
+    "position": [
+      4648.315,
+      423.264
+    ],
+    "source": "observed",
+    "speed_kmh": 133.83,
+    "break_before": false
+  },
+  {
+    "frame_index": 433,
+    "timestamp": 17.32,
+    "position": [
+      4625.393,
+      459.133
+    ],
+    "source": "observed",
+    "speed_kmh": 38.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 434,
+    "timestamp": 17.36,
+    "position": [
+      4599.326,
+      426.461
+    ],
+    "source": "interpolated",
+    "speed_kmh": 37.62,
+    "break_before": false
+  },
+  {
+    "frame_index": 435,
+    "timestamp": 17.4,
+    "position": [
+      4573.26,
+      393.789
+    ],
+    "source": "observed",
+    "speed_kmh": 37.62,
+    "break_before": false
+  },
+  {
+    "frame_index": 436,
+    "timestamp": 17.44,
+    "position": [
+      4720.623,
+      336.775
+    ],
+    "source": "observed",
+    "speed_kmh": 142.21,
+    "break_before": false
+  },
+  {
+    "frame_index": 437,
+    "timestamp": 17.48,
+    "position": [
+      4535.078,
+      422.931
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 438,
+    "timestamp": 17.52,
+    "position": [
+      4529.9,
+      425.656
+    ],
+    "source": "observed",
+    "speed_kmh": 5.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 439,
+    "timestamp": 17.56,
+    "position": [
+      4517.915,
+      392.906
+    ],
+    "source": "observed",
+    "speed_kmh": 31.39,
+    "break_before": false
+  },
+  {
+    "frame_index": 440,
+    "timestamp": 17.6,
+    "position": [
+      4509.083,
+      423.44
+    ],
+    "source": "observed",
+    "speed_kmh": 28.61,
+    "break_before": false
+  },
+  {
+    "frame_index": 441,
+    "timestamp": 17.64,
+    "position": [
+      4357.381,
+      471.265
+    ],
+    "source": "observed",
+    "speed_kmh": 143.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 442,
+    "timestamp": 17.68,
+    "position": [
+      4342.977,
+      456.003
+    ],
+    "source": "interpolated",
+    "speed_kmh": 18.89,
+    "break_before": false
+  },
+  {
+    "frame_index": 443,
+    "timestamp": 17.72,
+    "position": [
+      4328.572,
+      440.741
+    ],
+    "source": "observed",
+    "speed_kmh": 18.89,
+    "break_before": false
+  },
+  {
+    "frame_index": 444,
+    "timestamp": 17.76,
+    "position": [
+      4322.516,
+      449.16
+    ],
+    "source": "observed",
+    "speed_kmh": 9.33,
+    "break_before": false
+  },
+  {
+    "frame_index": 445,
+    "timestamp": 17.8,
+    "position": [
+      4310.477,
+      460.406
+    ],
+    "source": "observed",
+    "speed_kmh": 14.83,
+    "break_before": false
+  },
+  {
+    "frame_index": 446,
+    "timestamp": 17.84,
+    "position": [
+      4293.44,
+      452.102
+    ],
+    "source": "observed",
+    "speed_kmh": 17.06,
+    "break_before": false
+  },
+  {
+    "frame_index": 447,
+    "timestamp": 17.88,
+    "position": [
+      4279.095,
+      441.818
+    ],
+    "source": "observed",
+    "speed_kmh": 15.89,
+    "break_before": false
+  },
+  {
+    "frame_index": 448,
+    "timestamp": 17.92,
+    "position": [
+      4260.544,
+      450.209
+    ],
+    "source": "observed",
+    "speed_kmh": 18.32,
+    "break_before": false
+  },
+  {
+    "frame_index": 449,
+    "timestamp": 17.96,
+    "position": [
+      4245.173,
+      447.695
+    ],
+    "source": "observed",
+    "speed_kmh": 14.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 450,
+    "timestamp": 18.0,
+    "position": [
+      4306.896,
+      392.219
+    ],
+    "source": "interpolated",
+    "speed_kmh": 74.69,
+    "break_before": false
+  },
+  {
+    "frame_index": 451,
+    "timestamp": 18.04,
+    "position": [
+      4368.619,
+      336.743
+    ],
+    "source": "observed",
+    "speed_kmh": 74.69,
+    "break_before": false
+  },
+  {
+    "frame_index": 452,
+    "timestamp": 18.08,
+    "position": [
+      4527.14,
+      246.578
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 453,
+    "timestamp": 18.12,
+    "position": [
+      4681.701,
+      195.083
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 454,
+    "timestamp": 18.16,
+    "position": [
+      4635.981,
+      196.01
+    ],
+    "source": "interpolated",
+    "speed_kmh": 41.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 455,
+    "timestamp": 18.2,
+    "position": [
+      4590.26,
+      196.936
+    ],
+    "source": "observed",
+    "speed_kmh": 41.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 456,
+    "timestamp": 18.24,
+    "position": [
+      4531.761,
+      192.346
+    ],
+    "source": "observed",
+    "speed_kmh": 52.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 457,
+    "timestamp": 18.28,
+    "position": [
+      4319.051,
+      259.292
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 458,
+    "timestamp": 18.32,
+    "position": [
+      4288.545,
+      240.287
+    ],
+    "source": "observed",
+    "speed_kmh": 32.35,
+    "break_before": false
+  },
+  {
+    "frame_index": 459,
+    "timestamp": 18.36,
+    "position": [
+      4110.356,
+      278.511
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 460,
+    "timestamp": 18.4,
+    "position": [
+      4062.984,
+      281.372
+    ],
+    "source": "observed",
+    "speed_kmh": 42.71,
+    "break_before": false
+  },
+  {
+    "frame_index": 461,
+    "timestamp": 18.44,
+    "position": [
+      4012.524,
+      260.9
+    ],
+    "source": "observed",
+    "speed_kmh": 49.01,
+    "break_before": false
+  },
+  {
+    "frame_index": 462,
+    "timestamp": 18.48,
+    "position": [
+      3975.522,
+      299.534
+    ],
+    "source": "observed",
+    "speed_kmh": 48.15,
+    "break_before": false
+  },
+  {
+    "frame_index": 463,
+    "timestamp": 18.52,
+    "position": [
+      3784.427,
+      293.308
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 464,
+    "timestamp": 18.56,
+    "position": [
+      3761.114,
+      282.304
+    ],
+    "source": "observed",
+    "speed_kmh": 23.2,
+    "break_before": false
+  },
+  {
+    "frame_index": 465,
+    "timestamp": 18.6,
+    "position": [
+      3734.733,
+      292.819
+    ],
+    "source": "observed",
+    "speed_kmh": 25.56,
+    "break_before": false
+  },
+  {
+    "frame_index": 466,
+    "timestamp": 18.64,
+    "position": [
+      3717.433,
+      303.745
+    ],
+    "source": "observed",
+    "speed_kmh": 18.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 467,
+    "timestamp": 18.68,
+    "position": [
+      3755.354,
+      282.838
+    ],
+    "source": "interpolated",
+    "speed_kmh": 38.97,
+    "break_before": false
+  },
+  {
+    "frame_index": 468,
+    "timestamp": 18.72,
+    "position": [
+      3793.275,
+      261.93
+    ],
+    "source": "observed",
+    "speed_kmh": 38.97,
+    "break_before": false
+  },
+  {
+    "frame_index": 469,
+    "timestamp": 18.76,
+    "position": [
+      3761.995,
+      266.593
+    ],
+    "source": "observed",
+    "speed_kmh": 28.46,
+    "break_before": false
+  },
+  {
+    "frame_index": 470,
+    "timestamp": 18.8,
+    "position": [
+      3724.73,
+      250.129
+    ],
+    "source": "observed",
+    "speed_kmh": 36.67,
+    "break_before": false
+  },
+  {
+    "frame_index": 471,
+    "timestamp": 18.84,
+    "position": [
+      3692.934,
+      254.849
+    ],
+    "source": "observed",
+    "speed_kmh": 28.93,
+    "break_before": false
+  },
+  {
+    "frame_index": 472,
+    "timestamp": 18.88,
+    "position": [
+      3539.154,
+      298.733
+    ],
+    "source": "observed",
+    "speed_kmh": 143.93,
+    "break_before": false
+  },
+  {
+    "frame_index": 473,
+    "timestamp": 18.92,
+    "position": [
+      3646.239,
+      227.807
+    ],
+    "source": "observed",
+    "speed_kmh": 115.6,
+    "break_before": false
+  },
+  {
+    "frame_index": 474,
+    "timestamp": 18.96,
+    "position": [
+      3609.228,
+      215.732
+    ],
+    "source": "observed",
+    "speed_kmh": 35.04,
+    "break_before": false
+  },
+  {
+    "frame_index": 475,
+    "timestamp": 19.0,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 476,
+    "timestamp": 19.04,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 477,
+    "timestamp": 19.08,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 478,
+    "timestamp": 19.12,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 479,
+    "timestamp": 19.16,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 480,
+    "timestamp": 19.2,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 481,
+    "timestamp": 19.24,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 482,
+    "timestamp": 19.28,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 483,
+    "timestamp": 19.32,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 484,
+    "timestamp": 19.36,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 485,
+    "timestamp": 19.4,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 486,
+    "timestamp": 19.44,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 487,
+    "timestamp": 19.48,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 488,
+    "timestamp": 19.52,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 489,
+    "timestamp": 19.56,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 490,
+    "timestamp": 19.6,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 491,
+    "timestamp": 19.64,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 492,
+    "timestamp": 19.68,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 493,
+    "timestamp": 19.72,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 494,
+    "timestamp": 19.76,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 495,
+    "timestamp": 19.8,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 496,
+    "timestamp": 19.84,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 497,
+    "timestamp": 19.88,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 498,
+    "timestamp": 19.92,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 499,
+    "timestamp": 19.96,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 500,
+    "timestamp": 20.0,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 501,
+    "timestamp": 20.04,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 502,
+    "timestamp": 20.08,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 503,
+    "timestamp": 20.12,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 504,
+    "timestamp": 20.16,
+    "position": [
+      3292.169,
+      535.099
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 505,
+    "timestamp": 20.2,
+    "position": [
+      3287.935,
+      535.015
+    ],
+    "source": "observed",
+    "speed_kmh": 3.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 506,
+    "timestamp": 20.24,
+    "position": [
+      3278.331,
+      541.181
+    ],
+    "source": "interpolated",
+    "speed_kmh": 10.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 507,
+    "timestamp": 20.28,
+    "position": [
+      3268.728,
+      547.347
+    ],
+    "source": "interpolated",
+    "speed_kmh": 10.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 508,
+    "timestamp": 20.32,
+    "position": [
+      3259.124,
+      553.513
+    ],
+    "source": "interpolated",
+    "speed_kmh": 10.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 509,
+    "timestamp": 20.36,
+    "position": [
+      3249.52,
+      559.679
+    ],
+    "source": "observed",
+    "speed_kmh": 10.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 510,
+    "timestamp": 20.4,
+    "position": [
+      3243.371,
+      555.469
+    ],
+    "source": "observed",
+    "speed_kmh": 6.71,
+    "break_before": false
+  },
+  {
+    "frame_index": 511,
+    "timestamp": 20.44,
+    "position": [
+      3231.525,
+      549.469
+    ],
+    "source": "observed",
+    "speed_kmh": 11.95,
+    "break_before": false
+  },
+  {
+    "frame_index": 512,
+    "timestamp": 20.48,
+    "position": [
+      3227.585,
+      550.411
+    ],
+    "source": "observed",
+    "speed_kmh": 3.65,
+    "break_before": false
+  },
+  {
+    "frame_index": 513,
+    "timestamp": 20.52,
+    "position": [
+      3216.271,
+      555.095
+    ],
+    "source": "interpolated",
+    "speed_kmh": 11.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 514,
+    "timestamp": 20.56,
+    "position": [
+      3204.957,
+      559.779
+    ],
+    "source": "interpolated",
+    "speed_kmh": 11.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 515,
+    "timestamp": 20.6,
+    "position": [
+      3193.642,
+      564.464
+    ],
+    "source": "interpolated",
+    "speed_kmh": 11.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 516,
+    "timestamp": 20.64,
+    "position": [
+      3182.328,
+      569.148
+    ],
+    "source": "interpolated",
+    "speed_kmh": 11.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 517,
+    "timestamp": 20.68,
+    "position": [
+      3171.013,
+      573.832
+    ],
+    "source": "observed",
+    "speed_kmh": 11.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 518,
+    "timestamp": 20.72,
+    "position": [
+      3174.104,
+      596.827
+    ],
+    "source": "observed",
+    "speed_kmh": 20.88,
+    "break_before": false
+  },
+  {
+    "frame_index": 519,
+    "timestamp": 20.76,
+    "position": [
+      3149.545,
+      588.68
+    ],
+    "source": "observed",
+    "speed_kmh": 23.29,
+    "break_before": false
+  },
+  {
+    "frame_index": 520,
+    "timestamp": 20.8,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 521,
+    "timestamp": 20.84,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 522,
+    "timestamp": 20.88,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 523,
+    "timestamp": 20.92,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 524,
+    "timestamp": 20.96,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 525,
+    "timestamp": 21.0,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 526,
+    "timestamp": 21.04,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 527,
+    "timestamp": 21.08,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 528,
+    "timestamp": 21.12,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 529,
+    "timestamp": 21.16,
+    "position": [
+      3090.471,
+      587.26
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 530,
+    "timestamp": 21.2,
+    "position": [
+      3075.22,
+      588.438
+    ],
+    "source": "interpolated",
+    "speed_kmh": 13.77,
+    "break_before": false
+  },
+  {
+    "frame_index": 531,
+    "timestamp": 21.24,
+    "position": [
+      3059.969,
+      589.617
+    ],
+    "source": "observed",
+    "speed_kmh": 13.77,
+    "break_before": false
+  },
+  {
+    "frame_index": 532,
+    "timestamp": 21.28,
+    "position": [
+      3055.448,
+      606.632
+    ],
+    "source": "observed",
+    "speed_kmh": 15.85,
+    "break_before": false
+  },
+  {
+    "frame_index": 533,
+    "timestamp": 21.32,
+    "position": [
+      3071.836,
+      608.468
+    ],
+    "source": "interpolated",
+    "speed_kmh": 14.84,
+    "break_before": false
+  },
+  {
+    "frame_index": 534,
+    "timestamp": 21.36,
+    "position": [
+      3088.225,
+      610.303
+    ],
+    "source": "interpolated",
+    "speed_kmh": 14.84,
+    "break_before": false
+  },
+  {
+    "frame_index": 535,
+    "timestamp": 21.4,
+    "position": [
+      3104.614,
+      612.139
+    ],
+    "source": "interpolated",
+    "speed_kmh": 14.84,
+    "break_before": false
+  },
+  {
+    "frame_index": 536,
+    "timestamp": 21.44,
+    "position": [
+      3121.003,
+      613.975
+    ],
+    "source": "observed",
+    "speed_kmh": 14.84,
+    "break_before": false
+  },
+  {
+    "frame_index": 537,
+    "timestamp": 21.48,
+    "position": [
+      3182.107,
+      604.368
+    ],
+    "source": "observed",
+    "speed_kmh": 55.67,
+    "break_before": false
+  },
+  {
+    "frame_index": 538,
+    "timestamp": 21.52,
+    "position": [
+      3158.436,
+      625.189
+    ],
+    "source": "interpolated",
+    "speed_kmh": 28.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 539,
+    "timestamp": 21.56,
+    "position": [
+      3134.766,
+      646.01
+    ],
+    "source": "interpolated",
+    "speed_kmh": 28.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 540,
+    "timestamp": 21.6,
+    "position": [
+      3111.095,
+      666.832
+    ],
+    "source": "interpolated",
+    "speed_kmh": 28.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 541,
+    "timestamp": 21.64,
+    "position": [
+      3087.425,
+      687.653
+    ],
+    "source": "interpolated",
+    "speed_kmh": 28.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 542,
+    "timestamp": 21.68,
+    "position": [
+      3063.755,
+      708.475
+    ],
+    "source": "interpolated",
+    "speed_kmh": 28.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 543,
+    "timestamp": 21.72,
+    "position": [
+      3040.084,
+      729.296
+    ],
+    "source": "observed",
+    "speed_kmh": 28.37,
+    "break_before": false
+  },
+  {
+    "frame_index": 544,
+    "timestamp": 21.76,
+    "position": [
+      3034.288,
+      724.103
+    ],
+    "source": "interpolated",
+    "speed_kmh": 7.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 545,
+    "timestamp": 21.8,
+    "position": [
+      3028.492,
+      718.909
+    ],
+    "source": "interpolated",
+    "speed_kmh": 7.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 546,
+    "timestamp": 21.84,
+    "position": [
+      3022.696,
+      713.716
+    ],
+    "source": "interpolated",
+    "speed_kmh": 7.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 547,
+    "timestamp": 21.88,
+    "position": [
+      3016.9,
+      708.522
+    ],
+    "source": "interpolated",
+    "speed_kmh": 7.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 548,
+    "timestamp": 21.92,
+    "position": [
+      3011.104,
+      703.329
+    ],
+    "source": "observed",
+    "speed_kmh": 7.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 549,
+    "timestamp": 21.96,
+    "position": [
+      2999.911,
+      703.072
+    ],
+    "source": "observed",
+    "speed_kmh": 10.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 550,
+    "timestamp": 22.0,
+    "position": [
+      2989.394,
+      708.008
+    ],
+    "source": "observed",
+    "speed_kmh": 10.46,
+    "break_before": false
+  },
+  {
+    "frame_index": 551,
+    "timestamp": 22.04,
+    "position": [
+      2978.118,
+      711.21
+    ],
+    "source": "observed",
+    "speed_kmh": 10.55,
+    "break_before": false
+  },
+  {
+    "frame_index": 552,
+    "timestamp": 22.08,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 553,
+    "timestamp": 22.12,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 554,
+    "timestamp": 22.16,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 555,
+    "timestamp": 22.2,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 556,
+    "timestamp": 22.24,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 557,
+    "timestamp": 22.28,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 558,
+    "timestamp": 22.32,
+    "position": [
+      1906.338,
+      2856.818
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 559,
+    "timestamp": 22.36,
+    "position": [
+      1902.613,
+      2858.021
+    ],
+    "source": "observed",
+    "speed_kmh": 3.52,
+    "break_before": false
+  },
+  {
+    "frame_index": 560,
+    "timestamp": 22.4,
+    "position": [
+      1897.941,
+      2858.589
+    ],
+    "source": "observed",
+    "speed_kmh": 4.24,
+    "break_before": false
+  },
+  {
+    "frame_index": 561,
+    "timestamp": 22.44,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 562,
+    "timestamp": 22.48,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 563,
+    "timestamp": 22.52,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 564,
+    "timestamp": 22.56,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 565,
+    "timestamp": 22.6,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 566,
+    "timestamp": 22.64,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 567,
+    "timestamp": 22.68,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 568,
+    "timestamp": 22.72,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 569,
+    "timestamp": 22.76,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 570,
+    "timestamp": 22.8,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 571,
+    "timestamp": 22.84,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 572,
+    "timestamp": 22.88,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 573,
+    "timestamp": 22.92,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 574,
+    "timestamp": 22.96,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 575,
+    "timestamp": 23.0,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 576,
+    "timestamp": 23.04,
+    "position": [
+      2771.615,
+      848.211
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 577,
+    "timestamp": 23.08,
+    "position": [
+      2757.171,
+      828.488
+    ],
+    "source": "observed",
+    "speed_kmh": 22.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 578,
+    "timestamp": 23.12,
+    "position": [
+      2753.785,
+      831.984
+    ],
+    "source": "interpolated",
+    "speed_kmh": 4.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 579,
+    "timestamp": 23.16,
+    "position": [
+      2750.4,
+      835.48
+    ],
+    "source": "interpolated",
+    "speed_kmh": 4.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 580,
+    "timestamp": 23.2,
+    "position": [
+      2747.014,
+      838.976
+    ],
+    "source": "observed",
+    "speed_kmh": 4.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 581,
+    "timestamp": 23.24,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 582,
+    "timestamp": 23.28,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 583,
+    "timestamp": 23.32,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 584,
+    "timestamp": 23.36,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 585,
+    "timestamp": 23.4,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 586,
+    "timestamp": 23.44,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 587,
+    "timestamp": 23.48,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 588,
+    "timestamp": 23.52,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 589,
+    "timestamp": 23.56,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 590,
+    "timestamp": 23.6,
+    "position": [
+      2767.275,
+      930.905
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 591,
+    "timestamp": 23.64,
+    "position": [
+      2769.096,
+      930.377
+    ],
+    "source": "observed",
+    "speed_kmh": 1.71,
+    "break_before": false
+  },
+  {
+    "frame_index": 592,
+    "timestamp": 23.68,
+    "position": [
+      2781.731,
+      952.647
+    ],
+    "source": "observed",
+    "speed_kmh": 23.04,
+    "break_before": false
+  },
+  {
+    "frame_index": 593,
+    "timestamp": 23.72,
+    "position": [
+      2800.106,
+      1003.447
+    ],
+    "source": "observed",
+    "speed_kmh": 48.62,
+    "break_before": false
+  },
+  {
+    "frame_index": 594,
+    "timestamp": 23.76,
+    "position": [
+      2809.828,
+      1016.869
+    ],
+    "source": "observed",
+    "speed_kmh": 14.92,
+    "break_before": false
+  },
+  {
+    "frame_index": 595,
+    "timestamp": 23.8,
+    "position": [
+      2780.491,
+      973.883
+    ],
+    "source": "observed",
+    "speed_kmh": 46.84,
+    "break_before": false
+  },
+  {
+    "frame_index": 596,
+    "timestamp": 23.84,
+    "position": [
+      2802.42,
+      992.801
+    ],
+    "source": "interpolated",
+    "speed_kmh": 26.07,
+    "break_before": false
+  },
+  {
+    "frame_index": 597,
+    "timestamp": 23.88,
+    "position": [
+      2824.349,
+      1011.719
+    ],
+    "source": "interpolated",
+    "speed_kmh": 26.07,
+    "break_before": false
+  },
+  {
+    "frame_index": 598,
+    "timestamp": 23.92,
+    "position": [
+      2846.278,
+      1030.637
+    ],
+    "source": "interpolated",
+    "speed_kmh": 26.07,
+    "break_before": false
+  },
+  {
+    "frame_index": 599,
+    "timestamp": 23.96,
+    "position": [
+      2868.208,
+      1049.555
+    ],
+    "source": "interpolated",
+    "speed_kmh": 26.07,
+    "break_before": false
+  },
+  {
+    "frame_index": 600,
+    "timestamp": 24.0,
+    "position": [
+      2890.137,
+      1068.474
+    ],
+    "source": "observed",
+    "speed_kmh": 26.07,
+    "break_before": false
+  },
+  {
+    "frame_index": 601,
+    "timestamp": 24.04,
+    "position": [
+      2900.915,
+      1098.902
+    ],
+    "source": "observed",
+    "speed_kmh": 29.05,
+    "break_before": false
+  },
+  {
+    "frame_index": 602,
+    "timestamp": 24.08,
+    "position": [
+      2913.227,
+      1128.915
+    ],
+    "source": "observed",
+    "speed_kmh": 29.2,
+    "break_before": false
+  },
+  {
+    "frame_index": 603,
+    "timestamp": 24.12,
+    "position": [
+      2893.775,
+      1195.081
+    ],
+    "source": "observed",
+    "speed_kmh": 62.07,
+    "break_before": false
+  },
+  {
+    "frame_index": 604,
+    "timestamp": 24.16,
+    "position": [
+      2905.636,
+      1209.422
+    ],
+    "source": "observed",
+    "speed_kmh": 16.75,
+    "break_before": false
+  },
+  {
+    "frame_index": 605,
+    "timestamp": 24.2,
+    "position": [
+      2913.427,
+      1224.341
+    ],
+    "source": "observed",
+    "speed_kmh": 15.15,
+    "break_before": false
+  },
+  {
+    "frame_index": 606,
+    "timestamp": 24.24,
+    "position": [
+      2919.219,
+      1223.538
+    ],
+    "source": "observed",
+    "speed_kmh": 5.26,
+    "break_before": false
+  },
+  {
+    "frame_index": 607,
+    "timestamp": 24.28,
+    "position": [
+      2916.293,
+      1238.26
+    ],
+    "source": "interpolated",
+    "speed_kmh": 13.51,
+    "break_before": false
+  },
+  {
+    "frame_index": 608,
+    "timestamp": 24.32,
+    "position": [
+      2913.367,
+      1252.983
+    ],
+    "source": "observed",
+    "speed_kmh": 13.51,
+    "break_before": false
+  },
+  {
+    "frame_index": 609,
+    "timestamp": 24.36,
+    "position": [
+      2906.078,
+      1285.296
+    ],
+    "source": "interpolated",
+    "speed_kmh": 29.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 610,
+    "timestamp": 24.4,
+    "position": [
+      2898.789,
+      1317.61
+    ],
+    "source": "observed",
+    "speed_kmh": 29.81,
+    "break_before": false
+  },
+  {
+    "frame_index": 611,
+    "timestamp": 24.44,
+    "position": [
+      2888.733,
+      1332.75
+    ],
+    "source": "observed",
+    "speed_kmh": 16.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 612,
+    "timestamp": 24.48,
+    "position": [
+      2881.124,
+      1347.186
+    ],
+    "source": "observed",
+    "speed_kmh": 14.69,
+    "break_before": false
+  },
+  {
+    "frame_index": 613,
+    "timestamp": 24.52,
+    "position": [
+      2879.058,
+      1379.057
+    ],
+    "source": "observed",
+    "speed_kmh": 28.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 614,
+    "timestamp": 24.56,
+    "position": [
+      2864.727,
+      1376.317
+    ],
+    "source": "observed",
+    "speed_kmh": 13.13,
+    "break_before": false
+  },
+  {
+    "frame_index": 615,
+    "timestamp": 24.6,
+    "position": [
+      2864.754,
+      1408.676
+    ],
+    "source": "observed",
+    "speed_kmh": 29.12,
+    "break_before": false
+  },
+  {
+    "frame_index": 616,
+    "timestamp": 24.64,
+    "position": [
+      2869.084,
+      1441.617
+    ],
+    "source": "observed",
+    "speed_kmh": 29.9,
+    "break_before": false
+  },
+  {
+    "frame_index": 617,
+    "timestamp": 24.68,
+    "position": [
+      2895.904,
+      1414.576
+    ],
+    "source": "interpolated",
+    "speed_kmh": 34.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 618,
+    "timestamp": 24.72,
+    "position": [
+      2922.724,
+      1387.534
+    ],
+    "source": "observed",
+    "speed_kmh": 34.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 619,
+    "timestamp": 24.76,
+    "position": [
+      2993.255,
+      1334.19
+    ],
+    "source": "observed",
+    "speed_kmh": 79.59,
+    "break_before": false
+  },
+  {
+    "frame_index": 620,
+    "timestamp": 24.8,
+    "position": [
+      3040.955,
+      1280.987
+    ],
+    "source": "interpolated",
+    "speed_kmh": 64.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 621,
+    "timestamp": 24.84,
+    "position": [
+      3088.655,
+      1227.784
+    ],
+    "source": "interpolated",
+    "speed_kmh": 64.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 622,
+    "timestamp": 24.88,
+    "position": [
+      3136.356,
+      1174.582
+    ],
+    "source": "observed",
+    "speed_kmh": 64.31,
+    "break_before": false
+  },
+  {
+    "frame_index": 623,
+    "timestamp": 24.92,
+    "position": [
+      3141.632,
+      1184.711
+    ],
+    "source": "interpolated",
+    "speed_kmh": 10.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 624,
+    "timestamp": 24.96,
+    "position": [
+      3146.909,
+      1194.84
+    ],
+    "source": "interpolated",
+    "speed_kmh": 10.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 625,
+    "timestamp": 25.0,
+    "position": [
+      3152.185,
+      1204.969
+    ],
+    "source": "interpolated",
+    "speed_kmh": 10.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 626,
+    "timestamp": 25.04,
+    "position": [
+      3157.462,
+      1215.098
+    ],
+    "source": "interpolated",
+    "speed_kmh": 10.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 627,
+    "timestamp": 25.08,
+    "position": [
+      3162.739,
+      1225.227
+    ],
+    "source": "interpolated",
+    "speed_kmh": 10.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 628,
+    "timestamp": 25.12,
+    "position": [
+      3168.015,
+      1235.356
+    ],
+    "source": "observed",
+    "speed_kmh": 10.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 629,
+    "timestamp": 25.16,
+    "position": [
+      3250.825,
+      1191.389
+    ],
+    "source": "interpolated",
+    "speed_kmh": 84.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 630,
+    "timestamp": 25.2,
+    "position": [
+      3333.634,
+      1147.422
+    ],
+    "source": "interpolated",
+    "speed_kmh": 84.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 631,
+    "timestamp": 25.24,
+    "position": [
+      3416.444,
+      1103.455
+    ],
+    "source": "interpolated",
+    "speed_kmh": 84.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 632,
+    "timestamp": 25.28,
+    "position": [
+      3499.253,
+      1059.488
+    ],
+    "source": "observed",
+    "speed_kmh": 84.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 633,
+    "timestamp": 25.32,
+    "position": [
+      3529.05,
+      1092.984
+    ],
+    "source": "observed",
+    "speed_kmh": 40.35,
+    "break_before": false
+  },
+  {
+    "frame_index": 634,
+    "timestamp": 25.36,
+    "position": [
+      3532.502,
+      1095.823
+    ],
+    "source": "observed",
+    "speed_kmh": 4.02,
+    "break_before": false
+  },
+  {
+    "frame_index": 635,
+    "timestamp": 25.4,
+    "position": [
+      3534.831,
+      1152.161
+    ],
+    "source": "observed",
+    "speed_kmh": 50.75,
+    "break_before": false
+  },
+  {
+    "frame_index": 636,
+    "timestamp": 25.44,
+    "position": [
+      3653.81,
+      897.788
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 637,
+    "timestamp": 25.48,
+    "position": [
+      3649.798,
+      922.628
+    ],
+    "source": "observed",
+    "speed_kmh": 22.65,
+    "break_before": false
+  },
+  {
+    "frame_index": 638,
+    "timestamp": 25.52,
+    "position": [
+      3641.068,
+      945.77
+    ],
+    "source": "observed",
+    "speed_kmh": 22.26,
+    "break_before": false
+  },
+  {
+    "frame_index": 639,
+    "timestamp": 25.56,
+    "position": [
+      3632.794,
+      1001.632
+    ],
+    "source": "observed",
+    "speed_kmh": 50.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 640,
+    "timestamp": 25.6,
+    "position": [
+      3647.776,
+      1017.725
+    ],
+    "source": "interpolated",
+    "speed_kmh": 19.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 641,
+    "timestamp": 25.64,
+    "position": [
+      3662.759,
+      1033.817
+    ],
+    "source": "interpolated",
+    "speed_kmh": 19.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 642,
+    "timestamp": 25.68,
+    "position": [
+      3677.741,
+      1049.909
+    ],
+    "source": "interpolated",
+    "speed_kmh": 19.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 643,
+    "timestamp": 25.72,
+    "position": [
+      3692.724,
+      1066.001
+    ],
+    "source": "interpolated",
+    "speed_kmh": 19.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 644,
+    "timestamp": 25.76,
+    "position": [
+      3707.706,
+      1082.093
+    ],
+    "source": "interpolated",
+    "speed_kmh": 19.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 645,
+    "timestamp": 25.8,
+    "position": [
+      3722.689,
+      1098.185
+    ],
+    "source": "observed",
+    "speed_kmh": 19.79,
+    "break_before": false
+  },
+  {
+    "frame_index": 646,
+    "timestamp": 25.84,
+    "position": [
+      3734.744,
+      1139.611
+    ],
+    "source": "observed",
+    "speed_kmh": 38.83,
+    "break_before": false
+  },
+  {
+    "frame_index": 647,
+    "timestamp": 25.88,
+    "position": [
+      3749.09,
+      1184.858
+    ],
+    "source": "observed",
+    "speed_kmh": 42.72,
+    "break_before": false
+  },
+  {
+    "frame_index": 648,
+    "timestamp": 25.92,
+    "position": [
+      3784.902,
+      1220.283
+    ],
+    "source": "observed",
+    "speed_kmh": 45.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 649,
+    "timestamp": 25.96,
+    "position": [
+      3821.399,
+      1214.538
+    ],
+    "source": "observed",
+    "speed_kmh": 33.25,
+    "break_before": false
+  },
+  {
+    "frame_index": 650,
+    "timestamp": 26.0,
+    "position": [
+      3806.416,
+      1214.416
+    ],
+    "source": "observed",
+    "speed_kmh": 13.49,
+    "break_before": false
+  },
+  {
+    "frame_index": 651,
+    "timestamp": 26.04,
+    "position": [
+      3832.526,
+      1247.718
+    ],
+    "source": "observed",
+    "speed_kmh": 38.09,
+    "break_before": false
+  },
+  {
+    "frame_index": 652,
+    "timestamp": 26.08,
+    "position": [
+      3647.034,
+      1561.622
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 653,
+    "timestamp": 26.12,
+    "position": [
+      3658.598,
+      1589.04
+    ],
+    "source": "interpolated",
+    "speed_kmh": 26.78,
+    "break_before": false
+  },
+  {
+    "frame_index": 654,
+    "timestamp": 26.16,
+    "position": [
+      3670.161,
+      1616.458
+    ],
+    "source": "observed",
+    "speed_kmh": 26.78,
+    "break_before": false
+  },
+  {
+    "frame_index": 655,
+    "timestamp": 26.2,
+    "position": [
+      3691.086,
+      1648.817
+    ],
+    "source": "observed",
+    "speed_kmh": 34.68,
+    "break_before": false
+  },
+  {
+    "frame_index": 656,
+    "timestamp": 26.24,
+    "position": [
+      3701.37,
+      1662.516
+    ],
+    "source": "observed",
+    "speed_kmh": 15.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 657,
+    "timestamp": 26.28,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 658,
+    "timestamp": 26.32,
+    "position": [
+      3900.479,
+      1406.393
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 659,
+    "timestamp": 26.36,
+    "position": [
+      3913.473,
+      1439.547
+    ],
+    "source": "observed",
+    "speed_kmh": 32.05,
+    "break_before": false
+  },
+  {
+    "frame_index": 660,
+    "timestamp": 26.4,
+    "position": [
+      3707.216,
+      1733.195
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 661,
+    "timestamp": 26.44,
+    "position": [
+      3590.911,
+      1941.473
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 662,
+    "timestamp": 26.48,
+    "position": [
+      3572.324,
+      1879.976
+    ],
+    "source": "interpolated",
+    "speed_kmh": 57.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 663,
+    "timestamp": 26.52,
+    "position": [
+      3553.737,
+      1818.48
+    ],
+    "source": "interpolated",
+    "speed_kmh": 57.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 664,
+    "timestamp": 26.56,
+    "position": [
+      3535.15,
+      1756.984
+    ],
+    "source": "interpolated",
+    "speed_kmh": 57.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 665,
+    "timestamp": 26.6,
+    "position": [
+      3516.563,
+      1695.488
+    ],
+    "source": "interpolated",
+    "speed_kmh": 57.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 666,
+    "timestamp": 26.64,
+    "position": [
+      3497.976,
+      1633.992
+    ],
+    "source": "observed",
+    "speed_kmh": 57.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 667,
+    "timestamp": 26.68,
+    "position": [
+      3623.649,
+      1345.082
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 668,
+    "timestamp": 26.72,
+    "position": [
+      3532.108,
+      1349.388
+    ],
+    "source": "observed",
+    "speed_kmh": 82.48,
+    "break_before": false
+  },
+  {
+    "frame_index": 669,
+    "timestamp": 26.76,
+    "position": [
+      3465.608,
+      1360.983
+    ],
+    "source": "observed",
+    "speed_kmh": 60.75,
+    "break_before": false
+  },
+  {
+    "frame_index": 670,
+    "timestamp": 26.8,
+    "position": [
+      3394.298,
+      1368.795
+    ],
+    "source": "observed",
+    "speed_kmh": 64.56,
+    "break_before": false
+  },
+  {
+    "frame_index": 671,
+    "timestamp": 26.84,
+    "position": [
+      3331.342,
+      1409.402
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 672,
+    "timestamp": 26.88,
+    "position": [
+      3268.385,
+      1450.01
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 673,
+    "timestamp": 26.92,
+    "position": [
+      3205.429,
+      1490.618
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 674,
+    "timestamp": 26.96,
+    "position": [
+      3142.472,
+      1531.225
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 675,
+    "timestamp": 27.0,
+    "position": [
+      3079.516,
+      1571.833
+    ],
+    "source": "observed",
+    "speed_kmh": 67.42,
+    "break_before": false
+  },
+  {
+    "frame_index": 676,
+    "timestamp": 27.04,
+    "position": [
+      3049.429,
+      1598.327
+    ],
+    "source": "observed",
+    "speed_kmh": 36.08,
+    "break_before": false
+  },
+  {
+    "frame_index": 677,
+    "timestamp": 27.08,
+    "position": [
+      3022.167,
+      1674.882
+    ],
+    "source": "observed",
+    "speed_kmh": 73.14,
+    "break_before": false
+  },
+  {
+    "frame_index": 678,
+    "timestamp": 27.12,
+    "position": [
+      2979.986,
+      1725.837
+    ],
+    "source": "observed",
+    "speed_kmh": 59.53,
+    "break_before": false
+  },
+  {
+    "frame_index": 679,
+    "timestamp": 27.16,
+    "position": [
+      2950.671,
+      1831.102
+    ],
+    "source": "observed",
+    "speed_kmh": 98.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 680,
+    "timestamp": 27.2,
+    "position": [
+      2923.965,
+      1956.365
+    ],
+    "source": "observed",
+    "speed_kmh": 115.27,
+    "break_before": false
+  },
+  {
+    "frame_index": 681,
+    "timestamp": 27.24,
+    "position": [
+      2887.846,
+      2058.358
+    ],
+    "source": "observed",
+    "speed_kmh": 97.38,
+    "break_before": false
+  },
+  {
+    "frame_index": 682,
+    "timestamp": 27.28,
+    "position": [
+      2860.938,
+      2152.828
+    ],
+    "source": "observed",
+    "speed_kmh": 88.4,
+    "break_before": false
+  },
+  {
+    "frame_index": 683,
+    "timestamp": 27.32,
+    "position": [
+      2844.966,
+      2265.78
+    ],
+    "source": "observed",
+    "speed_kmh": 102.67,
+    "break_before": false
+  },
+  {
+    "frame_index": 684,
+    "timestamp": 27.36,
+    "position": [
+      2828.878,
+      2408.597
+    ],
+    "source": "observed",
+    "speed_kmh": 129.35,
+    "break_before": false
+  },
+  {
+    "frame_index": 685,
+    "timestamp": 27.4,
+    "position": [
+      2818.25,
+      2521.807
+    ],
+    "source": "observed",
+    "speed_kmh": 102.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 686,
+    "timestamp": 27.44,
+    "position": [
+      2828.231,
+      2662.838
+    ],
+    "source": "observed",
+    "speed_kmh": 127.24,
+    "break_before": false
+  },
+  {
+    "frame_index": 687,
+    "timestamp": 27.48,
+    "position": [
+      2830.373,
+      2785.494
+    ],
+    "source": "observed",
+    "speed_kmh": 110.41,
+    "break_before": false
+  },
+  {
+    "frame_index": 688,
+    "timestamp": 27.52,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 689,
+    "timestamp": 27.56,
+    "position": [
+      2849.331,
+      3110.035
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 690,
+    "timestamp": 27.6,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 691,
+    "timestamp": 27.64,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 692,
+    "timestamp": 27.68,
+    "position": [
+      2913.854,
+      3606.964
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 693,
+    "timestamp": 27.72,
+    "position": [
+      2938.789,
+      3777.078
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 694,
+    "timestamp": 27.76,
+    "position": [
+      2967.376,
+      3958.862
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 695,
+    "timestamp": 27.8,
+    "position": [
+      2972.438,
+      4097.04
+    ],
+    "source": "observed",
+    "speed_kmh": 124.44,
+    "break_before": false
+  },
+  {
+    "frame_index": 696,
+    "timestamp": 27.84,
+    "position": [
+      3015.687,
+      4285.17
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 697,
+    "timestamp": 27.88,
+    "position": [
+      3039.506,
+      4451.152
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 698,
+    "timestamp": 27.92,
+    "position": [
+      3073.723,
+      4622.982
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 699,
+    "timestamp": 27.96,
+    "position": [
+      3141.346,
+      4847.847
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 700,
+    "timestamp": 28.0,
+    "position": [
+      3155.258,
+      4974.04
+    ],
+    "source": "observed",
+    "speed_kmh": 114.26,
+    "break_before": false
+  },
+  {
+    "frame_index": 701,
+    "timestamp": 28.04,
+    "position": [
+      3209.453,
+      5162.684
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 702,
+    "timestamp": 28.08,
+    "position": [
+      3254.264,
+      5327.822
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 703,
+    "timestamp": 28.12,
+    "position": [
+      3263.661,
+      5486.56
+    ],
+    "source": "observed",
+    "speed_kmh": 143.11,
+    "break_before": false
+  },
+  {
+    "frame_index": 704,
+    "timestamp": 28.16,
+    "position": [
+      3171.186,
+      5447.122
+    ],
+    "source": "observed",
+    "speed_kmh": 90.48,
+    "break_before": false
+  },
+  {
+    "frame_index": 705,
+    "timestamp": 28.2,
+    "position": [
+      3119.052,
+      5416.441
+    ],
+    "source": "observed",
+    "speed_kmh": 54.44,
+    "break_before": false
+  },
+  {
+    "frame_index": 706,
+    "timestamp": 28.24,
+    "position": [
+      2963.949,
+      5328.044
+    ],
+    "source": "observed",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 707,
+    "timestamp": 28.28,
+    "position": [
+      2925.028,
+      5349.033
+    ],
+    "source": "observed",
+    "speed_kmh": 39.8,
+    "break_before": false
+  },
+  {
+    "frame_index": 708,
+    "timestamp": 28.32,
+    "position": [
+      2895.445,
+      5349.882
+    ],
+    "source": "observed",
+    "speed_kmh": 26.64,
+    "break_before": false
+  },
+  {
+    "frame_index": 709,
+    "timestamp": 28.36,
+    "position": [
+      2853.527,
+      5334.586
+    ],
+    "source": "observed",
+    "speed_kmh": 40.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 710,
+    "timestamp": 28.4,
+    "position": [
+      2809.923,
+      5350.639
+    ],
+    "source": "observed",
+    "speed_kmh": 41.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 711,
+    "timestamp": 28.44,
+    "position": [
+      2862.108,
+      5479.354
+    ],
+    "source": "observed",
+    "speed_kmh": 125.0,
+    "break_before": false
+  },
+  {
+    "frame_index": 712,
+    "timestamp": 28.48,
+    "position": [
+      2827.032,
+      5516.345
+    ],
+    "source": "observed",
+    "speed_kmh": 45.88,
+    "break_before": false
+  },
+  {
+    "frame_index": 713,
+    "timestamp": 28.52,
+    "position": [
+      2696.85,
+      5448.417
+    ],
+    "source": "observed",
+    "speed_kmh": 132.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 714,
+    "timestamp": 28.56,
+    "position": [
+      2626.849,
+      5430.482
+    ],
+    "source": "observed",
+    "speed_kmh": 65.04,
+    "break_before": false
+  },
+  {
+    "frame_index": 715,
+    "timestamp": 28.6,
+    "position": [
+      2629.816,
+      5505.174
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 716,
+    "timestamp": 28.64,
+    "position": [
+      2632.784,
+      5579.865
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 717,
+    "timestamp": 28.68,
+    "position": [
+      2635.751,
+      5654.557
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 718,
+    "timestamp": 28.72,
+    "position": [
+      2638.719,
+      5729.248
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 719,
+    "timestamp": 28.76,
+    "position": [
+      2641.686,
+      5803.94
+    ],
+    "source": "interpolated",
+    "speed_kmh": 67.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 720,
+    "timestamp": 28.8,
+    "position": [
+      2644.654,
+      5878.631
+    ],
+    "source": "observed",
+    "speed_kmh": 67.28,
+    "break_before": false
+  },
+  {
+    "frame_index": 721,
+    "timestamp": 28.84,
+    "position": [
+      2646.528,
+      5884.821
+    ],
+    "source": "interpolated",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 722,
+    "timestamp": 28.88,
+    "position": [
+      2648.402,
+      5891.011
+    ],
+    "source": "interpolated",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 723,
+    "timestamp": 28.92,
+    "position": [
+      2650.276,
+      5897.201
+    ],
+    "source": "interpolated",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 724,
+    "timestamp": 28.96,
+    "position": [
+      2652.15,
+      5903.391
+    ],
+    "source": "interpolated",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 725,
+    "timestamp": 29.0,
+    "position": [
+      2654.024,
+      5909.581
+    ],
+    "source": "interpolated",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 726,
+    "timestamp": 29.04,
+    "position": [
+      2655.899,
+      5915.771
+    ],
+    "source": "interpolated",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 727,
+    "timestamp": 29.08,
+    "position": [
+      2657.773,
+      5921.961
+    ],
+    "source": "interpolated",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 728,
+    "timestamp": 29.12,
+    "position": [
+      2659.647,
+      5928.151
+    ],
+    "source": "interpolated",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 729,
+    "timestamp": 29.16,
+    "position": [
+      2661.521,
+      5934.341
+    ],
+    "source": "observed",
+    "speed_kmh": 5.82,
+    "break_before": false
+  },
+  {
+    "frame_index": 730,
+    "timestamp": 29.2,
+    "position": [
+      2636.774,
+      5905.557
+    ],
+    "source": "observed",
+    "speed_kmh": 34.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 731,
+    "timestamp": 29.24,
+    "position": [
+      2639.432,
+      5928.023
+    ],
+    "source": "observed",
+    "speed_kmh": 20.36,
+    "break_before": false
+  },
+  {
+    "frame_index": 732,
+    "timestamp": 29.28,
+    "position": [
+      2617.667,
+      5907.939
+    ],
+    "source": "observed",
+    "speed_kmh": 26.65,
+    "break_before": false
+  },
+  {
+    "frame_index": 733,
+    "timestamp": 29.32,
+    "position": [
+      2586.328,
+      5887.54
+    ],
+    "source": "observed",
+    "speed_kmh": 33.65,
+    "break_before": false
+  },
+  {
+    "frame_index": 734,
+    "timestamp": 29.36,
+    "position": [
+      2610.22,
+      5950.314
+    ],
+    "source": "observed",
+    "speed_kmh": 60.45,
+    "break_before": false
+  },
+  {
+    "frame_index": 735,
+    "timestamp": 29.4,
+    "position": [
+      2640.739,
+      6035.165
+    ],
+    "source": "observed",
+    "speed_kmh": 81.16,
+    "break_before": false
+  },
+  {
+    "frame_index": 736,
+    "timestamp": 29.44,
+    "position": [
+      2584.26,
+      5947.045
+    ],
+    "source": "observed",
+    "speed_kmh": 94.2,
+    "break_before": false
+  },
+  {
+    "frame_index": 737,
+    "timestamp": 29.48,
+    "position": [
+      2579.78,
+      5948.415
+    ],
+    "source": "observed",
+    "speed_kmh": 4.22,
+    "break_before": false
+  },
+  {
+    "frame_index": 738,
+    "timestamp": 29.52,
+    "position": [
+      2581.94,
+      6022.542
+    ],
+    "source": "observed",
+    "speed_kmh": 66.74,
+    "break_before": false
+  },
+  {
+    "frame_index": 739,
+    "timestamp": 29.56,
+    "position": [
+      2604.538,
+      6064.526
+    ],
+    "source": "observed",
+    "speed_kmh": 42.91,
+    "break_before": false
+  },
+  {
+    "frame_index": 740,
+    "timestamp": 29.6,
+    "position": [
+      2563.067,
+      5990.109
+    ],
+    "source": "observed",
+    "speed_kmh": 76.67,
+    "break_before": false
+  },
+  {
+    "frame_index": 741,
+    "timestamp": 29.64,
+    "position": [
+      2608.722,
+      6091.634
+    ],
+    "source": "observed",
+    "speed_kmh": 100.19,
+    "break_before": false
+  },
+  {
+    "frame_index": 742,
+    "timestamp": 29.68,
+    "position": [
+      2594.494,
+      6107.966
+    ],
+    "source": "observed",
+    "speed_kmh": 19.49,
+    "break_before": false
+  },
+  {
+    "frame_index": 743,
+    "timestamp": 29.72,
+    "position": [
+      2573.487,
+      6039.634
+    ],
+    "source": "observed",
+    "speed_kmh": 64.34,
+    "break_before": false
+  },
+  {
+    "frame_index": 744,
+    "timestamp": 29.76,
+    "position": [
+      2552.691,
+      6018.196
+    ],
+    "source": "observed",
+    "speed_kmh": 26.88,
+    "break_before": false
+  },
+  {
+    "frame_index": 745,
+    "timestamp": 29.8,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 746,
+    "timestamp": 29.84,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 747,
+    "timestamp": 29.88,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 748,
+    "timestamp": 29.92,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  },
+  {
+    "frame_index": 749,
+    "timestamp": 29.96,
+    "position": null,
+    "source": "missing",
+    "speed_kmh": null,
+    "break_before": true
+  }
+]

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <link rel="icon" type="image/webp" href="assets/images/football-ai-icon.webp">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Heatmaps · Football AI</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+</head>
+
+<body>
+
+    <script type="module">
+
+        import { getJSON, teamName, showError } from './assets/js/app.js?v=20261208-logo';
+
+        const page = document.querySelector('#page-content');
+
+        page.innerHTML = `
+
+            <section class="hero">
+
+                <div>
+
+                    <div class="eyebrow">Spatial activity</div>
+
+                    <h2>Thirty-six real heatmaps, two honest gaps.</h2>
+
+                    <p>
+                        Each heatmap is independently normalized and represents
+                        relative activity. Absolute intensity should not be
+                        compared directly between images.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <div id="heatmaps">
+
+                <div class="empty">Loading heatmap manifest…</div>
+
+            </div>
+
+            <div class="modal" id="modal">
+
+                <button class="button">Close</button>
+
+                <img alt="Enlarged heatmap">
+
+            </div>
+
+        `;
+
+        try {
+
+            const [players, assets] = await Promise.all([
+
+                getJSON('data/player_stats.json'),
+                getJSON('data/asset_inventory.json')
+
+            ]);
+
+            const items = [
+
+                {
+                    label: 'Blue Team',
+                    team: 0,
+                    path: 'heatmaps/team_0.png'
+                },
+
+                {
+                    label: 'Pink Team',
+                    team: 1,
+                    path: 'heatmaps/team_1.png'
+                },
+
+                {
+                    label: 'Ball',
+                    team: 'ball',
+                    path: 'heatmaps/ball.png'
+                },
+
+                ...players.map(p => ({
+
+                    label: `Tracking ID ${p.track_id}`,
+                    team: p.team_id,
+                    path: p.heatmap
+
+                }))
+
+            ];
+
+            document.querySelector('#heatmaps').innerHTML = `
+
+                <div class="toolbar">
+
+                    <input
+                        id="search"
+                        class="control"
+                        type="search"
+                        placeholder="Search tracking ID">
+
+                    <select id="team" class="control">
+
+                        <option value="">All heatmaps</option>
+
+                        <option value="0">Blue Team</option>
+
+                        <option value="1">Pink Team</option>
+
+                        <option value="ball">Ball</option>
+
+                    </select>
+
+                </div>
+
+                <div class="notice">
+
+                    ${assets.available_heatmaps}/${assets.expected_heatmaps} expected PNGs are available.
+                    Missing: <code>${assets.missing_heatmaps.join('</code>, <code>')}</code>.
+
+                </div>
+
+                <div class="heatmap-grid section" id="heatmap-grid"></div>
+
+            `;
+
+            const render = () => {
+
+                const q = document.querySelector('#search').value.toLowerCase(),
+                    team = document.querySelector('#team').value;
+
+                const shown = items.filter(x =>
+
+                    (!q || x.label.toLowerCase().includes(q)) &&
+                    (!team || String(x.team) === team)
+
+                );
+
+                document.querySelector('#heatmap-grid').innerHTML = shown.map(x => `
+
+                    <article class="card heatmap-card">
+
+                        <img
+                            loading="lazy"
+                            src="../${x.path}"
+                            alt="${x.label} heatmap">
+
+                        <div class="fallback">
+
+                            Heatmap unavailable<br>
+
+                            <small>${x.path}</small>
+
+                        </div>
+
+                        <footer>
+
+                            <strong>${x.label}</strong>
+
+                            <div class="context">
+                                ${x.team === 'ball' ? 'Ball' : teamName(x.team)}
+                            </div>
+
+                        </footer>
+
+                    </article>
+
+                `).join('') || '<div class="empty">No matching heatmaps.</div>';
+
+                document.querySelectorAll('.heatmap-card img').forEach(img => {
+
+                    img.addEventListener('error', () =>
+
+                        img.closest('.heatmap-card').classList.add('missing')
+
+                    );
+
+                    img.addEventListener('click', () => {
+
+                        document.querySelector('#modal img').src = img.src;
+
+                        document.querySelector('#modal').classList.add('open');
+
+                    });
+
+                });
+
+            };
+
+            const requestedTeam = new URLSearchParams(location.search).get('team');
+
+            if (requestedTeam !== null)
+                document.querySelector('#team').value = requestedTeam;
+
+            document.querySelectorAll('.control').forEach(x =>
+
+                x.addEventListener('input', render)
+
+            );
+
+            document.querySelector('#modal button').addEventListener('click', () =>
+
+                document.querySelector('#modal').classList.remove('open')
+
+            );
+
+            render();
+
+        } catch (e) {
+
+            showError(
+                document.querySelector('#heatmaps'),
+                e,
+                'Heatmap manifest'
+            );
+
+        }
+
+    </script>
+
+</body>
+
+</html>

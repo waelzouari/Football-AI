@@ -1,0 +1,25 @@
+[
+  {
+    "pass_id": 1,
+    "team_id": 1,
+    "sender_id": 12,
+    "receiver_id": 1,
+    "start_frame": 132,
+    "end_frame": 149,
+    "start_time": 5.28,
+    "end_time": 5.96,
+    "start_position": [
+      5000.262,
+      4767.631
+    ],
+    "end_position": [
+      5336.511,
+      5312.342
+    ],
+    "distance_meters": 6.4,
+    "duration_seconds": 0.68,
+    "ball_position_coverage": 1.0,
+    "status": "estimated_complete",
+    "verified": false
+  }
+]

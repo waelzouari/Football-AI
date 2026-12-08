@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <link rel="icon" type="image/webp" href="assets/images/football-ai-icon.webp">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Teams · Football AI</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+</head>
+
+<body>
+
+    <script type="module">
+
+        import {
+            getJSON,
+            format,
+            showError,
+            createChart
+        } from './assets/js/app.js?v=20261208-logo';
+
+        const page = document.querySelector('#page-content');
+
+        page.innerHTML = `
+
+            <section class="hero">
+
+                <div>
+
+                    <div class="eyebrow">Team comparison</div>
+
+                    <h2>Blue versus Pink, without invented context.</h2>
+
+                    <p>
+                        Team labels come from appearance clustering.
+                        No club names, scoreline or player identities are inferred.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <div id="teams">
+
+                <div class="empty">Loading team analytics…</div>
+
+            </div>
+
+        `;
+
+        try {
+
+            const [teams, players, match, advanced, events] = await Promise.all([
+
+                getJSON('data/team_stats.json'),
+                getJSON('data/player_stats.json'),
+                getJSON('data/match_stats.json'),
+                getJSON('data/advanced/advanced_summary.json'),
+                getJSON('data/advanced/pass_events.json')
+
+            ]);
+
+            document.querySelector('#teams').innerHTML = `
+
+                <div class="grid equal-col">
+
+                    ${teams.map(t => `
+
+                        <article
+                            class="card card-pad"
+                            style="border-top:3px solid ${t.color}">
+
+                            <div class="section-head">
+
+                                <div>
+
+                                    <h3>${t.name}</h3>
+
+                                    <p>${t.tracked_player_ids} anonymous tracking IDs</p>
+
+                                </div>
+
+                                <span class="team-dot ${t.team_id === 0 ? 'blue' : 'pink'}"></span>
+
+                            </div>
+
+                            <div class="metric-row">
+
+                                <span>Total estimated distance</span>
+
+                                <strong>
+                                    ${format(t.total_distance_meters, 1, ' m')}
+                                </strong>
+
+                            </div>
+
+                            <div class="metric-row">
+
+                                <span>Basic possession · all frames</span>
+
+                                <strong>
+                                    ${format(t.possession_percentage_all_frames, 2, '%')}
+                                </strong>
+
+                            </div>
+
+                            <div class="metric-row">
+
+                                <span>Basic possession · known only</span>
+
+                                <strong>
+                                    ${format(t.possession_percentage, 2, '%')}
+                                </strong>
+
+                            </div>
+
+                            <div class="metric-row">
+
+                                <span>Spatial control</span>
+
+                                <strong>
+                                    ${format(t.spatial_control_percentage, 2, '%')}
+                                </strong>
+
+                            </div>
+
+                            <div class="metric-row">
+
+                                <span>Estimated passes</span>
+
+                                <strong>
+                                    ${events.filter(e => e.team_id === t.team_id).length}
+                                </strong>
+
+                            </div>
+
+                        </article>
+
+                    `).join('')}
+
+                </div>
+
+                <div class="notice section">
+
+                    Basic possession was known for
+                    ${match.known_possession_frames}/${match.total_frames} frames.
+                    “Known only” uses ${match.known_possession_frames} as its denominator;
+                    “all frames” uses all ${match.total_frames}.
+                    The advanced method covers
+                    ${advanced.known_possession_frames}/${advanced.frames} frames
+                    after interpolation.
+
+                </div>
+
+                <div class="grid equal-col section">
+
+                    <article class="card card-pad">
+
+                        <h3>Distance and spatial control</h3>
+
+                        <div class="chart-box">
+
+                            <canvas id="comparison"></canvas>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card card-pad">
+
+                        <h3>Team heatmaps</h3>
+
+                        <div class="grid equal-col" style="margin-top:14px">
+
+                            ${teams.map(t => `
+
+                                <div class="heatmap-card">
+
+                                    <img
+                                        loading="lazy"
+                                        src="../${t.heatmap}"
+                                        alt="${t.name} heatmap">
+
+                                    <div class="fallback">
+
+                                        Heatmap unavailable
+
+                                    </div>
+
+                                    <footer>
+
+                                        <strong>${t.name}</strong>
+
+                                    </footer>
+
+                                </div>
+
+                            `).join('')}
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <section class="section">
+
+                    <div class="section-head">
+
+                        <div>
+
+                            <h3>Player statistics by team</h3>
+
+                            <p>
+                                Original basic metrics; tracking IDs are anonymous.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="table-wrap">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>ID</th>
+                                    <th>Team</th>
+                                    <th>Role</th>
+                                    <th>Distance</th>
+                                    <th>Average speed</th>
+                                    <th>Maximum speed</th>
+                                    <th>Visibility</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                ${players.map(p => `
+
+                                    <tr>
+
+                                        <td>#${p.track_id}</td>
+
+                                        <td>
+                                            ${p.team_id === 0 ? 'Blue Team' : 'Pink Team'}
+                                        </td>
+
+                                        <td>${p.role}</td>
+
+                                        <td>
+                                            ${format(p.distance_meters, 1, 'm')}
+                                        </td>
+
+                                        <td>
+                                            ${format(p.average_speed_kmh, 1, 'km/h')}
+                                        </td>
+
+                                        <td>
+                                            ${format(p.maximum_speed_kmh, 1, 'km/h')}
+                                        </td>
+
+                                        <td>
+                                            ${format(p.visibility_percentage, 1, '%')}
+                                        </td>
+
+                                    </tr>
+
+                                `).join('')}
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            `;
+
+            document.querySelectorAll('.heatmap-card img').forEach(img =>
+
+                img.addEventListener('error', () =>
+
+                    img.closest('.heatmap-card').classList.add('missing')
+
+                )
+
+            );
+
+            createChart(document.querySelector('#comparison'), {
+
+                type: 'bar',
+
+                data: {
+
+                    labels: teams.map(t => t.name),
+
+                    datasets: [
+
+                        {
+                            label: 'Distance (m)',
+                            data: teams.map(t => t.total_distance_meters),
+                            backgroundColor: teams.map(t => t.color)
+                        },
+
+                        {
+                            label: 'Spatial control (%)',
+                            data: teams.map(t => t.spatial_control_percentage),
+                            backgroundColor: ['#087792', '#a80d64']
+                        }
+
+                    ]
+
+                },
+
+                options: {
+
+                    responsive: true,
+
+                    maintainAspectRatio: false
+
+                }
+
+            });
+
+        } catch (e) {
+
+            showError(
+                document.querySelector('#teams'),
+                e,
+                'Team analytics'
+            );
+
+        }
+
+    </script>
+
+</body>
+
+</html>

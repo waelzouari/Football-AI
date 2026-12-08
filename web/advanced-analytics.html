@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <link rel="icon" type="image/webp" href="assets/images/football-ai-icon.webp">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Advanced Analytics · Football AI</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+</head>
+
+<body>
+
+    <script type="module">
+
+        import { getJSON, format, showError } from './assets/js/app.js?v=20261208-logo';
+        import { setupVideoGallery } from './assets/js/video-gallery.js?v=20261208-logo';
+
+        const page = document.querySelector('#page-content');
+
+        page.innerHTML = `
+
+            <section class="hero">
+
+                <div>
+
+                    <div class="eyebrow">Estimated tactical layer</div>
+
+                    <h2>Movement, possession and passing—carefully qualified.</h2>
+
+                    <p>
+                        Advanced outputs combine smoothing and short-gap interpolation
+                        with geometric heuristics. Estimated events are explicitly
+                        unverified.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <div id="advanced">
+
+                <div class="empty">Loading advanced analytics…</div>
+
+            </div>
+
+        `;
+
+        try {
+
+            const [summary, videos, events, goals] = await Promise.all([
+
+                getJSON('data/advanced/advanced_summary.json'),
+                getJSON('data/advanced/advanced_videos.json'),
+                getJSON('data/advanced/pass_events.json'),
+                getJSON('data/advanced/goal_assignments.json')
+
+            ]);
+
+            document.querySelector('#advanced').innerHTML = `
+
+                <div class="grid kpi-grid">
+
+                    <article class="card kpi">
+
+                        <div class="kpi-top">Observed ball</div>
+
+                        <strong>${summary.observed_ball_positions}</strong>
+
+                        <small>direct detections</small>
+
+                    </article>
+
+                    <article class="card kpi">
+
+                        <div class="kpi-top">Interpolated ball</div>
+
+                        <strong>${summary.interpolated_ball_positions}</strong>
+
+                        <small>estimated positions</small>
+
+                    </article>
+
+                    <article class="card kpi">
+
+                        <div class="kpi-top">Possession coverage</div>
+
+                        <strong>
+                            ${format(summary.possession_coverage_percentage, 2, '%')}
+                        </strong>
+
+                        <small>
+                            ${summary.known_possession_frames}/${summary.frames} frames
+                        </small>
+
+                    </article>
+
+                    <article class="card kpi">
+
+                        <div class="kpi-top">Estimated passes</div>
+
+                        <strong>${summary.estimated_completed_passes}</strong>
+
+                        <small>unverified</small>
+
+                    </article>
+
+                </div>
+
+                <div class="grid two-col">
+
+                    <article class="card card-pad">
+
+                        <div class="section-head">
+
+                            <div>
+
+                                <h3 id="analysis-title"></h3>
+
+                                <p id="analysis-description"></p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="video-wrap">
+
+                            <video
+                                id="analysis-video"
+                                controls
+                                preload="metadata">
+                            </video>
+
+                            <div class="video-error">
+                                This H.264 browser copy could not be loaded.
+                            </div>
+
+                        </div>
+
+                        <div id="analysis-meta" class="video-meta"></div>
+
+                    </article>
+
+                    <aside class="card card-pad">
+
+                        <h3>Advanced render</h3>
+
+                        <div
+                            id="video-gallery"
+                            class="gallery"
+                            style="margin-top:16px">
+                        </div>
+
+                    </aside>
+
+                </div>
+
+                <div class="grid equal-col section">
+
+                    <article class="card card-pad">
+
+                        <h3>Estimated pass events</h3>
+
+                        <p class="card-subtitle">
+                            Same-team possession transitions; not manually verified.
+                        </p>
+
+                        ${events.length ? `
+
+                            <div class="table-wrap" style="margin-top:14px">
+
+                                <table>
+
+                                    <thead>
+
+                                        <tr>
+
+                                            <th>Team</th>
+                                            <th>Sender</th>
+                                            <th>Receiver</th>
+                                            <th>Time</th>
+                                            <th>Distance</th>
+                                            <th>Status</th>
+
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody>
+
+                                        ${events.map(e => `
+
+                                            <tr>
+
+                                                <td>
+                                                    ${e.team_id === 0 ? 'Blue Team' : 'Pink Team'}
+                                                </td>
+
+                                                <td>ID ${e.sender_id}</td>
+
+                                                <td>ID ${e.receiver_id}</td>
+
+                                                <td>
+                                                    ${e.start_time.toFixed(2)}–${e.end_time.toFixed(2)}s
+                                                </td>
+
+                                                <td>${e.distance_meters}m</td>
+
+                                                <td>
+                                                    <span class="status estimated">
+                                                        Estimated
+                                                    </span>
+                                                </td>
+
+                                            </tr>
+
+                                        `).join('')}
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                        ` : '<div class="empty">No candidate passes were detected.</div>'}
+
+                    </article>
+
+                    <article class="card card-pad">
+
+                        <h3>Goal assignment</h3>
+
+                        <p class="card-subtitle">
+                            Estimated from goalkeeper locations; unverified.
+                        </p>
+
+                        ${goals.map(g => `
+
+                            <div class="metric-row">
+
+                                <span>
+                                    ${g.team_id === 0 ? 'Blue Team' : 'Pink Team'}
+                                </span>
+
+                                <strong>
+                                    ${g.defended_goal ? `Defends ${g.defended_goal}` : 'Unavailable'}
+                                </strong>
+
+                            </div>
+
+                        `).join('')}
+
+                        <div class="notice" style="margin-top:14px">
+
+                            Pass-alternative scores are geometric heuristic scores,
+                            not calibrated success probabilities.
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            `;
+
+            const descriptions = {
+
+                ball_trajectory: 'Observed and short-gap interpolated ball positions on the pitch.',
+
+                direction: 'Smoothed movement vectors for tracked players.',
+
+                speed: 'Estimated player speed after smoothing and outlier rejection.',
+
+                distance: 'Cumulative estimated player distance.',
+
+                speed_distance_all: 'Combined movement metrics for all visible tracking IDs.',
+
+                speed_distance_spotlight: `Detailed render for tracking ID ${summary.spotlight_player_id}.`,
+
+                goal_shading: 'Unverified goal assignments estimated from goalkeeper positions.',
+
+                pass_network: 'Estimated possession transitions aggregated as network edges.',
+
+                pass_alternatives: 'Potential receivers ranked by a geometric heuristic.',
+
+                pass_complete: 'Estimated completed same-team possession transitions.'
+
+            };
+
+            const items = videos.map(v => ({
+
+                file: v.filename,
+
+                title: v.title,
+
+                label: `${v.width}×${v.height}`,
+
+                description: descriptions[v.name],
+
+                meta: [
+
+                    `${v.frames} frames`,
+                    `${v.fps} FPS`,
+                    'H.264 browser copy',
+                    'Estimated analytics'
+
+                ]
+
+            }));
+
+            setupVideoGallery(items, '../videos/web/advanced');
+
+        } catch (e) {
+
+            showError(
+                document.querySelector('#advanced'),
+                e,
+                'Advanced analytics'
+            );
+
+        }
+
+    </script>
+
+</body>
+
+</html>

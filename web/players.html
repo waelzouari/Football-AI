@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <link rel="icon" type="image/webp" href="assets/images/football-ai-icon.webp">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Players · Football AI</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+</head>
+
+<body>
+
+    <script type="module">
+
+        import {
+            getJSON,
+            format,
+            teamName,
+            teamColor,
+            showError,
+            createChart
+        } from './assets/js/app.js?v=20261208-logo';
+
+        const page = document.querySelector('#page-content');
+
+        page.innerHTML = `
+
+            <section class="hero">
+
+                <div>
+
+                    <div class="eyebrow">Anonymous tracking profiles</div>
+
+                    <h2>Thirty-five detected identities, frame by frame.</h2>
+
+                    <p>
+                        IDs represent tracker continuity only.
+                        They are not confirmed real-world players.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <div id="players">
+
+                <div class="empty">Loading player analytics…</div>
+
+            </div>
+
+        `;
+
+        try {
+
+            const [base, advanced, frames] = await Promise.all([
+
+                getJSON('data/player_stats.json'),
+                getJSON('data/advanced/movement_summary.json'),
+                getJSON('data/advanced/movement_frames.json')
+
+            ]);
+
+            const merged = base.map(p => ({
+
+                ...p,
+
+                advanced: advanced.find(a => a.track_id === p.track_id)
+
+            }));
+
+            document.querySelector('#players').innerHTML = `
+
+                <div class="toolbar">
+
+                    <input
+                        class="control"
+                        id="search"
+                        type="search"
+                        placeholder="Search tracking ID">
+
+                    <select class="control" id="team">
+
+                        <option value="">All teams</option>
+                        <option value="0">Blue Team</option>
+                        <option value="1">Pink Team</option>
+
+                    </select>
+
+                    <select class="control" id="role">
+
+                        <option value="">All roles</option>
+                        <option value="player">Player</option>
+                        <option value="goalkeeper">Goalkeeper</option>
+
+                    </select>
+
+                    <select class="control" id="sort">
+
+                        <option value="distance">Sort: distance</option>
+                        <option value="speed">Sort: max speed</option>
+                        <option value="visibility">Sort: visibility</option>
+
+                    </select>
+
+                </div>
+
+                <div class="grid two-col">
+
+                    <article class="card card-pad">
+
+                        <h3>Tracking IDs</h3>
+
+                        <div
+                            class="table-wrap"
+                            style="margin-top:14px;max-height:590px">
+
+                            <table>
+
+                                <thead>
+
+                                    <tr>
+
+                                        <th>ID</th>
+                                        <th>Team</th>
+                                        <th>Role</th>
+                                        <th>Distance</th>
+                                        <th>Max speed</th>
+                                        <th>Visible</th>
+
+                                    </tr>
+
+                                </thead>
+
+                                <tbody id="player-rows"></tbody>
+
+                            </table>
+
+                        </div>
+
+                    </article>
+
+                    <aside id="profile" class="stack"></aside>
+
+                </div>
+
+            `;
+
+            let selected = merged[0],
+                charts = [];
+
+            const renderProfile = () => {
+
+                charts.forEach(c => c?.destroy());
+
+                charts = [];
+
+                const p = selected,
+                    a = p.advanced || {};
+
+                const timeline = frames.map(f => ({
+
+                    frame: f.frame_index,
+
+                    p: f.players.find(x => x.track_id === p.track_id)
+
+                })).filter(x => x.p);
+
+                document.querySelector('#profile').innerHTML = `
+
+                    <article class="card card-pad">
+
+                        <div class="section-head">
+
+                            <div>
+
+                                <div class="eyebrow">
+                                    ${teamName(p.team_id)}
+                                </div>
+
+                                <h3>Tracking ID ${p.track_id}</h3>
+
+                                <p>${p.role} · anonymous identity</p>
+
+                            </div>
+
+                            <span class="status">${p.frames_visible} frames</span>
+
+                        </div>
+
+                        <div class="grid equal-col">
+
+                            <div>
+
+                                <span class="context">Original distance</span>
+
+                                <strong style="display:block;font-size:1.35rem">
+                                    ${format(p.distance_meters, 1, ' m')}
+                                </strong>
+
+                            </div>
+
+                            <div>
+
+                                <span class="context">Smoothed distance</span>
+
+                                <strong style="display:block;font-size:1.35rem">
+                                    ${format(a.distance_meters, 1, ' m')}
+                                </strong>
+
+                            </div>
+
+                            <div>
+
+                                <span class="context">Smoothed avg speed</span>
+
+                                <strong style="display:block;font-size:1.35rem">
+                                    ${format(a.average_speed_kmh, 1, ' km/h')}
+                                </strong>
+
+                            </div>
+
+                            <div>
+
+                                <span class="context">Estimated possession</span>
+
+                                <strong style="display:block;font-size:1.35rem">
+                                    ${format(p.possession_seconds, 2, ' s')}
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card card-pad">
+
+                        <h3>Player heatmap</h3>
+
+                        <div class="heatmap-card" style="margin-top:12px">
+
+                            <img
+                                loading="lazy"
+                                src="../${p.heatmap}"
+                                alt="Tracking ID ${p.track_id} heatmap">
+
+                            <div class="fallback">
+
+                                Heatmap unavailable<br>
+
+                                <small>${p.heatmap}</small>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card card-pad">
+
+                        <h3>Speed evolution</h3>
+
+                        <div class="chart-box">
+
+                            <canvas id="speed-chart"></canvas>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card card-pad">
+
+                        <h3>Cumulative distance</h3>
+
+                        <div class="chart-box">
+
+                            <canvas id="distance-chart"></canvas>
+
+                        </div>
+
+                    </article>
+
+                `;
+
+                const heatmap = document.querySelector('.heatmap-card img');
+
+                heatmap.addEventListener('error', () =>
+
+                    heatmap.closest('.heatmap-card').classList.add('missing')
+
+                );
+
+                const labels = timeline.map(x => (x.frame / 25).toFixed(1));
+
+                charts.push(
+
+                    createChart(document.querySelector('#speed-chart'), {
+
+                        type: 'line',
+
+                        data: {
+
+                            labels,
+
+                            datasets: [
+
+                                {
+                                    label: 'Smoothed speed (km/h)',
+                                    data: timeline.map(x => x.p.speed_kmh),
+                                    borderColor: teamColor(p.team_id),
+                                    pointRadius: 0,
+                                    spanGaps: true
+                                }
+
+                            ]
+
+                        },
+
+                        options: {
+
+                            responsive: true,
+
+                            maintainAspectRatio: false,
+
+                            animation: false,
+
+                            scales: {
+
+                                x: {
+
+                                    ticks: {
+                                        maxTicksLimit: 8
+                                    }
+
+                                }
+
+                            }
+
+                        }
+
+                    })
+
+                );
+
+                charts.push(
+
+                    createChart(document.querySelector('#distance-chart'), {
+
+                        type: 'line',
+
+                        data: {
+
+                            labels,
+
+                            datasets: [
+
+                                {
+                                    label: 'Cumulative distance (m)',
+                                    data: timeline.map(x => x.p.distance_meters),
+                                    borderColor: '#2ee59d',
+                                    pointRadius: 0
+                                }
+
+                            ]
+
+                        },
+
+                        options: {
+
+                            responsive: true,
+
+                            maintainAspectRatio: false,
+
+                            animation: false,
+
+                            scales: {
+
+                                x: {
+
+                                    ticks: {
+                                        maxTicksLimit: 8
+                                    }
+
+                                }
+
+                            }
+
+                        }
+
+                    })
+
+                );
+
+            };
+
+            const renderRows = () => {
+
+                const q = document.querySelector('#search').value.trim(),
+                    team = document.querySelector('#team').value,
+                    role = document.querySelector('#role').value,
+                    sort = document.querySelector('#sort').value;
+
+                const value = p =>
+
+                    sort === 'speed'
+                        ? p.maximum_speed_kmh
+                        : sort === 'visibility'
+                            ? p.visibility_percentage
+                            : p.distance_meters;
+
+                const filtered = merged.filter(p =>
+
+                    (!q || String(p.track_id).includes(q)) &&
+                    (!team || String(p.team_id) === team) &&
+                    (!role || p.role === role)
+
+                ).sort((a, b) => value(b) - value(a));
+
+                document.querySelector('#player-rows').innerHTML = filtered.map(p => `
+
+                    <tr data-id="${p.track_id}">
+
+                        <td>
+                            <strong>#${p.track_id}</strong>
+                        </td>
+
+                        <td>
+                            <span class="team-dot ${p.team_id === 0 ? 'blue' : 'pink'}"></span>${teamName(p.team_id)}
+                        </td>
+
+                        <td>${p.role}</td>
+
+                        <td>${format(p.distance_meters, 1, 'm')}</td>
+
+                        <td>${format(p.maximum_speed_kmh, 1, 'km/h')}</td>
+
+                        <td>${format(p.visibility_percentage, 1, '%')}</td>
+
+                    </tr>
+
+                `).join('') || '<tr><td colspan="6">No matching tracking IDs.</td></tr>';
+
+            };
+
+            document.querySelectorAll('.control').forEach(x =>
+
+                x.addEventListener('input', renderRows)
+
+            );
+
+            document.querySelector('#player-rows').addEventListener('click', e => {
+
+                const row = e.target.closest('[data-id]');
+
+                if (row) {
+
+                    selected = merged.find(p => p.track_id === Number(row.dataset.id));
+
+                    renderProfile();
+
+                }
+
+            });
+
+            renderRows();
+
+            renderProfile();
+
+        } catch (e) {
+
+            showError(
+                document.querySelector('#players'),
+                e,
+                'Player analytics'
+            );
+
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,6002 @@
+[
+  {
+    "frame_index": 0,
+    "timestamp": 0.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 1,
+    "timestamp": 0.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 2,
+    "timestamp": 0.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 3,
+    "timestamp": 0.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 4,
+    "timestamp": 0.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 5,
+    "timestamp": 0.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 6,
+    "timestamp": 0.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 7,
+    "timestamp": 0.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 8,
+    "timestamp": 0.32,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 181.7,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 9,
+    "timestamp": 0.36,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 82.95,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 10,
+    "timestamp": 0.4,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 154.91,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 11,
+    "timestamp": 0.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 12,
+    "timestamp": 0.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 13,
+    "timestamp": 0.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 14,
+    "timestamp": 0.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 15,
+    "timestamp": 0.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 16,
+    "timestamp": 0.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 17,
+    "timestamp": 0.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 18,
+    "timestamp": 0.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 19,
+    "timestamp": 0.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 20,
+    "timestamp": 0.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 21,
+    "timestamp": 0.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 22,
+    "timestamp": 0.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 23,
+    "timestamp": 0.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 24,
+    "timestamp": 0.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 25,
+    "timestamp": 1.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 26,
+    "timestamp": 1.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 27,
+    "timestamp": 1.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 28,
+    "timestamp": 1.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 29,
+    "timestamp": 1.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 30,
+    "timestamp": 1.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 31,
+    "timestamp": 1.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 32,
+    "timestamp": 1.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 33,
+    "timestamp": 1.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 34,
+    "timestamp": 1.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 35,
+    "timestamp": 1.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 36,
+    "timestamp": 1.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 37,
+    "timestamp": 1.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 38,
+    "timestamp": 1.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 39,
+    "timestamp": 1.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 40,
+    "timestamp": 1.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 41,
+    "timestamp": 1.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 42,
+    "timestamp": 1.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 43,
+    "timestamp": 1.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 44,
+    "timestamp": 1.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 45,
+    "timestamp": 1.8,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 143.44,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 46,
+    "timestamp": 1.84,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 88.71,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 47,
+    "timestamp": 1.88,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 84.94,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 48,
+    "timestamp": 1.92,
+    "player_id": 11,
+    "team_id": 0,
+    "distance_to_ball_cm": 42.83,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 49,
+    "timestamp": 1.96,
+    "player_id": 11,
+    "team_id": 0,
+    "distance_to_ball_cm": 59.28,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 50,
+    "timestamp": 2.0,
+    "player_id": 11,
+    "team_id": 0,
+    "distance_to_ball_cm": 127.74,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 51,
+    "timestamp": 2.04,
+    "player_id": 11,
+    "team_id": 0,
+    "distance_to_ball_cm": 179.3,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 52,
+    "timestamp": 2.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 53,
+    "timestamp": 2.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 54,
+    "timestamp": 2.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 55,
+    "timestamp": 2.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 56,
+    "timestamp": 2.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 57,
+    "timestamp": 2.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 58,
+    "timestamp": 2.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 59,
+    "timestamp": 2.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 60,
+    "timestamp": 2.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 61,
+    "timestamp": 2.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 62,
+    "timestamp": 2.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 63,
+    "timestamp": 2.52,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 161.31,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 64,
+    "timestamp": 2.56,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 137.31,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 65,
+    "timestamp": 2.6,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 101.92,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 66,
+    "timestamp": 2.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 67,
+    "timestamp": 2.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 68,
+    "timestamp": 2.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 69,
+    "timestamp": 2.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 70,
+    "timestamp": 2.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 71,
+    "timestamp": 2.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 72,
+    "timestamp": 2.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 73,
+    "timestamp": 2.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 74,
+    "timestamp": 2.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 75,
+    "timestamp": 3.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 76,
+    "timestamp": 3.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 77,
+    "timestamp": 3.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 78,
+    "timestamp": 3.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 79,
+    "timestamp": 3.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 80,
+    "timestamp": 3.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 81,
+    "timestamp": 3.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 82,
+    "timestamp": 3.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 83,
+    "timestamp": 3.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 84,
+    "timestamp": 3.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 85,
+    "timestamp": 3.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 86,
+    "timestamp": 3.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 87,
+    "timestamp": 3.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 88,
+    "timestamp": 3.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 89,
+    "timestamp": 3.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 90,
+    "timestamp": 3.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 91,
+    "timestamp": 3.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 92,
+    "timestamp": 3.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 93,
+    "timestamp": 3.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 94,
+    "timestamp": 3.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 95,
+    "timestamp": 3.8,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 112.4,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 96,
+    "timestamp": 3.84,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 123.38,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 97,
+    "timestamp": 3.88,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 119.51,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 98,
+    "timestamp": 3.92,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 120.39,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 99,
+    "timestamp": 3.96,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 112.41,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 100,
+    "timestamp": 4.0,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 103.46,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 101,
+    "timestamp": 4.04,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 157.83,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 102,
+    "timestamp": 4.08,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 149.23,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 103,
+    "timestamp": 4.12,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 139.56,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 104,
+    "timestamp": 4.16,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 128.92,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 105,
+    "timestamp": 4.2,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 131.57,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 106,
+    "timestamp": 4.24,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 169.82,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 107,
+    "timestamp": 4.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 108,
+    "timestamp": 4.32,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 93.66,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 109,
+    "timestamp": 4.36,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 70.1,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 110,
+    "timestamp": 4.4,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 79.11,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 111,
+    "timestamp": 4.44,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 82.05,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 112,
+    "timestamp": 4.48,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 80.14,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 113,
+    "timestamp": 4.52,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 72.76,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 114,
+    "timestamp": 4.56,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 60.74,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 115,
+    "timestamp": 4.6,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 48.4,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 116,
+    "timestamp": 4.64,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 40.92,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 117,
+    "timestamp": 4.68,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 35.8,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 118,
+    "timestamp": 4.72,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 23.97,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 119,
+    "timestamp": 4.76,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 73.64,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 120,
+    "timestamp": 4.8,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 8.09,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 121,
+    "timestamp": 4.84,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 9.31,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 122,
+    "timestamp": 4.88,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 24.37,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 123,
+    "timestamp": 4.92,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 19.77,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 124,
+    "timestamp": 4.96,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 15.28,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 125,
+    "timestamp": 5.0,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 10.69,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 126,
+    "timestamp": 5.04,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 5.74,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 127,
+    "timestamp": 5.08,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 6.0,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 128,
+    "timestamp": 5.12,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 19.85,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 129,
+    "timestamp": 5.16,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 41.07,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 130,
+    "timestamp": 5.2,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 84.5,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 131,
+    "timestamp": 5.24,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 124.41,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 132,
+    "timestamp": 5.28,
+    "player_id": 12,
+    "team_id": 1,
+    "distance_to_ball_cm": 153.78,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 133,
+    "timestamp": 5.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 134,
+    "timestamp": 5.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 135,
+    "timestamp": 5.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 136,
+    "timestamp": 5.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 137,
+    "timestamp": 5.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 138,
+    "timestamp": 5.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 139,
+    "timestamp": 5.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 140,
+    "timestamp": 5.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 141,
+    "timestamp": 5.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 142,
+    "timestamp": 5.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 143,
+    "timestamp": 5.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 144,
+    "timestamp": 5.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 145,
+    "timestamp": 5.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 146,
+    "timestamp": 5.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 147,
+    "timestamp": 5.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 148,
+    "timestamp": 5.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 149,
+    "timestamp": 5.96,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 186.6,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 150,
+    "timestamp": 6.0,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 159.8,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 151,
+    "timestamp": 6.04,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 131.05,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 152,
+    "timestamp": 6.08,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 103.6,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 153,
+    "timestamp": 6.12,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 81.54,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 154,
+    "timestamp": 6.16,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 58.51,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 155,
+    "timestamp": 6.2,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 45.28,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 156,
+    "timestamp": 6.24,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 33.59,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 157,
+    "timestamp": 6.28,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 36.53,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 158,
+    "timestamp": 6.32,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 43.9,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 159,
+    "timestamp": 6.36,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 50.53,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 160,
+    "timestamp": 6.4,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 56.52,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 161,
+    "timestamp": 6.44,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 63.99,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 162,
+    "timestamp": 6.48,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 65.71,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 163,
+    "timestamp": 6.52,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 63.09,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 164,
+    "timestamp": 6.56,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 58.97,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 165,
+    "timestamp": 6.6,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 55.64,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 166,
+    "timestamp": 6.64,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 57.43,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 167,
+    "timestamp": 6.68,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 50.39,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 168,
+    "timestamp": 6.72,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 49.73,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 169,
+    "timestamp": 6.76,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 52.22,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 170,
+    "timestamp": 6.8,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 56.38,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 171,
+    "timestamp": 6.84,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 56.1,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 172,
+    "timestamp": 6.88,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 47.62,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 173,
+    "timestamp": 6.92,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 49.05,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 174,
+    "timestamp": 6.96,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 46.57,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 175,
+    "timestamp": 7.0,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 39.05,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 176,
+    "timestamp": 7.04,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 42.26,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 177,
+    "timestamp": 7.08,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 31.06,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 178,
+    "timestamp": 7.12,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 26.63,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 179,
+    "timestamp": 7.16,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 25.93,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 180,
+    "timestamp": 7.2,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 25.66,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 181,
+    "timestamp": 7.24,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 24.11,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 182,
+    "timestamp": 7.28,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 24.22,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 183,
+    "timestamp": 7.32,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 20.66,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 184,
+    "timestamp": 7.36,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 24.49,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 185,
+    "timestamp": 7.4,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 51.84,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 186,
+    "timestamp": 7.44,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 86.88,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 187,
+    "timestamp": 7.48,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 125.54,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 188,
+    "timestamp": 7.52,
+    "player_id": 1,
+    "team_id": 1,
+    "distance_to_ball_cm": 175.0,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 189,
+    "timestamp": 7.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 190,
+    "timestamp": 7.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 191,
+    "timestamp": 7.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 192,
+    "timestamp": 7.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 193,
+    "timestamp": 7.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 194,
+    "timestamp": 7.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 195,
+    "timestamp": 7.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 196,
+    "timestamp": 7.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 197,
+    "timestamp": 7.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 198,
+    "timestamp": 7.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 199,
+    "timestamp": 7.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 200,
+    "timestamp": 8.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 201,
+    "timestamp": 8.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 202,
+    "timestamp": 8.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 203,
+    "timestamp": 8.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 204,
+    "timestamp": 8.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 205,
+    "timestamp": 8.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 206,
+    "timestamp": 8.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 207,
+    "timestamp": 8.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 208,
+    "timestamp": 8.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 209,
+    "timestamp": 8.36,
+    "player_id": 4,
+    "team_id": 0,
+    "distance_to_ball_cm": 185.22,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 210,
+    "timestamp": 8.4,
+    "player_id": 4,
+    "team_id": 0,
+    "distance_to_ball_cm": 143.03,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 211,
+    "timestamp": 8.44,
+    "player_id": 4,
+    "team_id": 0,
+    "distance_to_ball_cm": 106.1,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 212,
+    "timestamp": 8.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 213,
+    "timestamp": 8.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 214,
+    "timestamp": 8.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 215,
+    "timestamp": 8.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 216,
+    "timestamp": 8.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 217,
+    "timestamp": 8.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 218,
+    "timestamp": 8.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 219,
+    "timestamp": 8.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 220,
+    "timestamp": 8.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 221,
+    "timestamp": 8.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 222,
+    "timestamp": 8.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 223,
+    "timestamp": 8.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 224,
+    "timestamp": 8.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 225,
+    "timestamp": 9.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 226,
+    "timestamp": 9.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 227,
+    "timestamp": 9.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 228,
+    "timestamp": 9.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 229,
+    "timestamp": 9.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 230,
+    "timestamp": 9.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 231,
+    "timestamp": 9.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 232,
+    "timestamp": 9.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 233,
+    "timestamp": 9.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 234,
+    "timestamp": 9.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 235,
+    "timestamp": 9.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 236,
+    "timestamp": 9.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 237,
+    "timestamp": 9.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 238,
+    "timestamp": 9.52,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 183.09,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 239,
+    "timestamp": 9.56,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 137.16,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 240,
+    "timestamp": 9.6,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 131.34,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 241,
+    "timestamp": 9.64,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 92.41,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 242,
+    "timestamp": 9.68,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 72.49,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 243,
+    "timestamp": 9.72,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 43.11,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 244,
+    "timestamp": 9.76,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 17.63,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 245,
+    "timestamp": 9.8,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 58.59,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 246,
+    "timestamp": 9.84,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 42.98,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 247,
+    "timestamp": 9.88,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.05,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 248,
+    "timestamp": 9.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 249,
+    "timestamp": 9.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 250,
+    "timestamp": 10.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 251,
+    "timestamp": 10.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 252,
+    "timestamp": 10.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 253,
+    "timestamp": 10.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 254,
+    "timestamp": 10.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 255,
+    "timestamp": 10.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 256,
+    "timestamp": 10.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 257,
+    "timestamp": 10.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 258,
+    "timestamp": 10.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 259,
+    "timestamp": 10.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 260,
+    "timestamp": 10.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 261,
+    "timestamp": 10.44,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 115.19,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 262,
+    "timestamp": 10.48,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 122.41,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 263,
+    "timestamp": 10.52,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 125.58,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 264,
+    "timestamp": 10.56,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 125.73,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 265,
+    "timestamp": 10.6,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 104.69,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 266,
+    "timestamp": 10.64,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 96.38,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 267,
+    "timestamp": 10.68,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 101.09,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 268,
+    "timestamp": 10.72,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 113.01,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 269,
+    "timestamp": 10.76,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 94.36,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 270,
+    "timestamp": 10.8,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 113.69,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 271,
+    "timestamp": 10.84,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 98.87,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 272,
+    "timestamp": 10.88,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 101.19,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 273,
+    "timestamp": 10.92,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 107.3,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 274,
+    "timestamp": 10.96,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 95.13,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 275,
+    "timestamp": 11.0,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 77.7,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 276,
+    "timestamp": 11.04,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 91.36,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 277,
+    "timestamp": 11.08,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 77.26,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 278,
+    "timestamp": 11.12,
+    "player_id": 15,
+    "team_id": 1,
+    "distance_to_ball_cm": 86.63,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 279,
+    "timestamp": 11.16,
+    "player_id": 14,
+    "team_id": 0,
+    "distance_to_ball_cm": 144.71,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 280,
+    "timestamp": 11.2,
+    "player_id": 14,
+    "team_id": 0,
+    "distance_to_ball_cm": 163.4,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 281,
+    "timestamp": 11.24,
+    "player_id": 14,
+    "team_id": 0,
+    "distance_to_ball_cm": 174.21,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 282,
+    "timestamp": 11.28,
+    "player_id": 14,
+    "team_id": 0,
+    "distance_to_ball_cm": 195.56,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 283,
+    "timestamp": 11.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 284,
+    "timestamp": 11.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 285,
+    "timestamp": 11.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 286,
+    "timestamp": 11.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 287,
+    "timestamp": 11.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 288,
+    "timestamp": 11.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 289,
+    "timestamp": 11.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 290,
+    "timestamp": 11.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 291,
+    "timestamp": 11.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 292,
+    "timestamp": 11.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 293,
+    "timestamp": 11.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 294,
+    "timestamp": 11.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 295,
+    "timestamp": 11.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 296,
+    "timestamp": 11.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 297,
+    "timestamp": 11.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 298,
+    "timestamp": 11.92,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 173.01,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 299,
+    "timestamp": 11.96,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 130.26,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 300,
+    "timestamp": 12.0,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 94.44,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 301,
+    "timestamp": 12.04,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 74.08,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 302,
+    "timestamp": 12.08,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 44.55,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 303,
+    "timestamp": 12.12,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 31.84,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 304,
+    "timestamp": 12.16,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 21.43,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 305,
+    "timestamp": 12.2,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 20.27,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 306,
+    "timestamp": 12.24,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 22.22,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 307,
+    "timestamp": 12.28,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 25.09,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 308,
+    "timestamp": 12.32,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 21.77,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 309,
+    "timestamp": 12.36,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 51.32,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 310,
+    "timestamp": 12.4,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 14.55,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 311,
+    "timestamp": 12.44,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 21.22,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 312,
+    "timestamp": 12.48,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 29.52,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 313,
+    "timestamp": 12.52,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 42.07,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 314,
+    "timestamp": 12.56,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 56.3,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 315,
+    "timestamp": 12.6,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 71.93,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 316,
+    "timestamp": 12.64,
+    "player_id": 10,
+    "team_id": 1,
+    "distance_to_ball_cm": 142.36,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 317,
+    "timestamp": 12.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 318,
+    "timestamp": 12.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 319,
+    "timestamp": 12.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 320,
+    "timestamp": 12.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 321,
+    "timestamp": 12.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 322,
+    "timestamp": 12.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 323,
+    "timestamp": 12.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 324,
+    "timestamp": 12.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 325,
+    "timestamp": 13.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 326,
+    "timestamp": 13.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 327,
+    "timestamp": 13.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 328,
+    "timestamp": 13.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 329,
+    "timestamp": 13.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 330,
+    "timestamp": 13.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 331,
+    "timestamp": 13.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 332,
+    "timestamp": 13.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 333,
+    "timestamp": 13.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 334,
+    "timestamp": 13.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 335,
+    "timestamp": 13.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 336,
+    "timestamp": 13.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 337,
+    "timestamp": 13.48,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 199.5,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 338,
+    "timestamp": 13.52,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 161.85,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 339,
+    "timestamp": 13.56,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 133.38,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 340,
+    "timestamp": 13.6,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 113.4,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 341,
+    "timestamp": 13.64,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 98.37,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 342,
+    "timestamp": 13.68,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 133.54,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 343,
+    "timestamp": 13.72,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 126.68,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 344,
+    "timestamp": 13.76,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 138.11,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 345,
+    "timestamp": 13.8,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 155.42,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 346,
+    "timestamp": 13.84,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 159.59,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 347,
+    "timestamp": 13.88,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 171.72,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 348,
+    "timestamp": 13.92,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 178.19,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 349,
+    "timestamp": 13.96,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 184.16,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 350,
+    "timestamp": 14.0,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 189.79,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 351,
+    "timestamp": 14.04,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 195.36,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 352,
+    "timestamp": 14.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 353,
+    "timestamp": 14.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 354,
+    "timestamp": 14.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 355,
+    "timestamp": 14.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 356,
+    "timestamp": 14.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 357,
+    "timestamp": 14.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 358,
+    "timestamp": 14.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 359,
+    "timestamp": 14.36,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 198.63,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 360,
+    "timestamp": 14.4,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 195.46,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 361,
+    "timestamp": 14.44,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 178.59,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 362,
+    "timestamp": 14.48,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 184.29,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 363,
+    "timestamp": 14.52,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 165.32,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 364,
+    "timestamp": 14.56,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 158.24,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 365,
+    "timestamp": 14.6,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 151.23,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 366,
+    "timestamp": 14.64,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 152.94,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 367,
+    "timestamp": 14.68,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 154.07,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 368,
+    "timestamp": 14.72,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 155.35,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 369,
+    "timestamp": 14.76,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 157.67,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 370,
+    "timestamp": 14.8,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 161.82,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 371,
+    "timestamp": 14.84,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 168.27,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 372,
+    "timestamp": 14.88,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 177.5,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 373,
+    "timestamp": 14.92,
+    "player_id": 5,
+    "team_id": 1,
+    "distance_to_ball_cm": 190.9,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 374,
+    "timestamp": 14.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 375,
+    "timestamp": 15.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 376,
+    "timestamp": 15.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 377,
+    "timestamp": 15.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 378,
+    "timestamp": 15.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 379,
+    "timestamp": 15.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 380,
+    "timestamp": 15.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 381,
+    "timestamp": 15.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 382,
+    "timestamp": 15.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 383,
+    "timestamp": 15.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 384,
+    "timestamp": 15.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 385,
+    "timestamp": 15.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 386,
+    "timestamp": 15.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 387,
+    "timestamp": 15.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 388,
+    "timestamp": 15.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 389,
+    "timestamp": 15.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 390,
+    "timestamp": 15.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 391,
+    "timestamp": 15.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 392,
+    "timestamp": 15.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 393,
+    "timestamp": 15.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 394,
+    "timestamp": 15.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 395,
+    "timestamp": 15.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 396,
+    "timestamp": 15.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 397,
+    "timestamp": 15.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 398,
+    "timestamp": 15.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 399,
+    "timestamp": 15.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 400,
+    "timestamp": 16.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 401,
+    "timestamp": 16.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 402,
+    "timestamp": 16.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 403,
+    "timestamp": 16.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 404,
+    "timestamp": 16.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 405,
+    "timestamp": 16.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 406,
+    "timestamp": 16.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 407,
+    "timestamp": 16.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 408,
+    "timestamp": 16.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 409,
+    "timestamp": 16.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 410,
+    "timestamp": 16.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 411,
+    "timestamp": 16.44,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 194.7,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 412,
+    "timestamp": 16.48,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 158.48,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 413,
+    "timestamp": 16.52,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 123.57,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 414,
+    "timestamp": 16.56,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 86.47,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 415,
+    "timestamp": 16.6,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 87.07,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 416,
+    "timestamp": 16.64,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 67.75,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 417,
+    "timestamp": 16.68,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 51.15,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 418,
+    "timestamp": 16.72,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 36.14,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 419,
+    "timestamp": 16.76,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 21.96,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 420,
+    "timestamp": 16.8,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 17.41,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 421,
+    "timestamp": 16.84,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 35.43,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 422,
+    "timestamp": 16.88,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 104.14,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 423,
+    "timestamp": 16.92,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 110.56,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 424,
+    "timestamp": 16.96,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 120.35,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 425,
+    "timestamp": 17.0,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 117.45,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 426,
+    "timestamp": 17.04,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 118.84,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 427,
+    "timestamp": 17.08,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 128.83,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 428,
+    "timestamp": 17.12,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 143.06,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 429,
+    "timestamp": 17.16,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 156.88,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 430,
+    "timestamp": 17.2,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 177.11,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 431,
+    "timestamp": 17.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 432,
+    "timestamp": 17.28,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 81.34,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 433,
+    "timestamp": 17.32,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 107.9,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 434,
+    "timestamp": 17.36,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 136.13,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 435,
+    "timestamp": 17.4,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 161.99,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 436,
+    "timestamp": 17.44,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 88.16,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 437,
+    "timestamp": 17.48,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 163.57,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 438,
+    "timestamp": 17.52,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 140.17,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 439,
+    "timestamp": 17.56,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 122.66,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 440,
+    "timestamp": 17.6,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 88.51,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 441,
+    "timestamp": 17.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 442,
+    "timestamp": 17.68,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 178.72,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 443,
+    "timestamp": 17.72,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 159.95,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 444,
+    "timestamp": 17.76,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 139.44,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 445,
+    "timestamp": 17.8,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 133.56,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 446,
+    "timestamp": 17.84,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 139.88,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 447,
+    "timestamp": 17.88,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 154.1,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 448,
+    "timestamp": 17.92,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 188.59,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 449,
+    "timestamp": 17.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 450,
+    "timestamp": 18.0,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 196.61,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 451,
+    "timestamp": 18.04,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 168.73,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 452,
+    "timestamp": 18.08,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 57.57,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 453,
+    "timestamp": 18.12,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 105.67,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 454,
+    "timestamp": 18.16,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 51.44,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 455,
+    "timestamp": 18.2,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 23.33,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 456,
+    "timestamp": 18.24,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 25.92,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 457,
+    "timestamp": 18.28,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 180.16,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 458,
+    "timestamp": 18.32,
+    "player_id": 19,
+    "team_id": 1,
+    "distance_to_ball_cm": 141.81,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 459,
+    "timestamp": 18.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 460,
+    "timestamp": 18.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 461,
+    "timestamp": 18.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 462,
+    "timestamp": 18.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 463,
+    "timestamp": 18.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 464,
+    "timestamp": 18.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 465,
+    "timestamp": 18.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 466,
+    "timestamp": 18.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 467,
+    "timestamp": 18.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 468,
+    "timestamp": 18.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 469,
+    "timestamp": 18.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 470,
+    "timestamp": 18.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 471,
+    "timestamp": 18.84,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 195.08,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 472,
+    "timestamp": 18.88,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 120.26,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 473,
+    "timestamp": 18.92,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 126.16,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 474,
+    "timestamp": 18.96,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 80.0,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 475,
+    "timestamp": 19.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 476,
+    "timestamp": 19.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 477,
+    "timestamp": 19.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 478,
+    "timestamp": 19.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 479,
+    "timestamp": 19.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 480,
+    "timestamp": 19.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 481,
+    "timestamp": 19.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 482,
+    "timestamp": 19.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 483,
+    "timestamp": 19.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 484,
+    "timestamp": 19.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 485,
+    "timestamp": 19.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 486,
+    "timestamp": 19.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 487,
+    "timestamp": 19.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 488,
+    "timestamp": 19.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 489,
+    "timestamp": 19.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 490,
+    "timestamp": 19.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 491,
+    "timestamp": 19.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 492,
+    "timestamp": 19.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 493,
+    "timestamp": 19.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 494,
+    "timestamp": 19.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 495,
+    "timestamp": 19.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 496,
+    "timestamp": 19.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 497,
+    "timestamp": 19.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 498,
+    "timestamp": 19.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 499,
+    "timestamp": 19.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 500,
+    "timestamp": 20.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 501,
+    "timestamp": 20.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 502,
+    "timestamp": 20.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 503,
+    "timestamp": 20.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 504,
+    "timestamp": 20.16,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 30.16,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 505,
+    "timestamp": 20.2,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 28.32,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 506,
+    "timestamp": 20.24,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 33.88,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 507,
+    "timestamp": 20.28,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 38.91,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 508,
+    "timestamp": 20.32,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 43.24,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 509,
+    "timestamp": 20.36,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 46.78,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 510,
+    "timestamp": 20.4,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 40.99,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 511,
+    "timestamp": 20.44,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 39.87,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 512,
+    "timestamp": 20.48,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 33.14,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 513,
+    "timestamp": 20.52,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 33.8,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 514,
+    "timestamp": 20.56,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.06,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 515,
+    "timestamp": 20.6,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.15,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 516,
+    "timestamp": 20.64,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.33,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 517,
+    "timestamp": 20.68,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.82,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 518,
+    "timestamp": 20.72,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 33.89,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 519,
+    "timestamp": 20.76,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 38.42,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 520,
+    "timestamp": 20.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 521,
+    "timestamp": 20.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 522,
+    "timestamp": 20.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 523,
+    "timestamp": 20.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 524,
+    "timestamp": 20.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 525,
+    "timestamp": 21.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 526,
+    "timestamp": 21.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 527,
+    "timestamp": 21.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 528,
+    "timestamp": 21.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 529,
+    "timestamp": 21.16,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 14.12,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 530,
+    "timestamp": 21.2,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 15.67,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 531,
+    "timestamp": 21.24,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 24.85,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 532,
+    "timestamp": 21.28,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 39.7,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 533,
+    "timestamp": 21.32,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 32.31,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 534,
+    "timestamp": 21.36,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 26.29,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 535,
+    "timestamp": 21.4,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 19.24,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 536,
+    "timestamp": 21.44,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 9.9,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 537,
+    "timestamp": 21.48,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 55.63,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 538,
+    "timestamp": 21.52,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 29.37,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 539,
+    "timestamp": 21.56,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 10.22,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 540,
+    "timestamp": 21.6,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 2.7,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 541,
+    "timestamp": 21.64,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 12.73,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 542,
+    "timestamp": 21.68,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 24.37,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 543,
+    "timestamp": 21.72,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 40.09,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 544,
+    "timestamp": 21.76,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 31.69,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 545,
+    "timestamp": 21.8,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 31.2,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 546,
+    "timestamp": 21.84,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.52,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 547,
+    "timestamp": 21.88,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 37.91,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 548,
+    "timestamp": 21.92,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 40.24,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 549,
+    "timestamp": 21.96,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 37.28,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 550,
+    "timestamp": 22.0,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.52,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 551,
+    "timestamp": 22.04,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 29.28,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 552,
+    "timestamp": 22.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 553,
+    "timestamp": 22.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 554,
+    "timestamp": 22.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 555,
+    "timestamp": 22.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 556,
+    "timestamp": 22.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 557,
+    "timestamp": 22.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 558,
+    "timestamp": 22.32,
+    "player_id": 16,
+    "team_id": 0,
+    "distance_to_ball_cm": 51.2,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 559,
+    "timestamp": 22.36,
+    "player_id": 16,
+    "team_id": 0,
+    "distance_to_ball_cm": 50.67,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 560,
+    "timestamp": 22.4,
+    "player_id": 16,
+    "team_id": 0,
+    "distance_to_ball_cm": 49.3,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 561,
+    "timestamp": 22.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 562,
+    "timestamp": 22.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 563,
+    "timestamp": 22.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 564,
+    "timestamp": 22.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 565,
+    "timestamp": 22.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 566,
+    "timestamp": 22.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 567,
+    "timestamp": 22.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 568,
+    "timestamp": 22.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 569,
+    "timestamp": 22.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 570,
+    "timestamp": 22.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 571,
+    "timestamp": 22.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 572,
+    "timestamp": 22.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 573,
+    "timestamp": 22.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 574,
+    "timestamp": 22.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 575,
+    "timestamp": 23.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 576,
+    "timestamp": 23.04,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 38.75,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 577,
+    "timestamp": 23.08,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 22.85,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 578,
+    "timestamp": 23.12,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 20.16,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 579,
+    "timestamp": 23.16,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 19.71,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 580,
+    "timestamp": 23.2,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 20.82,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 581,
+    "timestamp": 23.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 582,
+    "timestamp": 23.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 583,
+    "timestamp": 23.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 584,
+    "timestamp": 23.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 585,
+    "timestamp": 23.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 586,
+    "timestamp": 23.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 587,
+    "timestamp": 23.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 588,
+    "timestamp": 23.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 589,
+    "timestamp": 23.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 590,
+    "timestamp": 23.6,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 53.5,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 591,
+    "timestamp": 23.64,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 42.79,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 592,
+    "timestamp": 23.68,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 56.19,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 593,
+    "timestamp": 23.72,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 95.38,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 594,
+    "timestamp": 23.76,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 95.33,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 595,
+    "timestamp": 23.8,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 26.27,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 596,
+    "timestamp": 23.84,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 28.83,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 597,
+    "timestamp": 23.88,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 30.22,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 598,
+    "timestamp": 23.92,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 30.6,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 599,
+    "timestamp": 23.96,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 30.98,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 600,
+    "timestamp": 24.0,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 33.05,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 601,
+    "timestamp": 24.04,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.66,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 602,
+    "timestamp": 24.08,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 39.38,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 603,
+    "timestamp": 24.12,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 69.28,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 604,
+    "timestamp": 24.16,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 60.2,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 605,
+    "timestamp": 24.2,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 53.7,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 606,
+    "timestamp": 24.24,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 34.61,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 607,
+    "timestamp": 24.28,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 29.41,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 608,
+    "timestamp": 24.32,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 25.83,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 609,
+    "timestamp": 24.36,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 39.97,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 610,
+    "timestamp": 24.4,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 55.76,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 611,
+    "timestamp": 24.44,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 55.76,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 612,
+    "timestamp": 24.48,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 56.95,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 613,
+    "timestamp": 24.52,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 76.84,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 614,
+    "timestamp": 24.56,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 79.2,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 615,
+    "timestamp": 24.6,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 117.58,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 616,
+    "timestamp": 24.64,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 170.89,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 617,
+    "timestamp": 24.68,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 178.81,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 618,
+    "timestamp": 24.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 619,
+    "timestamp": 24.76,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 182.93,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 620,
+    "timestamp": 24.8,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 170.38,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 621,
+    "timestamp": 24.84,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 140.49,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 622,
+    "timestamp": 24.88,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 87.68,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 623,
+    "timestamp": 24.92,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 89.02,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 624,
+    "timestamp": 24.96,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 76.93,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 625,
+    "timestamp": 25.0,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 62.34,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 626,
+    "timestamp": 25.04,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 55.68,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 627,
+    "timestamp": 25.08,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 64.33,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 628,
+    "timestamp": 25.12,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 90.39,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 629,
+    "timestamp": 25.16,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 38.28,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 630,
+    "timestamp": 25.2,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 17.87,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 631,
+    "timestamp": 25.24,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 51.86,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 632,
+    "timestamp": 25.28,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 91.93,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 633,
+    "timestamp": 25.32,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 86.5,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 634,
+    "timestamp": 25.36,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 80.85,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 635,
+    "timestamp": 25.4,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 147.62,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 636,
+    "timestamp": 25.44,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 137.72,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 637,
+    "timestamp": 25.48,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 90.14,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 638,
+    "timestamp": 25.52,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 46.35,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 639,
+    "timestamp": 25.56,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 39.21,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 640,
+    "timestamp": 25.6,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 48.39,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 641,
+    "timestamp": 25.64,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 52.85,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 642,
+    "timestamp": 25.68,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 53.0,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 643,
+    "timestamp": 25.72,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 50.32,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 644,
+    "timestamp": 25.76,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 47.39,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 645,
+    "timestamp": 25.8,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 47.76,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 646,
+    "timestamp": 25.84,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 61.25,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 647,
+    "timestamp": 25.88,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 77.44,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 648,
+    "timestamp": 25.92,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 108.15,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 649,
+    "timestamp": 25.96,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 144.11,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 650,
+    "timestamp": 26.0,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 153.08,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 651,
+    "timestamp": 26.04,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 194.26,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 652,
+    "timestamp": 26.08,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 161.8,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 653,
+    "timestamp": 26.12,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 139.76,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 654,
+    "timestamp": 26.16,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 127.91,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 655,
+    "timestamp": 26.2,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 131.34,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 656,
+    "timestamp": 26.24,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 118.51,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 657,
+    "timestamp": 26.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 658,
+    "timestamp": 26.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 659,
+    "timestamp": 26.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 660,
+    "timestamp": 26.4,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 86.41,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 661,
+    "timestamp": 26.44,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 138.54,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 662,
+    "timestamp": 26.48,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 32.12,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 663,
+    "timestamp": 26.52,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 72.39,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 664,
+    "timestamp": 26.56,
+    "player_id": 25,
+    "team_id": 1,
+    "distance_to_ball_cm": 149.87,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 665,
+    "timestamp": 26.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 666,
+    "timestamp": 26.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 667,
+    "timestamp": 26.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 668,
+    "timestamp": 26.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 669,
+    "timestamp": 26.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 670,
+    "timestamp": 26.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 671,
+    "timestamp": 26.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 672,
+    "timestamp": 26.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 673,
+    "timestamp": 26.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 674,
+    "timestamp": 26.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 675,
+    "timestamp": 27.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 676,
+    "timestamp": 27.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 677,
+    "timestamp": 27.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 678,
+    "timestamp": 27.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 679,
+    "timestamp": 27.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 680,
+    "timestamp": 27.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 681,
+    "timestamp": 27.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 682,
+    "timestamp": 27.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 683,
+    "timestamp": 27.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 684,
+    "timestamp": 27.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 685,
+    "timestamp": 27.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 686,
+    "timestamp": 27.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 687,
+    "timestamp": 27.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 688,
+    "timestamp": 27.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 689,
+    "timestamp": 27.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 690,
+    "timestamp": 27.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 691,
+    "timestamp": 27.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 692,
+    "timestamp": 27.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 693,
+    "timestamp": 27.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 694,
+    "timestamp": 27.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 695,
+    "timestamp": 27.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 696,
+    "timestamp": 27.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 697,
+    "timestamp": 27.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 698,
+    "timestamp": 27.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 699,
+    "timestamp": 27.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 700,
+    "timestamp": 28.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 701,
+    "timestamp": 28.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 702,
+    "timestamp": 28.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 703,
+    "timestamp": 28.12,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 704,
+    "timestamp": 28.16,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 705,
+    "timestamp": 28.2,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 706,
+    "timestamp": 28.24,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 707,
+    "timestamp": 28.28,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 708,
+    "timestamp": 28.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 709,
+    "timestamp": 28.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 710,
+    "timestamp": 28.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 711,
+    "timestamp": 28.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 712,
+    "timestamp": 28.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 713,
+    "timestamp": 28.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 714,
+    "timestamp": 28.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 715,
+    "timestamp": 28.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 716,
+    "timestamp": 28.64,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 717,
+    "timestamp": 28.68,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 718,
+    "timestamp": 28.72,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 719,
+    "timestamp": 28.76,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 720,
+    "timestamp": 28.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 721,
+    "timestamp": 28.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 722,
+    "timestamp": 28.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 723,
+    "timestamp": 28.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 724,
+    "timestamp": 28.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 725,
+    "timestamp": 29.0,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 726,
+    "timestamp": 29.04,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 727,
+    "timestamp": 29.08,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 728,
+    "timestamp": 29.12,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 185.92,
+    "ball_interpolated": true
+  },
+  {
+    "frame_index": 729,
+    "timestamp": 29.16,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 156.64,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 730,
+    "timestamp": 29.2,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 175.11,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 731,
+    "timestamp": 29.24,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 145.14,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 732,
+    "timestamp": 29.28,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 173.59,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 733,
+    "timestamp": 29.32,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 734,
+    "timestamp": 29.36,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 735,
+    "timestamp": 29.4,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 736,
+    "timestamp": 29.44,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 737,
+    "timestamp": 29.48,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 738,
+    "timestamp": 29.52,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 739,
+    "timestamp": 29.56,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 740,
+    "timestamp": 29.6,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 741,
+    "timestamp": 29.64,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 94.43,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 742,
+    "timestamp": 29.68,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 74.34,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 743,
+    "timestamp": 29.72,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 130.52,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 744,
+    "timestamp": 29.76,
+    "player_id": 23,
+    "team_id": 1,
+    "distance_to_ball_cm": 141.91,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 745,
+    "timestamp": 29.8,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 746,
+    "timestamp": 29.84,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 747,
+    "timestamp": 29.88,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 748,
+    "timestamp": 29.92,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  },
+  {
+    "frame_index": 749,
+    "timestamp": 29.96,
+    "player_id": null,
+    "team_id": null,
+    "distance_to_ball_cm": null,
+    "ball_interpolated": false
+  }
+]

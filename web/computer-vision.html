@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <link rel="icon" type="image/webp" href="assets/images/football-ai-icon.webp">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Computer Vision · Football AI</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+</head>
+
+<body>
+
+    <script type="module">
+
+        import './assets/js/app.js?v=20261208-logo';
+        import { setupVideoGallery } from './assets/js/video-gallery.js?v=20261208-logo';
+
+        const raw = [
+
+            [
+                'player_detection.mp4',
+                'Player Detection',
+                'Detection',
+                'Roboflow detections before persistent identity assignment.'
+            ],
+
+            [
+                'player_tracking.mp4',
+                'Player Tracking',
+                'Tracking',
+                'ByteTrack assigns anonymous tracking IDs across frames.'
+            ],
+
+            [
+                'team_classification.mp4',
+                'Team Classification',
+                'Classification',
+                'SigLIP embeddings, UMAP and K-Means separate kit appearance into two clusters.'
+            ],
+
+            [
+                'ball_tracking.mp4',
+                'Ball Tracking',
+                'Tracking',
+                'Ball detections are filtered and rendered; missing detections remain missing.'
+            ],
+
+            [
+                'field_detection.mp4',
+                'Field Detection',
+                'Keypoints',
+                'Pitch keypoints detected by the field model.'
+            ],
+
+            [
+                'homography.mp4',
+                'Homography',
+                'Projection',
+                'Detected keypoints estimate the image-to-pitch perspective transform.'
+            ],
+
+            [
+                'radar.mp4',
+                'Radar View',
+                'Tactical view',
+                'Projected players and ball rendered on a metric pitch.'
+            ],
+
+            [
+                'voronoi.mp4',
+                'Voronoi Diagram',
+                'Spatial control',
+                'Nearest-player regions approximate spatial influence.'
+            ],
+
+            [
+                'pitch_control.mp4',
+                'Pitch Control',
+                'Spatial control',
+                'Team-level aggregation of nearest-player control regions.'
+            ]
+
+        ];
+
+        const items = raw.map(x => ({
+
+            file: x[0],
+
+            title: x[1],
+
+            label: x[2],
+
+            description: x[3],
+
+            meta: [
+
+                '750 frames',
+                '25 FPS',
+                'H.264 browser copy'
+
+            ]
+
+        }));
+
+        document.querySelector('#page-content').innerHTML = `
+
+            <section class="hero">
+
+                <div>
+
+                    <div class="eyebrow">Core pipeline evidence</div>
+
+                    <h2>Nine views of the same 30 seconds.</h2>
+
+                    <p>
+                        Select an analysis to load only its validated
+                        browser-compatible copy. Tracking labels are anonymous IDs.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <div class="grid two-col">
+
+                <article class="card card-pad">
+
+                    <div class="section-head">
+
+                        <div>
+
+                            <h3 id="analysis-title"></h3>
+
+                            <p id="analysis-description"></p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="video-wrap">
+
+                        <video
+                            id="analysis-video"
+                            controls
+                            preload="metadata">
+                        </video>
+
+                        <div class="video-error">
+                            This H.264 browser copy could not be loaded.
+                        </div>
+
+                    </div>
+
+                    <div class="video-meta" id="analysis-meta"></div>
+
+                </article>
+
+                <aside class="card card-pad">
+
+                    <h3>Analysis selector</h3>
+
+                    <p class="card-subtitle">
+                        Only the selected asset is attached to the player.
+                    </p>
+
+                    <div
+                        class="gallery"
+                        id="video-gallery"
+                        style="margin-top:16px">
+                    </div>
+
+                </aside>
+
+            </div>
+
+            <div class="notice section">
+
+                Videos are H.264 derivatives of the original pipeline renders.
+                No inference or annotation regeneration occurs in the website.
+
+            </div>
+
+        `;
+
+        setupVideoGallery(items, '../videos/web');
+
+    </script>
+
+</body>
+
+</html>

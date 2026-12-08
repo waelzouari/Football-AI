@@ -1,0 +1,27 @@
+name: Football-AI
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=1.26.4
+  - sentencepiece=0.2.0
+  - numba=0.61.0
+  - llvmlite=0.44.0
+  - llvm-openmp
+  - pip:
+      - torch==2.2.2
+      - torchvision==0.17.2
+      - transformers==4.44.2
+      - huggingface-hub==0.36.2
+      - tokenizers==0.19.1
+      - scipy==1.17.1
+      - scikit-learn==1.9.1
+      - umap-learn==0.5.12
+      - opencv-python==4.11.0.86
+      - supervision==0.25.1
+      - ultralytics==8.3.40
+      - onnxruntime==1.23.2
+      - gdown==6.5.2
+      - git+https://github.com/roboflow/sports.git@e93359011b2b968a5ef0465613bf6a34f098c885

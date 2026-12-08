@@ -1,0 +1,30 @@
+# Videos
+videos/
+*.mp4
+
+# Model weights
+*.pt
+*.onnx
+*.joblib
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+environment-backup/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Test results
+data/test/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.partial.mp4

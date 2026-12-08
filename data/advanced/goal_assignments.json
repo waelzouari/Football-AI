@@ -1,0 +1,18 @@
+[
+  {
+    "team_id": 0,
+    "defended_goal": "left",
+    "attacking_goal": "right",
+    "goalkeeper_observations": 574,
+    "median_goalkeeper_x": 539.309,
+    "verified": false
+  },
+  {
+    "team_id": 1,
+    "defended_goal": null,
+    "attacking_goal": null,
+    "goalkeeper_observations": 0,
+    "median_goalkeeper_x": null,
+    "verified": false
+  }
+]

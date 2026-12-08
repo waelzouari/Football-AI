@@ -1,0 +1,139 @@
+/* Keeps the replay controls in their own viewport row at every zoom level. */
+.dashboard-page .app,
+.dashboard-page .main {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+}
+
+.dashboard-page .main {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.dashboard-page .topbar {
+  flex: 0 0 58px;
+}
+
+.dashboard-page .content {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding-bottom: 10px;
+}
+
+.dashboard-scroll-region {
+  display: grid;
+  grid-template-rows: auto auto auto minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.dashboard-page .tactical-grid {
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: auto;
+}
+
+.dashboard-page .tactical-column,
+.dashboard-page .center-column,
+.dashboard-page .bottom-views,
+.dashboard-page .analysis-panel,
+.dashboard-page .panel-media {
+  min-height: 0;
+}
+
+.dashboard-page .sync-controls {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  margin-top: 8px;
+}
+
+.dashboard-page .sync-controls .control-icon,
+.dashboard-page .sync-controls .time-readout,
+.dashboard-page .sync-controls .speed-select,
+.dashboard-page .sync-controls .dashboard-toggle,
+.dashboard-page .sync-controls .sync-state {
+  flex: 0 0 auto;
+}
+
+.dashboard-page .sync-controls .timeline {
+  flex: 1 1 220px;
+  width: auto;
+  min-width: 120px;
+}
+
+.dashboard-page.full-analysis .main,
+.dashboard-page.full-analysis .content {
+  height: 100vh;
+  height: 100dvh;
+}
+
+@media (max-width: 1100px) {
+  .dashboard-page .dashboard-scroll-region {
+    grid-template-rows: auto auto auto minmax(180px, 1fr);
+  }
+
+  .dashboard-page .tactical-grid {
+    grid-template-columns: 1fr;
+    overflow: visible;
+  }
+
+  .dashboard-page .center-column {
+    order: -1;
+  }
+
+  .dashboard-page .tactical-column {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: minmax(180px, auto);
+  }
+
+  .dashboard-page .sync-controls .timeline {
+    order: -1;
+    flex-basis: 100%;
+  }
+}
+
+@media (max-height: 720px) {
+  .dashboard-page .content {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .dashboard-page .tactical-grid {
+    min-height: 360px !important;
+  }
+}
+
+@media (max-width: 520px) {
+  .dashboard-page .tactical-column,
+  .dashboard-page .bottom-views {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-page .sync-controls {
+    gap: 6px;
+  }
+
+  .dashboard-page .sync-controls .timeline,
+  .dashboard-page .sync-controls .sync-state {
+    flex-basis: 100%;
+  }
+
+  .dashboard-page .sync-controls .sync-state {
+    display: flex;
+  }
+}

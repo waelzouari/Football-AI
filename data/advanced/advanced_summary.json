@@ -1,0 +1,49 @@
+{
+  "project": "Football-AI",
+  "frames": 750,
+  "fps": 25.0,
+  "duration_seconds": 30.0,
+  "tracked_player_ids": 35,
+  "spotlight_player_id": 7,
+  "observed_ball_positions": 483,
+  "interpolated_ball_positions": 137,
+  "available_ball_positions": 620,
+  "ball_coverage_percentage": 82.67,
+  "known_possession_frames": 350,
+  "unknown_possession_frames": 400,
+  "possession_coverage_percentage": 46.67,
+  "estimated_completed_passes": 1,
+  "blue_team_estimated_passes": 0,
+  "pink_team_estimated_passes": 1,
+  "pass_network_edges": 1,
+  "frames_with_pass_alternatives": 350,
+  "goal_assignments": [
+    {
+      "team_id": 0,
+      "defended_goal": "left",
+      "attacking_goal": "right",
+      "goalkeeper_observations": 574,
+      "median_goalkeeper_x": 539.309,
+      "verified": false
+    },
+    {
+      "team_id": 1,
+      "defended_goal": null,
+      "attacking_goal": null,
+      "goalkeeper_observations": 0,
+      "median_goalkeeper_x": null,
+      "verified": false
+    }
+  ],
+  "methodology": {
+    "player_max_gap": 5,
+    "ball_max_gap": 8,
+    "smoothing_sigma": 3.0,
+    "possession_radius_cm": 200.0,
+    "minimum_possession_frames": 3,
+    "maximum_pass_gap_frames": 20,
+    "pass_detection": "Estimated same-team possession transitions",
+    "pass_alternative_score": "50% lane clearance, 30% receiver space, 20% distance",
+    "goal_assignment": "Estimated from goalkeeper positions"
+  }
+}
